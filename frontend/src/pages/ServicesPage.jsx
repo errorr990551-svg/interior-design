@@ -1,10 +1,12 @@
 import { useState } from 'react';
-import { CheckCircle2, Sun, Moon, Layers, Layout, Eye, Clock, FileCheck } from 'lucide-react';
+import { CheckCircle2, Sun, Moon, Layers, Layout, Eye, Clock, FileCheck, ArrowUpRight, Globe, IndianRupee } from 'lucide-react';
+import PageLink from '../components/PageLink';
+import { FEE_BASIS, FEE_NOTE } from '../content/services';
 import FAQSection from '../components/FAQSection';
 import CTASection from '../components/CTASection';
 import { servicesFaqs } from '../content/faqs';
 
-export default function ServicesPage({ onOpenConsultation, onNavigateHome }) {
+export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNavigate }) {
   const [lightingMode, setLightingMode] = useState('day'); // 'day' | 'evening'
 
   return (
@@ -84,6 +86,15 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome }) {
                   </li>
                 </ul>
               </div>
+
+              <PageLink
+                page="service-mood-boards"
+                onNavigate={onNavigate}
+                className="inline-flex items-center gap-2 py-2 text-xs font-bold uppercase tracking-widest text-amber-300 hover:text-amber-200"
+              >
+                <span>Full details: mood boards</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </PageLink>
             </div>
 
             <div className="lg:col-span-6">
@@ -149,6 +160,15 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome }) {
                   </li>
                 </ul>
               </div>
+
+              <PageLink
+                page="service-2d-space-planning"
+                onNavigate={onNavigate}
+                className="inline-flex items-center gap-2 py-2 text-xs font-bold uppercase tracking-widest text-amber-300 hover:text-amber-200"
+              >
+                <span>Full details: 2D space planning</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </PageLink>
             </div>
 
             <div className="lg:col-span-6">
@@ -260,6 +280,15 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome }) {
                   </li>
                 </ul>
               </div>
+
+              <PageLink
+                page="service-3d-visualisation"
+                onNavigate={onNavigate}
+                className="inline-flex items-center gap-2 py-2 text-xs font-bold uppercase tracking-widest text-amber-300 hover:text-amber-200"
+              >
+                <span>Full details: 3D visualisation</span>
+                <ArrowUpRight className="w-4 h-4" />
+              </PageLink>
             </div>
           </div>
         </div>
@@ -457,14 +486,69 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome }) {
         </div>
       </section>
 
-      {/* 8. FAQs */}
+      {/* 8. Online design + how fees work */}
+      <section className="py-24 sm:py-32 border-b border-white/10 bg-[#141414]">
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <div id="online-interior-design" className="p-8 sm:p-10 rounded-3xl bg-[#0e0e0e] border border-white/10 space-y-5 scroll-mt-24">
+            <div className="flex items-center gap-2 text-amber-300 text-xs font-bold uppercase tracking-wider font-syne">
+              <Globe className="w-4 h-4" />
+              <span>FROM ANYWHERE IN INDIA</span>
+            </div>
+            <h2 className="text-2xl sm:text-4xl font-bold font-syne tracking-tight">Online Interior Design</h2>
+            <p className="text-sm sm:text-base text-neutral-300 font-light leading-relaxed">
+              The studio is in Bangalore, and all three services run over video calls, so we design homes across India. Only site measurement and execution are arranged locally, and your contractor builds from the handover package.
+            </p>
+            <PageLink
+              page="service-online-interior-design"
+              onNavigate={onNavigate}
+              className="inline-flex items-center gap-2 py-2 text-xs font-bold uppercase tracking-widest text-amber-300 hover:text-amber-200"
+            >
+              <span>How online design works</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </PageLink>
+          </div>
+
+          <div id="fees" className="p-8 sm:p-10 rounded-3xl bg-[#0e0e0e] border border-white/10 space-y-5 scroll-mt-24">
+            <div className="flex items-center gap-2 text-amber-300 text-xs font-bold uppercase tracking-wider font-syne">
+              <IndianRupee className="w-4 h-4" />
+              <span>TRANSPARENT FEES</span>
+            </div>
+            <h2 className="text-2xl sm:text-4xl font-bold font-syne tracking-tight">How Fees Work</h2>
+            <p className="text-sm text-neutral-400 font-light">The design fee is based on three things:</p>
+            <ul className="space-y-3">
+              {FEE_BASIS.map((f) => (
+                <li key={f.label} className="flex items-start gap-3 text-sm text-neutral-300 font-light">
+                  <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                  <span><strong className="text-white font-semibold">{f.label}:</strong> {f.text}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-neutral-300 font-light leading-relaxed border-t border-white/10 pt-5">{FEE_NOTE}</p>
+          </div>
+        </div>
+        <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 mt-8">
+          <PageLink
+            page="guide-2bhk"
+            onNavigate={onNavigate}
+            className="group flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-6 sm:p-8 rounded-3xl bg-amber-400/10 border border-amber-400/25 hover:border-amber-400/50 transition-colors"
+          >
+            <span className="space-y-1">
+              <span className="block text-xs font-bold font-syne uppercase tracking-wider text-amber-300">Planning guide</span>
+              <span className="block text-lg sm:text-xl font-bold font-syne">2BHK interior design: what to decide first, room by room</span>
+            </span>
+            <ArrowUpRight className="w-5 h-5 text-amber-300 shrink-0" />
+          </PageLink>
+        </div>
+      </section>
+
+      {/* 9. FAQs */}
       <FAQSection
         title="Services FAQ"
         subtitle="Frequently asked questions regarding our 3-stage design offerings"
         faqs={servicesFaqs}
       />
 
-      {/* 9. Final CTA */}
+      {/* 10. Final CTA */}
       <CTASection
         headline="Ready to Start Designing?"
         subtext="Tell us about your space and which service you're interested in, and we'll get back to you to schedule a consultation."

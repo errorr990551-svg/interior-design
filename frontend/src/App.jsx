@@ -8,12 +8,14 @@ import PortfolioPage from './pages/PortfolioPage';
 import ConsultationModal from './components/ConsultationModal';
 import ProjectModal from './components/ProjectModal';
 import NotFoundPage from './pages/NotFoundPage';
+import ServiceDetailPage from './pages/ServiceDetailPage';
+import TwoBhkGuidePage from './pages/TwoBhkGuidePage';
 import { routeForPath, routeForPage, applyHead } from './site';
 
 const currentPath = () => (typeof window === 'undefined' ? '/' : window.location.pathname);
 
 export default function App({ initialPath }) {
-  // 'home' | 'about' | 'services' | 'portfolio' | 'notfound', derived from the URL
+  // A page id from ROUTES in site.js (or 'notfound'), derived from the URL
   const [currentPage, setCurrentPage] = useState(() => routeForPath(initialPath ?? currentPath()).page);
   const [isConsultationOpen, setIsConsultationOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState(null);
@@ -120,6 +122,8 @@ export default function App({ initialPath }) {
     setModalImageUrl(null);
   };
 
+  const activeRoute = currentPage === 'notfound' ? null : routeForPage(currentPage);
+
   return (
     <div className="min-h-screen bg-[#0e0e0e] text-[#f5f5f5] selection:bg-amber-400 selection:text-black">
       {/* 1. Global Navigation Bar */}
@@ -154,6 +158,24 @@ export default function App({ initialPath }) {
           <ServicesPage
             onOpenConsultation={handleOpenConsultation}
             onNavigateHome={() => handleNavigate('home')}
+            onNavigate={handleNavigate}
+          />
+        )}
+
+        {activeRoute?.service && (
+          <ServiceDetailPage
+            key={activeRoute.page}
+            service={activeRoute.service}
+            onOpenConsultation={handleOpenConsultation}
+            onNavigate={handleNavigate}
+          />
+        )}
+
+        {activeRoute?.guide && (
+          <TwoBhkGuidePage
+            guide={activeRoute.guide}
+            onOpenConsultation={handleOpenConsultation}
+            onNavigate={handleNavigate}
           />
         )}
 

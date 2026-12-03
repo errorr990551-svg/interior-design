@@ -32,10 +32,8 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
   };
 
   const locations = [
-    { area: 'CENTRAL BANGALORE', detail: 'Indiranagar, Domlur & CBD' },
-    { area: 'SOUTH BANGALORE', detail: 'Koramangala, HSR Layout & JP Nagar' },
-    { area: 'EAST BANGALORE', detail: 'Whitefield, Marathahalli & Bellandur' },
-    { area: 'NORTH BANGALORE', detail: 'Hebbal, Yelahanka & Thanisandra' },
+    { area: 'BANGALORE STUDIO', detail: 'Consultations in person or over a call' },
+    { area: 'ACROSS INDIA', detail: 'Mood boards, 2D layouts and 3D renders online' },
   ];
 
   const socialLinks = [
@@ -59,7 +57,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
               by email
             </h2>
             <p className="text-sm text-neutral-400 font-light max-w-md">
-              Occasional notes on planning and finishing Bangalore apartments, plus new rooms from our portfolio. No spam; unsubscribe any time.
+              Occasional notes on planning and finishing apartments, plus new rooms from our portfolio. No spam; unsubscribe any time.
             </p>
           </div>
 
@@ -113,7 +111,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
               <span className="font-light tracking-[0.25em] text-neutral-200 text-2xl uppercase ml-2.5">INTERIORS</span>
             </PageLink>
             <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed font-light max-w-sm">
-              Residential interior design studio in Bangalore: mood boards, scaled 2D layouts and photorealistic 3D visualisation for apartments and homes.
+              Residential interior design studio in Bangalore, designing homes across India: mood boards, scaled 2D layouts and photorealistic 3D visualisation.
             </p>
 
             <address className="not-italic space-y-2 text-xs text-neutral-300 font-syne">
@@ -149,7 +147,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
           {/* Active Localities */}
           <div className="md:col-span-4 space-y-4">
             <span className="text-xs font-semibold tracking-widest uppercase text-amber-300 font-syne block">
-              PRIMARY SERVICE AREAS
+              WHERE WE WORK
             </span>
             <div className="grid grid-cols-2 gap-6 pt-2">
               {locations.map((loc) => (
@@ -163,6 +161,14 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
                 </div>
               ))}
             </div>
+            <PageLink
+              page="service-online-interior-design"
+              onNavigate={onNavigate}
+              className="inline-flex items-center gap-1 py-2 text-xs font-semibold text-amber-300 hover:text-amber-200"
+            >
+              <span>How online design works</span>
+              <ArrowUpRight className="w-3 h-3" />
+            </PageLink>
           </div>
 
           {/* Page Links */}
@@ -205,6 +211,15 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
                   className="text-xs text-neutral-300 hover:text-white transition-colors"
                 >
                   Portfolio
+                </PageLink>
+              </li>
+              <li>
+                <PageLink
+                  page="guide-2bhk"
+                  onNavigate={onNavigate}
+                  className="text-xs text-neutral-300 hover:text-white transition-colors"
+                >
+                  2BHK Planning Guide
                 </PageLink>
               </li>
               <li>

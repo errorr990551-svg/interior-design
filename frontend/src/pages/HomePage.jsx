@@ -20,6 +20,7 @@ export default function HomePage({
   onNavigateToAbout,
   onNavigateToServices,
   onNavigateToPortfolio,
+  onNavigate,
 }) {
 
   return (
@@ -36,7 +37,7 @@ export default function HomePage({
       {/* 2. Studio Introduction & 3 Services */}
       <BehindRenova
         onLearnMore={onNavigateToAbout}
-        onSelectService={onNavigateToServices}
+        onSelectService={(item) => (item?.page ? onNavigate(item.page) : onNavigateToServices())}
       />
 
       {/* 3. Featured Showcase Project */}
@@ -70,8 +71,8 @@ export default function HomePage({
         faqs={homeFaqs}
       />
 
-      {/* 10. Where We Work */}
-      <WhereWeWorkSection onOpenConsultation={onOpenConsultation} />
+      {/* 10. Designing from anywhere in India */}
+      <WhereWeWorkSection onOpenConsultation={onOpenConsultation} onNavigate={onNavigate} />
 
       {/* 11. Follow Along Instagram Feed */}
       <FollowAlongSection />

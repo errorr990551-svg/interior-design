@@ -3,6 +3,8 @@
 // and the sitemap generator, so they can't drift apart.
 import { homeFaqs, aboutFaqs, servicesFaqs, portfolioFaqs } from './content/faqs';
 import { PORTFOLIO_ROOMS } from './content/portfolio';
+import { SERVICE_PAGES } from './content/services';
+import { GUIDE_2BHK } from './content/guide2bhk';
 
 export const SITE_URL = 'https://2bhkinteriors.in';
 export const SITE_NAME = '2BHK Interiors';
@@ -51,11 +53,11 @@ export const ROUTES = [
   {
     page: 'home',
     path: '/',
-    title: 'Residential Interior Designer in Bangalore | 2BHK Interiors',
+    title: 'Bangalore Interior Designer for Homes Across India | 2BHK Interiors',
     description:
-      'Bangalore interior design studio for apartments and villas: 2D space planning, 3D visualisation and mood boards. Book a design consultation.',
+      'Bangalore interior design studio designing homes across India: mood boards, 2D space planning and 3D visualisation, online or in person. Book a consultation.',
     faqs: homeFaqs,
-    lastmod: '2026-11-07',
+    lastmod: '2026-12-03',
     images: ['/images/portfolio/p01-1.jpg', '/images/portfolio/p07-1.jpg', '/images/portfolio/p11-1.jpg'],
   },
   {
@@ -73,11 +75,11 @@ export const ROUTES = [
     page: 'services',
     path: '/services/',
     name: 'Services',
-    title: 'Interior Design Services in Bangalore | 2BHK Interiors',
+    title: 'Interior Design Services: Mood Boards, 2D and 3D | 2BHK Interiors',
     description:
-      'Mood boards, scaled 2D floor plans and photorealistic 3D renders for homes in Bangalore and across India. Timelines, deliverables and fees explained.',
+      'Mood boards, scaled 2D floor plans and photorealistic 3D renders for homes in Bangalore and across India. Timelines, deliverables and how fees work.',
     faqs: servicesFaqs,
-    lastmod: '2026-11-07',
+    lastmod: '2026-12-03',
     images: ['/images/service_moodboard.jpg', '/images/service_2d_plan.jpg', '/images/service_3d_render.jpg'],
   },
   {
@@ -90,6 +92,29 @@ export const ROUTES = [
     faqs: portfolioFaqs,
     lastmod: '2026-11-07',
     images: PORTFOLIO_ROOMS.flatMap((room) => room.images.map((i) => i.src)),
+  },
+  ...SERVICE_PAGES.map((s) => ({
+    page: s.page,
+    path: s.path,
+    name: s.name,
+    parent: 'services',
+    service: s,
+    title: s.title,
+    description: s.description,
+    faqs: s.faqs,
+    lastmod: '2026-12-03',
+    images: [s.image.src],
+  })),
+  {
+    page: GUIDE_2BHK.page,
+    path: GUIDE_2BHK.path,
+    name: GUIDE_2BHK.name,
+    guide: GUIDE_2BHK,
+    title: GUIDE_2BHK.title,
+    description: GUIDE_2BHK.description,
+    faqs: GUIDE_2BHK.faqs,
+    lastmod: GUIDE_2BHK.modified,
+    images: GUIDE_2BHK.sections.filter((x) => x.image).map((x) => x.image.src),
   },
 ];
 
@@ -194,39 +219,47 @@ function organization() {
     ...(BUSINESS.phone ? { telephone: BUSINESS.phone } : {}),
     ...(BUSINESS.email ? { email: BUSINESS.email } : {}),
     ...(sameAs.length ? { sameAs } : {}),
+    founder: { '@id': FOUNDER_ID },
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name: 'Residential Interior Design Services',
-      itemListElement: [
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: 'Mood Boards & Concept Styling',
-            url: `${SITE_URL}/services/#mood-boards`,
-            description: 'Curated visual language: palette, textures, materials and references before design work begins.',
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: '2D Interior Design & Space Planning',
-            url: `${SITE_URL}/services/#2d-space-planning`,
-            description: 'Scaled floor plans, furniture layouts, electrical and switch point planning for Bangalore homes.',
-          },
-        },
-        {
-          '@type': 'Offer',
-          itemOffered: {
-            '@type': 'Service',
-            name: '3D Interior Design & Visualisation',
-            url: `${SITE_URL}/services/#3d-visualisation`,
-            description: 'Photorealistic 3D renders and walkthroughs with daytime and evening lighting studies.',
-          },
-        },
-      ],
+      itemListElement: SERVICE_PAGES.map((s) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', '@id': serviceId(s), name: s.serviceName, url: abs(s.path) },
+      })),
     },
+  };
+}
+
+// Only facts the studio has confirmed: first name, role and city. Extend once full details are supplied.
+const FOUNDER_ID = `${SITE_URL}/about/#founder`;
+function founder() {
+  return {
+    '@type': 'Person',
+    '@id': FOUNDER_ID,
+    name: 'Ayush',
+    jobTitle: 'Founder',
+    worksFor: { '@id': `${SITE_URL}/#organization` },
+    workLocation: { '@type': 'City', name: 'Bengaluru' },
+  };
+}
+
+const serviceId = (s) => `${abs(s.path)}#service`;
+const AREA_SERVED = [
+  { '@type': 'Country', name: 'India' },
+  { '@type': 'City', name: 'Bengaluru' },
+];
+
+function serviceNode(s) {
+  return {
+    '@type': 'Service',
+    '@id': serviceId(s),
+    name: s.serviceName,
+    serviceType: s.serviceName,
+    url: abs(s.path),
+    description: s.schemaDescription,
+    provider: { '@id': `${SITE_URL}/#organization` },
+    areaServed: AREA_SERVED,
   };
 }
 
@@ -243,12 +276,15 @@ export function jsonLd(route) {
       publisher: { '@id': `${SITE_URL}/#organization` },
     });
   } else {
+    const trail = [{ name: 'Home', path: '/' }];
+    if (route.parent) {
+      const parent = routeForPage(route.parent);
+      trail.push({ name: parent.name, path: parent.path });
+    }
+    trail.push({ name: route.name, path: route.path });
     graph.push({
       '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: route.name, item: abs(route.path) },
-      ],
+      itemListElement: trail.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, item: abs(t.path) })),
     });
   }
 
@@ -264,33 +300,25 @@ export function jsonLd(route) {
     about: { '@id': `${SITE_URL}/#organization` },
   });
 
-  if (route.page === 'services') {
-    graph.push(
-      {
-        '@type': 'Service',
-        '@id': `${abs(route.path)}#mood-boards`,
-        name: 'Mood Boards & Concept Styling',
-        provider: { '@id': `${SITE_URL}/#organization` },
-        areaServed: { '@type': 'City', name: 'Bengaluru' },
-        description: 'Visual direction, colour palettes, and material references agreed before design work begins.',
-      },
-      {
-        '@type': 'Service',
-        '@id': `${abs(route.path)}#2d-space-planning`,
-        name: '2D Interior Design & Space Planning',
-        provider: { '@id': `${SITE_URL}/#organization` },
-        areaServed: { '@type': 'City', name: 'Bengaluru' },
-        description: 'Precise scaled 2D floor plans, furniture movement paths, electrical points, and storage zoning.',
-      },
-      {
-        '@type': 'Service',
-        '@id': `${abs(route.path)}#3d-visualisation`,
-        name: '3D Interior Design & Visualisation',
-        provider: { '@id': `${SITE_URL}/#organization` },
-        areaServed: { '@type': 'City', name: 'Bengaluru' },
-        description: 'Photorealistic 3D renders room by room with lighting studies and revision rounds.',
-      }
-    );
+  if (route.page === 'about') graph.push(founder());
+  if (route.page === 'services') graph.push(...SERVICE_PAGES.map(serviceNode));
+  if (route.service) graph.push(serviceNode(route.service));
+
+  if (route.guide) {
+    const g = route.guide;
+    graph.push({
+      '@type': 'Article',
+      '@id': `${abs(route.path)}#article`,
+      headline: g.h1,
+      description: g.description,
+      datePublished: g.published,
+      dateModified: g.modified,
+      inLanguage: 'en-IN',
+      mainEntityOfPage: { '@id': `${abs(route.path)}#webpage` },
+      image: route.images.map(abs),
+      author: { '@id': `${SITE_URL}/#organization` },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    });
   }
 
   if (route.faqs?.length) {

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight, ArrowLeft, ArrowRight, Quote } from 'lucide-react';
+import { pathForPage } from '../site';
 
 export default function BehindRenova({ onLearnMore, onSelectService }) {
   const [activeCard, setActiveCard] = useState(0);
@@ -14,7 +15,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
       alt: 'Scaled 2D interior design floor plan layout',
       tag: 'Layout & Function',
       linkText: 'Explore 2D space planning',
-      hash: '2d-space-planning',
+      page: 'service-2d-space-planning',
     },
     {
       id: '02',
@@ -25,7 +26,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
       alt: 'Photorealistic 3D master bedroom visualisation',
       tag: 'Immersive Renders',
       linkText: 'Explore 3D visualisation',
-      hash: '3d-visualisation',
+      page: 'service-3d-visualisation',
     },
     {
       id: '03',
@@ -36,7 +37,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
       alt: 'Curated interior mood board with materials and swatches',
       tag: 'Palette & Textures',
       linkText: 'Explore mood boards',
-      hash: 'mood-boards',
+      page: 'service-mood-boards',
     },
   ];
 
@@ -156,8 +157,9 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
             return (
               <div
                 key={item.id}
-                onClick={() => {
+                onClick={(e) => {
                   setActiveCard(index);
+                  if (e.target.closest('a')) return;
                   if (onSelectService) onSelectService(item);
                 }}
                 className={`cursor-pointer group bg-[#141414] text-white overflow-hidden rounded-2xl flex flex-col justify-between transition-all duration-500 border border-white/10 hover:border-amber-400/40 hover:scale-[1.01] shadow-2xl ${
@@ -189,10 +191,18 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
                     </p>
                   </div>
 
-                  <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-amber-300 group-hover:text-amber-200">
+                  <a
+                    href={pathForPage(item.page)}
+                    onClick={(e) => {
+                      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !onSelectService) return;
+                      e.preventDefault();
+                      onSelectService(item);
+                    }}
+                    className="pt-4 border-t border-white/10 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-amber-300 group-hover:text-amber-200"
+                  >
                     <span>{item.linkText || 'View Service Details'}</span>
                     <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" />
-                  </div>
+                  </a>
                 </div>
               </div>
             );

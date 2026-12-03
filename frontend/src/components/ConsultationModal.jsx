@@ -73,7 +73,7 @@ export default function ConsultationModal({ isOpen, onClose }) {
               Consultation Request Received
             </h3>
             <p className="text-sm text-neutral-300 max-w-md mx-auto leading-relaxed">
-              Thank you for reaching out to 2BHK Interiors. Our lead interior architect will review your project requirements and get in touch within 30 minutes — guaranteed.
+              Thank you for reaching out to 2BHK Interiors. We'll review your project details and get back to you to schedule your consultation.
             </p>
             <button
               onClick={handleReset}
@@ -92,7 +92,7 @@ export default function ConsultationModal({ isOpen, onClose }) {
                 Design Your Space With Us
               </h2>
               <p className="text-xs text-neutral-400 mt-1.5 leading-relaxed">
-                Fill this form and get a tailored interior design quote in 30 minutes — guaranteed. Let our experts take over!
+                Tell us about your home and what you'd like designed. We'll review your details and get back to you to schedule a consultation, online or in person in Bangalore.
               </p>
             </div>
 
