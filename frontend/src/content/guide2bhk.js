@@ -10,7 +10,7 @@ export const GUIDE_2BHK = {
   description:
     'How to plan a 2BHK flat before carpentry starts: carpet area, what each room must do, storage, switch points, kitchen clearances and the order of design decisions.',
   published: '2026-12-03',
-  modified: '2026-12-03',
+  modified: '2026-12-04',
   h1: '2BHK Interior Design: A Planning Guide',
   lede:
     'A 2BHK has to fit a lot into two bedrooms, a living room and a kitchen: guests, work, storage, laundry and daily routines. Most problems in a finished flat trace back to a decision made too late. This guide sets out the decisions worth making first, in the order we work through them.',
@@ -121,6 +121,10 @@ export const GUIDE_2BHK = {
     {
       q: "Can you design my 2BHK if I'm not in Bangalore?",
       a: 'Yes. The consultation, mood board, 2D layout and 3D reviews all run over video calls, so we design homes across India. Only site measurement and execution are arranged locally.',
+    },
+    {
+      q: 'How do you fit everything into a small 2BHK kitchen?',
+      a: 'Draw it to scale first. List every appliance and give each a socket, use lofts above the wall cabinets for things used rarely, and check the aisle against a yardstick such as the NKBA guideline of 1,067 mm for one cook. Where the kitchen cannot meet it everywhere, decide on the plan where the compromise falls, before cabinets are ordered.',
     },
     {
       q: 'Should the second bedroom be a guest room or a study?',

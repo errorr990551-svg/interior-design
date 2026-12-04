@@ -119,3 +119,7 @@ Yes. The city was renamed, and the last Census and many records still use Ahmadn
 ### Do tile floors make sense in a cool winter?
 
 Yes, for most homes. Tiles stay cool and easy to clean through the hot, dusty months. A few washable rugs beside beds and in the living area take the chill off winter mornings and can be rolled away when the heat returns.
+
+### Can 2BHK Interiors design my home in Ahilyanagar?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Ahilyanagar, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Ahilyanagar prices and builds from our dimensioned drawings, renders and material specification.

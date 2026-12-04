@@ -115,3 +115,7 @@ Electrical points, seepage around windows and bathrooms, floor tiles, and the bu
 ### How do I fit a family into a single room?
 
 Use a storage bed or a sofa-cum-bed, full-height wardrobes with lofts, wall-mounted shelves and a fold-down table. About half of Vasai-Virar households had one room or none of their own in 2011{{f:vasai-virar-hh-small}}, so these solutions are common.
+
+### Can 2BHK Interiors design my home in Vasai-Virar?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Vasai-Virar, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Vasai-Virar prices and builds from our dimensioned drawings, renders and material specification.

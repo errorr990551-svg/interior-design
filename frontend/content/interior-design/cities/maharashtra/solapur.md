@@ -118,3 +118,7 @@ Shade west and south windows, use thermal-lined curtains, choose light wall colo
 ### Should a small home have a sofa or a sofa-cum-bed?
 
 If the living room also has to sleep someone, a sofa-cum-bed or a daybed with drawers is the better use of space.
+
+### Can 2BHK Interiors design my home in Solapur?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Solapur, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Solapur prices and builds from our dimensioned drawings, renders and material specification.

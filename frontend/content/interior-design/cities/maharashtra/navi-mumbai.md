@@ -113,3 +113,7 @@ Arrange regular airing, keep wardrobes slightly open or louvred, use moisture ab
 ### What should a good interior quote include?
 
 Unit sizes, board grade and brand, shutter finish, hardware brand, countertop, a dated schedule, payment stages and a written warranty. Anything not listed should be assumed to cost extra.
+
+### Can 2BHK Interiors design my home in Navi Mumbai?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Navi Mumbai, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Navi Mumbai prices and builds from our dimensioned drawings, renders and material specification.

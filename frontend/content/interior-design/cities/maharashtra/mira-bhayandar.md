@@ -115,3 +115,7 @@ Laminate and acrylic cope best with damp air and frequent wiping. Use real venee
 ### When should interior work be scheduled?
 
 Plan civil and finishing work for the drier months if you can. At the nearest IMD observatory, morning humidity averages 86% in July and August{{f:mira-bhayandar-imd-humidity}}, which slows paint and polish.
+
+### Can 2BHK Interiors design my home in Mira-Bhayandar?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Mira-Bhayandar, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Mira-Bhayandar prices and builds from our dimensioned drawings, renders and material specification.

@@ -148,3 +148,7 @@ Engineered boards such as good plywood or high-density moisture-resistant board 
 ### Do I need to move out during the work?
 
 For a kitchen or wardrobe job, usually not. For a full-home project with civil work and painting, moving out for the noisiest weeks makes it faster and easier. If you stay, ask for a room-by-room schedule and agreed working hours.
+
+### Can 2BHK Interiors design my home in Nashik?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Nashik, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Nashik prices and builds from our dimensioned drawings, renders and material specification.

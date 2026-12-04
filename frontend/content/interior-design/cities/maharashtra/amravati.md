@@ -120,3 +120,7 @@ In the mild winter months. December nights average 14.1 °C{{f:amravati-imd-wint
 ### What should go in a home file?
 
 Keep the laminate codes, paint shades, hardware brands, warranty cards and the final drawings together. Years later, they make it easy to match a replacement shutter or repaint one wall without guessing.
+
+### Can 2BHK Interiors design my home in Amravati?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Amravati, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Amravati prices and builds from our dimensioned drawings, renders and material specification.

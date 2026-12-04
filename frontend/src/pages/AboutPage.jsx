@@ -5,6 +5,17 @@ import WhereWeWorkSection from '../components/WhereWeWorkSection';
 import CTASection from '../components/CTASection';
 import { aboutFaqs } from '../content/faqs';
 
+const KEY_FACTS = [
+  { term: 'What we do', text: 'Residential interior design only: apartments, villas and independent houses. No offices, restaurants or retail.' },
+  { term: 'Where we are', text: 'A design studio based in Bangalore (Bengaluru), Karnataka, designing homes across India.' },
+  { term: 'Services', text: 'Mood boards, 2D space planning, 3D visualisation and online interior design, booked together or one at a time.' },
+  { term: 'Design timeline', text: 'Typically 4–8 weeks for a 2BHK, from first consultation to signed-off 3D renders.' },
+  { term: 'How fees work', text: 'Based on carpet area, number of rooms and the stages you choose, with a written, fixed quote after the first consultation.' },
+  { term: 'Execution', text: 'Priced and built by a contractor from our dimensioned drawings, 3D renders and material specification.' },
+  { term: 'Working remotely', text: 'Consultation, mood board, 2D layout and 3D reviews run over video calls; site measurement and building are arranged locally.' },
+  { term: 'Handover', text: 'A palette and material board, dimensioned CAD/PDF floor plans, high-resolution renders and a material specification sheet.' },
+];
+
 export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
   const philosophies = [
     {
@@ -277,6 +288,23 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 6b. Key facts, written as short self-contained statements */}
+      <section aria-labelledby="at-a-glance" className="py-20 sm:py-24 border-b border-white/10 bg-[#0e0e0e]">
+        <div className="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12 space-y-10">
+          <h2 id="at-a-glance" className="text-3xl sm:text-5xl font-bold font-syne tracking-tight">
+            2BHK Interiors at a Glance
+          </h2>
+          <dl className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8">
+            {KEY_FACTS.map((f) => (
+              <div key={f.term} className="border-t border-white/10 pt-4 space-y-2">
+                <dt className="text-xs font-bold uppercase tracking-widest text-amber-300 font-syne">{f.term}</dt>
+                <dd className="text-sm sm:text-base text-neutral-300 font-light leading-relaxed">{f.text}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

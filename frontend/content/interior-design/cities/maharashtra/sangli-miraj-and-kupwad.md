@@ -115,3 +115,7 @@ A boiling-water-resistant or boiling-water-proof grade with every edge sealed, f
 ### Which months suit painting and polishing?
 
 The cooler, drier winter months. January nights average 14.8 °C at Sangli{{f:sangli-miraj-and-kupwad-imd-winter}}, and site finishes cure evenly in that weather.
+
+### Can 2BHK Interiors design my home in Sangli-Miraj & Kupwad?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Sangli-Miraj & Kupwad, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Sangli-Miraj & Kupwad prices and builds from our dimensioned drawings, renders and material specification.

@@ -111,3 +111,7 @@ The dry, mild winter months. Avoid the June to September monsoon for site finish
 ### How do I make a rental flat easy to maintain?
 
 Use matt laminates, branded mid-range hardware, washable paint and simple lighting, and keep a record of all brands and shade codes for quick repairs.
+
+### Can 2BHK Interiors design my home in Pimpri-Chinchwad?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Pimpri-Chinchwad, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Pimpri-Chinchwad prices and builds from our dimensioned drawings, renders and material specification.

@@ -119,3 +119,7 @@ Winter, when the air is dry and settled. December nights average 13.7 °C at Udg
 ### Should waterproofing wait until after the rains?
 
 No. Terrace and outer wall repairs work best in the dry months before the monsoon, so they are done before the wettest weeks of the year arrive. Leave painting and polishing for the winter, once walls have properly dried out.
+
+### Can 2BHK Interiors design my home in Latur?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Latur, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Latur prices and builds from our dimensioned drawings, renders and material specification.

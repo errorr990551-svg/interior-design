@@ -118,3 +118,7 @@ The mild winter months, when the air is dry and stable. December nights average 
 ### How should I plan storage in a large house?
 
 Use a central store or utility room for bulky items, full-height wardrobes in bedrooms and closed storage elsewhere to keep dust out.
+
+### Can 2BHK Interiors design my home in Nagpur?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Nagpur, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Nagpur prices and builds from our dimensioned drawings, renders and material specification.

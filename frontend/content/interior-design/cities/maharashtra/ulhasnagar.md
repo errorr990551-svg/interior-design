@@ -124,3 +124,7 @@ Before the monsoon and before any furniture is fixed to the affected walls. At t
 ### How do I compare renovation quotes fairly?
 
 Ask for repairs and furniture to be listed separately, with materials named, and agree how unexpected work will be priced before you sign.
+
+### Can 2BHK Interiors design my home in Ulhasnagar?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Ulhasnagar, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Ulhasnagar prices and builds from our dimensioned drawings, renders and material specification.

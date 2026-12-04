@@ -119,3 +119,7 @@ Avoid the monsoon for site painting and polishing if you can. About 81% of the y
 ### How should a home be adapted for elderly parents?
 
 Plan an accessible bedroom with an attached bathroom, grab rails, non-slip flooring and good lighting, with switches reachable from the bed.
+
+### Can 2BHK Interiors design my home in Kolhapur?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Kolhapur, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Kolhapur prices and builds from our dimensioned drawings, renders and material specification.

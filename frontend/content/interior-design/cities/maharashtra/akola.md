@@ -118,3 +118,7 @@ The cooler winter months. December nights average 13.5 °C{{f:akola-imd-winter}}
 ### Is solid wood ever a good choice here?
 
 For small parts such as trims, legs or handles, yes. For doors and large panels, engineered board with sealed edges holds up better to the dry heat.
+
+### Can 2BHK Interiors design my home in Akola?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Akola, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Akola prices and builds from our dimensioned drawings, renders and material specification.

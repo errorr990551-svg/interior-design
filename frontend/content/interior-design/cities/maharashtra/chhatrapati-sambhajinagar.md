@@ -116,3 +116,7 @@ The winter months, when the air is cool and dry. January nights average 12.4 °C
 ### Is Aurangabad the same city as Chhatrapati Sambhajinagar?
 
 Yes. The city was renamed, and the last Census and many older documents still use Aurangabad, which is why both names appear on this page.
+
+### Can 2BHK Interiors design my home in Chhatrapati Sambhajinagar?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Chhatrapati Sambhajinagar, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Chhatrapati Sambhajinagar prices and builds from our dimensioned drawings, renders and material specification.

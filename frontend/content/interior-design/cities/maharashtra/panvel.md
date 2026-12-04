@@ -109,3 +109,7 @@ Moisture-resistant plywood with sealed edges, laminate or acrylic shutters and c
 ### Should I move the builder's electrical points?
 
 Move any that do not suit your furniture layout, before painting and before wardrobes are built. It is much cheaper at this stage.
+
+### Can 2BHK Interiors design my home in Panvel?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Panvel, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Panvel prices and builds from our dimensioned drawings, renders and material specification.

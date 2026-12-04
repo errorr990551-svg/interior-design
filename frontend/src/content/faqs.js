@@ -11,7 +11,7 @@ export const homeFaqs = [
   },
   {
     q: 'How much does interior design cost in Bangalore?',
-    a: 'Our design fee depends on carpet area, number of rooms and the stages you choose. Execution (carpentry, civil work and furnishing) is priced separately by the contractor, using our drawings and material specification.',
+    a: 'Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by the contractor, using our drawings and material specification.',
   },
   {
     q: 'What should I share before the first consultation?',
@@ -80,8 +80,36 @@ export const servicesFaqs = [
     a: 'The fee depends on your home’s carpet area, the number of rooms and which stages you choose. After the first consultation you get a written, fixed quote before any work starts.',
   },
   {
-    q: 'Can I book just one service, like only a mood board?',
-    a: 'Yes. Each service can be booked on its own; a mood board alone is the quickest way to settle on a style, and you can add 2D and 3D later.',
+    q: 'What does the design fee cover, and what is priced separately?',
+    a: 'The design fee covers the design stages you book (mood board, 2D layout and 3D renders) and the handover package that comes out of them. Execution is not part of it: carpentry, civil work and furnishing are priced separately by the contractor who builds from our drawings and material specification.',
+  },
+  {
+    q: 'Can I book just one service or just one room?',
+    a: 'Yes to both. Each service can be booked on its own, and the fee is worked out room by room. For a one-room refresh where the existing layout already works, we can go straight from mood board to 3D. A mood board alone is the quickest way to settle on a style, and you can add 2D and 3D later.',
+  },
+  {
+    q: 'Can you design to my budget?',
+    a: 'Yes. You share a budget range at the first consultation, and it shapes the design and the materials we specify. We do not price execution ourselves: your contractor quotes from the drawings and material specification, so you know the build cost before work starts.',
+  },
+  {
+    q: 'How many rounds of changes are included?',
+    a: 'Mood boards and 2D layouts are revised until you sign them off. At the 3D stage, a revision round is included with each room’s renders. Changes cost least at these stages, on screen, before anything is built.',
+  },
+  {
+    q: 'What files do I get at handover?',
+    a: 'A palette and material board with colour codes; dimensioned CAD/PDF floor plans with furniture zoning, electrical switch points and plumbing positions; high-resolution 3D renders with day and evening lighting studies, plus walkthrough render files for whole-home projects; and a material specification sheet listing finish codes, wood species, paint shades and hardware models.',
+  },
+  {
+    q: 'Can I compare quotes from different contractors?',
+    a: 'Yes, and the handover package is made for it. When every contractor prices the same dimensioned drawings and the same material specification, their quotes can be compared like for like rather than on totals alone.',
+  },
+  {
+    q: 'Can you recommend a contractor?',
+    a: 'We work with execution contractors we trust, so ask about them at your consultation. You can also use your own contractor: the handover package is made so any contractor can price and build from it.',
+  },
+  {
+    q: 'Is there a warranty?',
+    a: '2BHK Interiors is a design studio and does not build, so warranties on carpentry, boards, hardware and installation come from your contractor and the product brands. Ask for each one in writing before you pay.',
   },
   {
     q: 'Do you handle execution?',

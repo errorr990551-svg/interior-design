@@ -65,6 +65,10 @@ export const SERVICE_PAGES = [
         q: 'What happens after the mood board is approved?',
         a: 'Usually the 2D layout, then 3D visualisation built on both. If you only wanted a direction, you can take the approved board to your own contractor or furniture shops.',
       },
+      {
+        q: 'How many changes can I make to the mood board?',
+        a: "The board is revised until it reads as your home, and only then signed off. It is the cheapest stage to change your mind, because nothing has been drawn to scale yet.",
+      },
     ],
   },
   {
@@ -125,6 +129,14 @@ export const SERVICE_PAGES = [
         q: 'Do you follow Vastu?',
         a: 'Yes, on request. We can plan the kitchen, pooja space, bed positions and entrance to Vastu guidelines while keeping the layout practical.',
       },
+      {
+        q: 'Who measures my home?',
+        a: "The builder's floor plan is the starting point, and dimensions are checked against the actual flat before anything is built. If your home is outside Bangalore, someone local, such as a family member or your contractor, takes the site measurements.",
+      },
+      {
+        q: 'Should I choose modular or carpenter-built furniture?',
+        a: 'Either can be built from our drawings. Modular units are made in a factory in set sizes and installed on site, which is usually quicker and gives a consistent finish. Carpenter-built furniture is made to measure on site, so it can follow odd corners and non-standard sizes. Many homes mix the two, for example a modular kitchen with carpenter-built wardrobes.',
+      },
     ],
   },
   {
@@ -181,6 +193,10 @@ export const SERVICE_PAGES = [
         q: 'Are the images in your portfolio photographs?',
         a: 'No. They are 3D renders, the same kind of visualisation you would review for your own home at this stage.',
       },
+      {
+        q: 'Do I get a 3D walkthrough?',
+        a: 'For whole-home projects, yes: walkthrough visualisation is included, and the walkthrough render files are part of the handover. Every project gets high-resolution renders of each room with day and evening lighting studies.',
+      },
     ],
   },
   {
@@ -236,6 +252,14 @@ export const SERVICE_PAGES = [
       {
         q: 'Can we meet in person?',
         a: 'In Bangalore, yes: consultations can be in person or over a call. Elsewhere, the design runs online.',
+      },
+      {
+        q: 'Is online interior design as good as having a designer visit?',
+        a: 'For the design itself, the stages are the same: decisions are made on the mood board, the scaled 2D plan and the 3D renders, and you review those on a video call just as you would across a table. What online design cannot do is measure or build, so you need someone local for site measurement and a contractor to execute.',
+      },
+      {
+        q: "Who takes the measurements if you can't visit?",
+        a: "Someone local, such as a family member or your contractor. The builder's floor plan is enough to start the design, and dimensions are confirmed on site before carpentry or civil work begins.",
       },
     ],
   },

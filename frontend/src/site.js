@@ -198,6 +198,14 @@ function organization() {
     image: `${SITE_URL}${OG_IMAGE.url}`,
     description: ROUTES[0].description,
     priceRange: '₹₹₹',
+    knowsAbout: [
+      'Residential interior design',
+      '2BHK interior design',
+      'Interior design mood boards',
+      '2D space planning',
+      '3D interior visualisation',
+      'Online interior design',
+    ],
     areaServed: [
       { '@type': 'Country', name: 'India' },
       { '@type': 'City', name: 'Bengaluru' },

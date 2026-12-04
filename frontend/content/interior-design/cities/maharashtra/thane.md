@@ -109,3 +109,7 @@ Compare the builder's electrical and plumbing drawings with what is on site, tes
 ### Do I need society permission for interior work in Thane?
 
 Most societies require an application, set working hours and lift rules, and specify debris disposal. Get the rules in writing and share them with your designer before the schedule is fixed.
+
+### Can 2BHK Interiors design my home in Thane?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Thane, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Thane prices and builds from our dimensioned drawings, renders and material specification.

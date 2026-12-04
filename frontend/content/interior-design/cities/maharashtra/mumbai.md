@@ -109,3 +109,7 @@ Usually yes, at least for working hours, lift use and debris removal, and often 
 ### Why does mould appear behind my wardrobe after the monsoon?
 
 External walls absorb moisture during the rains, and a wardrobe fixed flat against them traps that damp. Fix any seepage first, leave a small air gap behind the unit and use a moisture-resistant board with a laminated back panel.
+
+### Can 2BHK Interiors design my home in Mumbai?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Mumbai, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Mumbai prices and builds from our dimensioned drawings, renders and material specification.

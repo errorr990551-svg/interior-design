@@ -115,3 +115,7 @@ If guests stay over regularly, yes. Choose one with a proper mattress and storag
 ### When should waterproofing be done?
 
 Before the monsoon, and before any furniture is built against the affected walls. At the nearest IMD observatory, about 96% of the year's rain falls from June to September{{f:kalyan-dombivli-imd-monsoon}}.
+
+### Can 2BHK Interiors design my home in Kalyan-Dombivli?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Kalyan-Dombivli, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Kalyan-Dombivli prices and builds from our dimensioned drawings, renders and material specification.

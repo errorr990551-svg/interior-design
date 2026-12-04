@@ -116,3 +116,7 @@ Give it one clear job: a guest room, a study or a store room. Mixing all three u
 ### Is solid wood a good choice in Chandrapur?
 
 Use it sparingly. The swing from a very wet monsoon to dry summer evenings makes solid wood shrink and swell, so engineered boards with sealed edges are safer for large panels.
+
+### Can 2BHK Interiors design my home in Chandrapur?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Chandrapur, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Chandrapur prices and builds from our dimensioned drawings, renders and material specification.

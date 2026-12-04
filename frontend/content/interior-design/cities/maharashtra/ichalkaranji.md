@@ -113,3 +113,7 @@ Leave a small air gap behind wardrobes and beds on outer walls, ventilate the ro
 ### Should I spend more on hardware or on decor?
 
 On hardware. Good hinges and channels keep furniture working for years; decor can be added later.
+
+### Can 2BHK Interiors design my home in Ichalkaranji?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Ichalkaranji, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Ichalkaranji prices and builds from our dimensioned drawings, renders and material specification.

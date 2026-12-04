@@ -154,3 +154,7 @@ Not always. Many quotes cover only the furniture, with painting, false ceilings,
 ### How do I compare quotes from different designers?
 
 Make sure they are drawn on the same measured plan and itemised to the same level: unit sizes, board grade and brand, shutter finish, hardware brand and countertop. Then compare the payment stages, the written warranty and the dated schedule, not just the total.
+
+### Can 2BHK Interiors design my home in Pune?
+
+Yes. 2BHK Interiors is a residential design studio based in Bangalore that designs homes across India. For a home in Pune, the consultation, mood board, scaled floor plan and photorealistic renders all run over video calls. Site measurement and building happen locally: someone you trust, such as a family member or your contractor, takes the measurements, and a contractor in Pune prices and builds from our dimensioned drawings, renders and material specification.
