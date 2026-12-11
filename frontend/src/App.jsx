@@ -7,6 +7,7 @@ import ServicesPage from './pages/ServicesPage';
 import PortfolioPage from './pages/PortfolioPage';
 import ConsultationModal from './components/ConsultationModal';
 import ProjectModal from './components/ProjectModal';
+import WhatsAppButton from './components/WhatsAppButton';
 import NotFoundPage from './pages/NotFoundPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
 import TwoBhkGuidePage from './pages/TwoBhkGuidePage';
@@ -195,6 +196,8 @@ export default function App({ initialPath }) {
         onNavigate={handleNavigate}
         onOpenConsultation={handleOpenConsultation}
       />
+
+      <WhatsAppButton />
 
       {/* Interactive Booking Modal */}
       <ConsultationModal

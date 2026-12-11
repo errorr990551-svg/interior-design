@@ -1,6 +1,10 @@
 import { useState } from 'react';
 import { X, CheckCircle2, ArrowRight, Loader2, AlertCircle } from 'lucide-react';
 import { submitContact } from '../lib/contact';
+import { leadSource, track } from '../lib/leads';
+
+const HOME_TYPES = ['1BHK', '2BHK', '3BHK', '4BHK or larger', 'Villa / independent house'];
+const BUDGETS = ['Under ₹5 lakh', '₹5–10 lakh', '₹10–20 lakh', 'Over ₹20 lakh', 'Not sure yet'];
 
 export default function ConsultationModal({ isOpen, onClose }) {
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -12,6 +16,8 @@ export default function ConsultationModal({ isOpen, onClose }) {
     email: '',
     phone: '',
     company: '',
+    homeType: '',
+    budget: '',
     message: '',
     website: '', // honeypot: hidden from people, filled in by spam bots
   });
@@ -24,7 +30,15 @@ export default function ConsultationModal({ isOpen, onClose }) {
     setError(null);
 
     try {
-      await submitContact(formData);
+      // The contact API takes name, email, phone, company and message, so the extra
+      // answers and the page the lead came from travel at the top of the message.
+      const { homeType, budget, ...fields } = formData;
+      const page = leadSource();
+      const details = [homeType && `Home: ${homeType}`, budget && `Budget: ${budget}`, page && `Page: ${page}`]
+        .filter(Boolean)
+        .join(' | ');
+      await submitContact({ ...fields, message: [details, formData.message].filter(Boolean).join('\n\n') });
+      track('generate_lead', { form: 'consultation', home_type: homeType || 'not given', budget: budget || 'not given' });
       setFormSubmitted(true);
     } catch (err) {
       console.error('Consultation form submission error:', err);
@@ -42,6 +56,8 @@ export default function ConsultationModal({ isOpen, onClose }) {
       email: '',
       phone: '',
       company: '',
+      homeType: '',
+      budget: '',
       message: '',
       website: '',
     });
@@ -176,7 +192,49 @@ export default function ConsultationModal({ isOpen, onClose }) {
                 </div>
               </div>
 
-              {/* Row 3: Project Notes / Vision */}
+              {/* Row 3: Home type & budget */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label htmlFor="consult-home-type" className="block text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-2">
+                    Home Type (Optional)
+                  </label>
+                  <select
+                    id="consult-home-type"
+                    name="homeType"
+                    value={formData.homeType}
+                    onChange={(e) => setFormData({ ...formData, homeType: e.target.value })}
+                    className="w-full bg-neutral-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-white transition-colors"
+                  >
+                    <option value="">Select</option>
+                    {HOME_TYPES.map((o) => (
+                      <option key={o} value={o}>
+                        {o}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div>
+                  <label htmlFor="consult-budget" className="block text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-2">
+                    Interiors Budget (Optional)
+                  </label>
+                  <select
+                    id="consult-budget"
+                    name="budget"
+                    value={formData.budget}
+                    onChange={(e) => setFormData({ ...formData, budget: e.target.value })}
+                    className="w-full bg-neutral-900 border border-white/15 px-4 py-3 text-sm text-white focus:outline-none focus:border-white transition-colors"
+                  >
+                    <option value="">Select</option>
+                    {BUDGETS.map((o) => (
+                      <option key={o} value={o}>
+                        {o}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+
+              {/* Row 4: Project Notes / Vision */}
               <div>
                 <label htmlFor="consult-message" className="block text-xs font-semibold uppercase tracking-wider text-neutral-400 mb-2">
                   Project Notes / Vision

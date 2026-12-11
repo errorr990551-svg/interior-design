@@ -2,6 +2,7 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import App from './App';
 import './index.css';
+import { loadAnalytics } from './lib/leads';
 
 const root = document.getElementById('root');
 const app = (
@@ -16,3 +17,5 @@ if (root.firstElementChild) {
 } else {
   ReactDOM.createRoot(root).render(app);
 }
+
+loadAnalytics();

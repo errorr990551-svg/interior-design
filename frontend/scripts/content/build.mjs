@@ -54,6 +54,19 @@ function insertImages(html, images = {}, file = '') {
   });
 }
 
+// Lead tools from data/site.config.json ("leads"); empty values leave them out of the page.
+const LEADS = config.leads || {};
+const GA_ID = /^G-[A-Z0-9]+$/.test((LEADS.gaMeasurementId || '').trim()) ? LEADS.gaMeasurementId.trim() : '';
+const WA_NUMBER = (LEADS.whatsappNumber || '').replace(/\D/g, '');
+const waUrl = () => (WA_NUMBER ? `https://wa.me/${WA_NUMBER}${LEADS.whatsappMessage ? `?text=${encodeURIComponent(LEADS.whatsappMessage)}` : ''}` : '');
+const gaTag = () =>
+  GA_ID && MODE !== 'preview'
+    ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>\n<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');</script>`
+    : '';
+const waButton = () =>
+  waUrl()
+    ? `<a class="wa" href="${esc(waUrl())}" target="_blank" rel="noopener noreferrer" aria-label="Chat with ${esc(config.siteName)} on WhatsApp" onclick="window.gtag&&gtag('event','whatsapp_click',{page:location.pathname})">WhatsApp us</a>`
+    : '';
 const leadUrl = () => (config.leadUrl ? config.leadUrl + (config.leadUrlParams || '') : '');
 
 function nearbyFor(c, alreadyLinked) {
@@ -126,7 +139,7 @@ aside.side{position:sticky;top:96px;display:flex;flex-direction:column;gap:20px}
 .toc ol{list-style:none;padding:0 0 14px;margin:0;counter-reset:t}.toc li{counter-increment:t;margin:0;border-top:1px solid #f0eee9}.toc li:first-child{border-top:0}
 .toc a{display:flex;gap:10px;padding:9px 0;font-size:14px;line-height:1.45;color:#3f3f3f;text-decoration:none}.toc a:before{content:counter(t,decimal-leading-zero);font:600 11px/2 Syne,sans-serif;color:#b45309}.toc a:hover{color:var(--ink)}
 .side-cta{background:var(--dark);color:#e5e5e5;border-radius:20px;padding:26px 24px}.side-cta p{margin:12px 0 20px;font-size:15px;line-height:1.6;color:#d4d4d4}.side-cta .t{font:700 20px/1.25 Syne,sans-serif;color:#fff;margin:12px 0 8px}.side-cta .btn{width:100%;justify-content:center}
-.mcta{display:none}
+.mcta{display:none}.wa{position:fixed;right:20px;bottom:20px;z-index:41;background:#25d366;color:#000;font-weight:600;font-size:14px;line-height:1;padding:14px 18px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3)}.wa:hover{background:#1ebe5b}
 /* hubs */
 .hub{padding-top:56px;padding-bottom:88px}.hub h2{font-weight:700;font-size:clamp(24px,3vw,32px);color:var(--ink);margin:0 0 24px;letter-spacing:-.015em}.hub h2 a{color:inherit;text-decoration:none}.hub section+section{margin-top:64px}
 .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
@@ -142,7 +155,7 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 8px}
 footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340px;font-size:13px;margin:18px 0}footer.site .bottom{padding-top:24px;font-size:12px;color:#737373;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .draft{background:#7f1d1d;color:#fee2e2;padding:8px 16px;text-align:center;font-size:14px}
 @media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta{display:none}article{max-width:none}
- .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}body.has-mcta{padding-bottom:76px}}
+ .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}body.has-mcta{padding-bottom:76px}body.has-mcta .wa{bottom:84px}}
 @media (max-width:900px){header.site nav.main,header.site .btn-o{display:none}.mnav{display:block}footer.site .cols{grid-template-columns:1fr 1fr}footer.site .brand{grid-column:1/-1}footer.site .cities{columns:2}}
 @media (max-width:560px){.in{padding-left:16px;padding-right:16px}.hero{padding:28px 0 44px}.cta{padding:32px 24px;border-radius:20px}footer.site .cols{grid-template-columns:1fr}.logo b{font-size:21px}.logo span{font-size:14px}}`;
 
@@ -195,6 +208,7 @@ ${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
+${gaTag()}
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 <style>${CSS}</style>
 </head>
@@ -208,6 +222,7 @@ ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}
 ${body}
 ${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">Book a design consultation ${ARROW}</a>` : ''}
 ${siteFooter()}
+${waButton()}
 <script>try{if(matchMedia('(max-width:1060px)').matches)document.querySelectorAll('details.toc').forEach(function(d){d.removeAttribute('open')});document.querySelectorAll('.mnav .drawer a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})}catch(e){}</script>
 </body>
 </html>
