@@ -232,7 +232,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
               </li>
               <li>
                 <a
-                  href="/pptt.pdf"
+                  href="/2bhk-interiors-portfolio.pdf"
                   download="2BHK_Interiors_Portfolio_Presentation.pdf"
                   className="text-xs text-amber-300 font-semibold hover:text-amber-200 transition-colors inline-flex items-center gap-1"
                 >

@@ -44,7 +44,7 @@ export default function PortfolioPage({ onOpenConsultation, onNavigateHome, onSe
 
             <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
               <a
-                href="/pptt.pdf"
+                href="/2bhk-interiors-portfolio.pdf"
                 download="2BHK_Interiors_Portfolio_Presentation.pdf"
                 className="w-full inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-black font-bold text-xs uppercase tracking-widest px-6 py-4 rounded-full transition-all shadow-lg cursor-pointer"
               >
@@ -53,7 +53,7 @@ export default function PortfolioPage({ onOpenConsultation, onNavigateHome, onSe
               </a>
 
               <a
-                href="/pptt.pdf"
+                href="/2bhk-interiors-portfolio.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-xs uppercase tracking-widest px-6 py-3.5 rounded-full transition-all"
@@ -165,7 +165,7 @@ export default function PortfolioPage({ onOpenConsultation, onNavigateHome, onSe
             {/* The deck is a large PDF, so it only loads when the visitor asks for it. */}
             {showDeck ? (
               <iframe
-                src="/pptt.pdf#toolbar=1&navpanes=0&view=FitH"
+                src="/2bhk-interiors-portfolio.pdf#toolbar=1&navpanes=0&view=FitH"
                 title="2BHK Interiors portfolio presentation"
                 className="w-full h-full border-0 bg-neutral-900"
               />
@@ -196,11 +196,11 @@ export default function PortfolioPage({ onOpenConsultation, onNavigateHome, onSe
             <div className="flex items-center gap-4">
               <span>Having trouble displaying inline?</span>
               <a
-                href="/pptt.pdf"
+                href="/2bhk-interiors-portfolio.pdf"
                 download="2BHK_Interiors_Portfolio_Presentation.pdf"
                 className="text-amber-300 hover:underline font-bold"
               >
-                Direct Download (pptt.pdf)
+                Direct Download (2bhk-interiors-portfolio.pdf)
               </a>
             </div>
           </div>

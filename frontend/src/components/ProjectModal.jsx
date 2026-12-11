@@ -4,7 +4,7 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
   if (!project && !imageUrl) return null;
 
   const isPdf = project?.isPdf || project?.pdfUrl;
-  const pdfPath = project?.pdfUrl || '/pptt.pdf';
+  const pdfPath = project?.pdfUrl || '/2bhk-interiors-portfolio.pdf';
   const displayImage = project ? project.image : imageUrl;
   const displayTitle = project ? project.title : 'Portfolio room';
   const displayType = project ? project.type : '3D visualisation';
@@ -75,7 +75,7 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
                   download="2BHK_Interiors_Portfolio_Presentation.pdf"
                   className="text-amber-300 hover:underline font-semibold"
                 >
-                  Click here to download pptt.pdf directly
+                  Click here to download the portfolio PDF directly
                 </a>
               </div>
             </div>
