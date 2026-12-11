@@ -1,5 +1,5 @@
 {
-  "_readme": "Settings for the /interior-design/ city guides. QA blocks publishing while the author has TODOs or there is no leadUrl. disclosure is optional text shown under the byline (leave empty for none).",
+  "_readme": "Site-wide settings. leadUrl, author and disclosure drive the /interior-design/ city guides (QA blocks publishing while the author has TODOs or there is no leadUrl; disclosure is optional text under the byline). leads turns on lead tools across the whole site: gaMeasurementId is the GA4 ID (G-XXXXXXXXXX), whatsappNumber is the WhatsApp Business number with country code, digits only (e.g. 919876543210). Leave either empty to hide it.",
   "siteUrl": "https://2bhkinteriors.in",
   "siteName": "2BHK Interiors",
   "leadUrl": "/#consultation",
@@ -10,5 +10,10 @@
     "url": "https://2bhkinteriors.in/about/"
   },
   "reviewer": null,
-  "disclosure": ""
+  "disclosure": "",
+  "leads": {
+    "gaMeasurementId": "",
+    "whatsappNumber": "",
+    "whatsappMessage": "Hi 2BHK Interiors, I'd like to talk about designing my home."
+  }
 }
