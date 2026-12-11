@@ -17,6 +17,9 @@ ErrorDocument 404 /404.html
   # The city guides used to have their own sitemap; everything is in sitemap.xml now
   RewriteRule ^sitemap-interior-design\.xml$ /sitemap.xml [R=301,L]
 
+  # One portfolio deck: the old file name points to the current one
+  RewriteRule ^pptt\.pdf$ /2bhk-interiors-portfolio.pdf [R=301,L]
+
   # /index.html -> / (and /about/index.html -> /about/) so each page has a single URL
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
   RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
