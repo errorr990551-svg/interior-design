@@ -84,13 +84,17 @@ export function loadFacts(slug) {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : { facts: [] };
 }
 
-export function loadGuides() {
-  const dir = path.join(CONTENT, 'guides');
-  if (!fs.existsSync(dir)) return [];
-  return fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => {
-    const { data, content } = matter(fs.readFileSync(path.join(dir, f), 'utf8'));
+// Blog posts: content/blog/{slug}.md -> /blog/{slug}/. Front matter carries status
+// (drafted | published), category, published/updated dates and images.
+export const BLOG = '/blog';
+export const BLOG_CONTENT = path.join(ROOT, 'content', 'blog');
+export function loadPosts() {
+  if (!fs.existsSync(BLOG_CONTENT)) return [];
+  return fs.readdirSync(BLOG_CONTENT).filter((f) => f.endsWith('.md')).sort().map((f) => {
+    const file = path.join(BLOG_CONTENT, f);
+    const { data, content } = matter(fs.readFileSync(file, 'utf8'));
     const slug = f.replace(/\.md$/, '');
-    return { slug, meta: data, body: content, url: `${SECTION}/guides/${slug}/`, status: data.status || 'drafted' };
+    return { slug, meta: data, body: content, file, url: `${BLOG}/${slug}/`, status: data.status || 'drafted' };
   });
 }
 

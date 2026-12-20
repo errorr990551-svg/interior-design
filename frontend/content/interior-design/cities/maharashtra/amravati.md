@@ -95,6 +95,8 @@ Amravati district had a per capita income of ₹1,91,401 in 2023-24, 20th of the
 
 **Keep a home file.** Laminate codes, paint shades and hardware brands make repairs and additions simple years later.
 
+If you are still weighing options, our guides to [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) and [ways to save on 2BHK interiors](/blog/save-money-on-2bhk-interiors/) can help.
+
 ## Frequently asked questions
 
 ### Is it worth paying more for better plywood?

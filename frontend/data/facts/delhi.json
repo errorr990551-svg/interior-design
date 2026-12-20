@@ -1,0 +1,156 @@
+{
+ "city": "Delhi",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-rain",
+   "claim": "IMD's New Delhi (Safdarjung) observatory records an average of 758.9 mm of rain a year over 40.6 rainy days (1991–2020 normals).",
+   "quote": "STATION : NEW DELHI (SAFDARJUNG) ... ANNUAL TOTAL OR MEAN I 984.5 22.2 18.5 31.4 18.9 44.8 3.1 47.2 29 -0.6 16 71 19.9 2.5 1.2 758.9 40.6 1534.3 256.2 285.2 5 6.7",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-monsoon",
+   "claim": "June to September bring 80.6, 195.8, 226.8, 128.0 mm, 631.2 mm in total, which is about 83% of Delhi's annual 758.9 mm.",
+   "quote": "JUN I 975.9 31.4 25.1 39.0 27.7 43.7 22.2 46.7 17 18.0 17 59 26.9 3.0 1.4 80.6 4.8 414.8 0.0 235.5 28 8.8 | JUL I 975.0 29.9 26.5 35.6 27.5 40.1 24.3 45.0 1 20.3 1 76 32.0 4.9 2.7 195.8 9.7 632.2 4.1 266.2 21 7.8 | AUG I 977.4 28.8 26.1 34.2 26.7 37.4 23.7 42.0 12 21.6 21 80 31.8 4.9 2.6 226.8 10.2 583.3 0.0 184.0 2 7.4 | SEP I 981.6 27.5 24.4 34.1 25.0 37.1 21.9 40.6 16 17.3 26 76 28.3 2.9 1.5 128.0 5.5 492.3 0.0 285.2 5 6.6",
+   "note": "631.2 / 758.9 = 83.2%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 83,
+   "total": 631.2
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-wettest",
+   "claim": "August is Delhi's wettest month, with 226.8 mm of rain over 10.2 rainy days on average.",
+   "quote": "AUG I 977.4 28.8 26.1 34.2 26.7 37.4 23.7 42.0 12 21.6 21 80 31.8 4.9 2.6 226.8 10.2 583.3 0.0 184.0 2 7.4",
+   "month": "AUG"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-dry",
+   "claim": "From October to February, Delhi averages 66.9 mm of rain in total (14.1, 4.1, 8.0, 19.2, 21.5 mm), the driest five-month stretch of the year.",
+   "quote": "OCT I 987.4 22.9 19.6 33.0 19.5 36.1 15.0 39.4 17 9.4 31 72 20.5 0.8 0.3 14.1 0.8 238.3 0.0 172.7 1 4.1 | NOV I 990.8 16.1 13.9 28.4 13.0 32.2 8.8 36.1 3 3.9 28 77 14.4 0.9 0.3 4.1 0.4 100.1 0.0 93.4 27 3.9 | DEC I 992.6 10.7 9.5 22.8 8.4 27.3 4.5 30.0 1 1.1 26 84 11.0 2.1 1.1 8.0 0.6 134.4 0.0 75.7 3 4.9 | JAN I 992.5 9.6 8.6 20.1 7.5 25.8 3.5 30.0 29 -0.6 16 88 10.6 3.5 2.2 19.2 1.7 173.2 0.0 116.8 28 6.3 | FEB I 990.3 13.0 11.5 24.2 10.6 29.5 6.0 34.1 26 1.6 9 82 12.5 2.2 0.9 21.5 1.5 153.4 0.0 104.1 21 6.9",
+   "window": [
+    "OCT",
+    "FEB"
+   ],
+   "total": 66.9
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-heat",
+   "claim": "May is Delhi's hottest month, with an average daily maximum of 39.9 °C.",
+   "quote": "MAY I 979.4 30.6 22.1 39.9 25.8 44.3 20.5 47.2 29 15.2 2 46 19.9 1.6 0.7 29.4 2.7 165.0 0.0 60.0 2 8.5",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-winter",
+   "claim": "January nights in Delhi average a minimum of 7.5 °C.",
+   "quote": "JAN I 992.5 9.6 8.6 20.1 7.5 25.8 3.5 30.0 29 -0.6 16 88 10.6 3.5 2.2 19.2 1.7 173.2 0.0 116.8 28 6.3",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "delhi-imd-humidity",
+   "claim": "Delhi's average relative humidity peaks in August at 80% at 08:30 and 68% at 17:30, and is lowest in April at 48% and 25%.",
+   "quote": "AUG I 977.4 28.8 26.1 34.2 26.7 37.4 23.7 42.0 12 21.6 21 80 31.8 4.9 2.6 226.8 10.2 583.3 0.0 184.0 2 7.4 II 974.5 32.2 27.3 1987 2005 68 32.2 5.5 3.3 1961 1961 | APR I 983.7 26.2 18.9 36.5 21.3 41.4 16.3 45.6 29 10.7 2 48 16.2 1.7 0.6 12.5 1.0 183.5 0.0 134.0 16 7.8 II 980.2 34.9 20.9 1941 1965 25 13.9 2.3 0.9 1983 1983",
+   "peak": "AUG",
+   "low": "APR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "delhi-census",
+   "claim": "The Delhi Municipal Corporation (urban) area had 11,034,555 residents in the 2011 Census.",
+   "quote": "Corporation (Urban) $ ... 2011 ... 11034555"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "delhi-kf-sales",
+   "claim": "Delhi NCR recorded 24,862 residential sales in H1 2026, down 7% year on year, and 23,877 launches, down 5%.",
+   "quote": "In H1 2026, residential sales stood at 24,862 units, reflecting a 7% decline from the 26,795 units recorded during the corresponding period last year. ... new launches declined by 5% YoY in H1 2026, from 25,233 units to 23,877 units."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "delhi-kf-price",
+   "claim": "The average residential price in Delhi was INR 26,027 per sq ft in H1 2026, up 18% year on year.",
+   "quote": "RESIDENTIAL PRICE MOVEMENT IN SELECT LOCATIONS ... Delhi 2,80,152 (26,027) 18%"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "delhi-kf-segment",
+   "claim": "Homes priced INR 20–50 million made up 60% of Delhi NCR launches and 43% of sales in H1 2026, the highest share ever recorded for that bracket in a half-year.",
+   "quote": "The INR 20-50 mn housing segment emerged as the dominant force in H1 2026, accounting for 60% of all residential launches and 43% of total sales which was the highest share ever recorded for the category in a single half-year period."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "delhi-kf-noida",
+   "claim": "Noida and Greater Noida together accounted for 28% of Delhi NCR launches and 35% of sales in H1 2026.",
+   "quote": "Noida and Greater Noida collectively accounted for 28% of new residential launches and 35% of total sales across Delhi NCR in H1 2026"
+  }
+ ]
+}

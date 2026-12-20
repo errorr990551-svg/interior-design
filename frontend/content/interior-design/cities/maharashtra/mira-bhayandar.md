@@ -94,6 +94,8 @@ For the state's income statistics, Mira-Bhayandar falls in Thane district, which
 
 **Get the schedule and warranty in writing.** Ask how the schedule handles the June to September rains{{f:mira-bhayandar-imd-monsoon}}.
 
+If you are still weighing options, our guides to [the questions to ask an interior designer](/blog/questions-to-ask-an-interior-designer/) and [how interior designers charge](/blog/how-interior-designers-charge/) can help.
+
 ## Frequently asked questions
 
 ### Why do hinges rust in Mira Road flats?

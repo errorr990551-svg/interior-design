@@ -1,0 +1,143 @@
+{
+ "city": "Gurugram",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-rain",
+   "claim": "IMD's Gurugram observatory records an average of 648.6 mm of rain a year over 34.2 rainy days (1991–2020 normals).",
+   "quote": "STATION : GURUGRAM ... ANNUAL TOTAL OR MEAN I 984.4 22.4 18.6 31.2 17.7 45.7 3.0 49.0 10 -0.4 5 648.6 34.2 1698.2 278.2 282.2 14",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-monsoon",
+   "claim": "June to September bring 79.2, 135.5, 211.4, 120.2 mm, 546.3 mm in total, which is about 84% of Gurugram's annual 648.6 mm.",
+   "quote": "JUN I 975.4 31.0 25.0 39.3 26.7 45.0 21.6 47.5 9 19.1 4 79.2 4.3 266.1 0.0 261.2 30 | JUL I 974.1 29.6 26.4 35.9 26.7 40.6 23.5 45.0 5 21.0 10 135.5 7.6 617.4 31.0 282.2 14 | AUG I 976.8 28.3 26.2 33.9 25.8 38.1 23.1 41.0 12 21.2 20 211.4 8.5 673.6 3.1 166.2 9 | SEP I 981.2 27.6 24.5 33.4 24.4 37.2 21.8 41.2 16 13.9 24 120.2 5.5 419.4 0.0 257.4 2",
+   "note": "546.3 / 648.6 = 84.2%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 84,
+   "total": 546.3
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-wettest",
+   "claim": "August is Gurugram's wettest month, with 211.4 mm of rain over 8.5 rainy days on average.",
+   "quote": "AUG I 976.8 28.3 26.2 33.9 25.8 38.1 23.1 41.0 12 21.2 20 211.4 8.5 673.6 3.1 166.2 9",
+   "month": "AUG"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-dry",
+   "claim": "From December to April, Gurugram averages 53.0 mm of rain in total (11.0, 13.5, 16.9, 3.4, 8.2 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 993.1 12.0 10.8 22.5 7.5 26.6 3.5 30.2 1 -0.4 5 11.0 0.8 69.5 0.0 33.8 30 | JAN I 992.4 11.5 10.4 20.1 6.9 25.0 3.9 28.0 29 0.0 11 13.5 1.2 29.8 0.0 28.8 29 | FEB I 990.2 14.1 11.8 23.8 9.5 29.2 4.9 33.5 17 0.9 11 16.9 1.2 122.0 0.0 49.2 28 | MAR I 987.1 20.2 15.8 29.9 14.0 35.7 8.6 39.5 31 3.7 1 3.4 0.5 90.8 0.0 61.2 11 | APR I 983.5 26.5 19.1 36.9 19.6 42.9 14.5 44.8 28 9.2 2 8.2 0.6 157.2 0.0 123.4 16",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 53.0
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-heat",
+   "claim": "May is Gurugram's hottest month, with an average daily maximum of 40.9 °C.",
+   "quote": "MAY I 979.3 30.1 21.9 40.9 24.6 45.0 19.1 49.0 10 14.8 14 22.7 1.7 112.8 0.0 58.0 2",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "gurugram-imd-winter",
+   "claim": "January nights in Gurugram average a minimum of 6.9 °C.",
+   "quote": "JAN I 992.4 11.5 10.4 20.1 6.9 25.0 3.9 28.0 29 0.0 11 13.5 1.2 29.8 0.0 28.8 29",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "gurugram-census",
+   "claim": "Gurgaon (now Gurugram) had 876,969 residents in the 2011 Census.",
+   "quote": "(i) Gurgaon  @ ... 2011 ... 876969"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "gurugram-kf-share",
+   "claim": "Gurugram accounted for 50% of all new residential launches and 42% of sales in Delhi NCR in H1 2026.",
+   "quote": "Gurugram retained its position as the dominant residential market within Delhi NCR during H1 2026, accounting for 50% of all new launches and 42% of total sales recorded across the region."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "gurugram-kf-price",
+   "claim": "Gurugram's average residential price was INR 18,354 per sq ft in H1 2026, up 6% year on year.",
+   "quote": "RESIDENTIAL PRICE MOVEMENT IN SELECT LOCATIONS ... Gurugram 1,97,561 (18,354) 6%"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "gurugram-kf-premium",
+   "claim": "Nearly all new projects launched in Gurugram in H1 2026 were priced above INR 20 million.",
+   "quote": "Notably, Gurugram's launch pipeline remained heavily concentrated in the premium and luxury segments, with nearly all new projects introduced above the INR 20 million price bracket."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "gurugram-kf-corridors",
+   "claim": "Knight Frank names the Dwarka Expressway, Manesar, Golf Course Road, New Gurugram and Sector 71 among the locations of notable Gurugram launches in H1 2026.",
+   "quote": "Development activity remained concentrated across key growth corridors, particularly the Dwarka Expressway ... M3M Forestia in Manesar, Godrej Samaris along Golf Course Road, Ashiana Aaroham, Eldeco Terra and Sol in New Gurugram, as well as Tonino Lamborghini Residences by Signature Global in Sector 71"
+  }
+ ]
+}

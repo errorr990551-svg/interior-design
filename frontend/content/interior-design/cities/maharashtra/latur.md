@@ -94,6 +94,8 @@ Latur district had a per capita income of ₹1,93,152 in 2023-24, 19th of the 34
 
 **Ask how the schedule handles September.** And get the warranty in writing.
 
+Two guides on our blog go further: [how to compare interior design quotes](/blog/compare-interior-design-quotes/), and [what belongs in an interior contract](/blog/interior-design-contract-and-payments/).
+
 ## Frequently asked questions
 
 ### Why use Udgir's weather data for Latur?

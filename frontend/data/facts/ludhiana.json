@@ -1,0 +1,112 @@
+{
+ "city": "Ludhiana",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-rain",
+   "claim": "IMD's Ludhiana observatory records an average of 791.1 mm of rain a year over 40.6 rainy days (1991–2020 normals).",
+   "quote": "STATION : LUDHIANA ... ANNUAL TOTAL OR MEAN I 980.8 20.9 17.9 29.9 17.2 44.6 1.5 47.9 17 -2.2 25 76 19.6 2.1 1.0 791.1 40.6 1388.5 239.6 354.3 4 4.3",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-monsoon",
+   "claim": "June to September bring 87.4, 217.1, 187.2, 138.4 mm, 630.1 mm in total, which is about 80% of Ludhiana's annual 791.1 mm.",
+   "quote": "JUN I 971.9 30.5 24.4 38.0 26.1 43.7 20.9 47.9 17 18.0 20 60 25.7 2.1 1.0 87.4 4.9 267.0 0.0 134.3 30 6.6 | JUL I 971.4 29.1 26.3 34.1 26.6 38.3 22.6 46.0 2 12.6 31 80 32.0 3.9 1.8 217.1 8.6 558.7 22.7 246.7 13 5.5 | AUG I 973.5 28.4 26.2 33.4 25.9 36.2 22.4 41.4 31 8.6 14 83 32.4 3.8 1.8 187.2 8.7 443.0 0.0 171.2 28 4.4 | SEP I 978.1 26.8 24.5 33.1 23.5 35.8 19.5 40.9 3 15.5 25 82 29.0 1.9 0.9 138.4 5.5 699.1 0.0 344.7 26 3.4",
+   "note": "630.1 / 791.1 = 79.6%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 80,
+   "total": 630.1
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-wettest",
+   "claim": "July is Ludhiana's wettest month, with 217.1 mm of rain over 8.6 rainy days on average.",
+   "quote": "JUL I 971.4 29.1 26.3 34.1 26.6 38.3 22.6 46.0 2 12.6 31 80 32.0 3.9 1.8 217.1 8.6 558.7 22.7 246.7 13 5.5",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-dry",
+   "claim": "From October to February, Ludhiana averages 95.5 mm of rain in total (18.8, 3.9, 8.6, 28.0, 36.2 mm), the driest five-month stretch of the year.",
+   "quote": "OCT I 983.7 21.9 19.4 31.9 17.3 34.7 12.9 39.4 7 8.4 31 78 20.7 0.5 0.2 18.8 1.0 587.5 0.0 354.3 4 2.5 | NOV I 987.0 14.8 13.4 27.1 11.2 30.6 7.0 35.8 2 0.3 30 84 14.3 0.8 0.3 3.9 0.4 86.1 0.0 50.0 4 2.3 | DEC I 988.7 9.0 8.4 20.9 6.8 25.7 2.9 29.2 2 0.1 25 91 10.6 1.9 1.3 8.6 0.9 127.1 0.0 115.0 9 2.7 | JAN I 988.6 7.8 7.3 17.9 6.1 23.4 2.0 29.2 30 -2.2 25 93 9.9 3.3 2.4 28.0 2.1 203.5 0.0 119.6 4 3.6 | FEB I 986.6 11.4 10.4 21.8 8.7 26.6 3.9 33.3 27 -0.1 2 88 12.0 2.5 1.1 36.2 2.9 168.9 0.0 83.2 19 4.3",
+   "window": [
+    "OCT",
+    "FEB"
+   ],
+   "total": 95.5
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-heat",
+   "claim": "May is Ludhiana's hottest month, with an average daily maximum of 39.0 °C.",
+   "quote": "MAY I 975.5 29.9 21.3 39.0 23.5 43.9 18.2 47.6 15 13.0 6 44 18.6 1.2 0.4 21.2 1.7 90.5 0.0 48.6 24 6.3",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-winter",
+   "claim": "January nights in Ludhiana average a minimum of 6.1 °C.",
+   "quote": "JAN I 988.6 7.8 7.3 17.9 6.1 23.4 2.0 29.2 30 -2.2 25 93 9.9 3.3 2.4 28.0 2.1 203.5 0.0 119.6 4 3.6",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ludhiana-imd-humidity",
+   "claim": "Ludhiana's average relative humidity peaks in January at 93% at 08:30 and 66% at 17:30, and is lowest in May at 44% and 26%.",
+   "quote": "JAN I 988.6 7.8 7.3 17.9 6.1 23.4 2.0 29.2 30 -2.2 25 93 9.9 3.3 2.4 28.0 2.1 203.5 0.0 119.6 4 3.6 II 987.0 15.5 12.1 2007 1964 66 11.5 2.4 1.1 1911 1911 | MAY I 975.5 29.9 21.3 39.0 23.5 43.9 18.2 47.6 15 13.0 6 44 18.6 1.2 0.4 21.2 1.7 90.5 0.0 48.6 24 6.3 II 972.4 37.1 22.5 1970 1977 26 16.2 1.1 0.4 1913 1999",
+   "peak": "JAN",
+   "low": "MAY"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "ludhiana-census",
+   "claim": "The city of Ludhiana had 1,618,879 residents in the 2011 Census.",
+   "quote": "Ludhiana ... 2011 ... 1618879"
+  }
+ ]
+}

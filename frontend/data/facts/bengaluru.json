@@ -1,0 +1,167 @@
+{
+ "city": "Bengaluru",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-rain",
+   "claim": "IMD's Bengaluru observatory records an average of 1077.6 mm of rain a year over 62.6 rainy days (1991–2020 normals).",
+   "quote": "STATION : BENGALURU ... ANNUAL TOTAL OR MEAN I 910.1 21.6 19.2 29.8 19.4 37.0 12.7 39.2 25 7.8 13 80 20.7 4.8 2.7 1077.6 62.6 1696.0 544.3 178.9 1 5.2",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-monsoon",
+   "claim": "June to September bring 110.3, 116.4, 162.7, 208.3 mm, 597.7 mm in total, which is about 55% of Bengaluru's annual 1077.6 mm.",
+   "quote": "JUN I 907.0 22.5 20.6 29.7 20.6 33.2 19.2 38.1 2 16.7 22 84 23.0 6.3 4.0 110.3 6.8 228.2 4.6 101.6 16 7.6 | JUL I 907.1 21.5 20.0 28.3 20.1 31.1 18.9 33.3 1 16.1 31 87 22.3 7.0 4.7 116.4 8.0 350.3 5.6 123.5 18 8.1 | AUG I 908.0 21.3 19.9 28.1 20.0 30.7 18.8 33.3 6 14.4 4 88 22.3 7.0 4.6 162.7 10.2 387.1 20.6 162.1 27 7.1 | SEP I 909.0 21.7 20.1 28.6 20.0 31.4 18.4 33.3 16 15.0 25 86 22.3 6.3 3.9 208.3 9.5 516.6 8.4 177.6 12 5.5",
+   "note": "597.7 / 1077.6 = 55.5%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 55,
+   "total": 597.7
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-wettest",
+   "claim": "September is Bengaluru's wettest month, with 208.3 mm of rain over 9.5 rainy days on average.",
+   "quote": "SEP I 909.0 21.7 20.1 28.6 20.0 31.4 18.4 33.3 16 15.0 25 86 22.3 6.3 3.9 208.3 9.5 516.6 8.4 177.6 12 5.5",
+   "month": "SEP"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-dry",
+   "claim": "From December to April, Bengaluru averages 100.5 mm of rain in total (15.4, 1.6, 7.1, 14.7, 61.7 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 912.7 18.7 16.6 26.9 16.4 29.5 13.3 31.1 17 8.9 29 80 17.5 4.2 2.3 15.4 1.3 119.2 0.0 68.0 15 4.7 | JAN I 912.9 18.4 16.1 28.4 16.1 31.2 13.4 32.8 24 7.8 13 79 16.8 3.3 1.7 1.6 0.2 101.9 0.0 65.8 16 4.6 | FEB I 912.3 20.4 17.0 30.9 17.6 33.7 14.7 35.9 17 9.4 6 71 17.0 2.4 1.0 7.1 0.3 89.9 0.0 67.3 22 4.4 | MAR I 911.4 23.3 19.0 33.4 20.2 35.7 16.6 37.3 29 11.1 5 66 18.9 2.2 0.8 14.7 1.1 101.2 0.0 61.0 28 4.0 | APR I 910.2 24.9 21.3 34.1 22.1 36.5 19.4 39.2 25 14.4 26 72 22.8 3.6 1.5 61.7 4.0 323.8 0.0 108.6 19 3.7",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 100.5
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-heat",
+   "claim": "April is Bengaluru's hottest month, with an average daily maximum of 34.1 °C.",
+   "quote": "APR I 910.2 24.9 21.3 34.1 22.1 36.5 19.4 39.2 25 14.4 26 72 22.8 3.6 1.5 61.7 4.0 323.8 0.0 108.6 19 3.7",
+   "month": "APR"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-winter",
+   "claim": "January nights in Bengaluru average a minimum of 16.1 °C.",
+   "quote": "JAN I 912.9 18.4 16.1 28.4 16.1 31.2 13.4 32.8 24 7.8 13 79 16.8 3.3 1.7 1.6 0.2 101.9 0.0 65.8 16 4.6",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "bengaluru-imd-humidity",
+   "claim": "Bengaluru's average relative humidity peaks in August at 88% at 08:30 and 67% at 17:30, and is lowest in March at 66% and 28%.",
+   "quote": "AUG I 908.0 21.3 19.9 28.1 20.0 30.7 18.8 33.3 6 14.4 4 88 22.3 7.0 4.6 162.7 10.2 387.1 20.6 162.1 27 7.1 II 905.4 25.5 21.1 1899 1882 67 21.8 6.7 4.0 1998 1885 1890 | MAR I 911.4 23.3 19.0 33.4 20.2 35.7 16.6 37.3 29 11.1 5 66 18.9 2.2 0.8 14.7 1.1 101.2 0.0 61.0 28 4.0 II 907.6 31.0 18.6 1996 1884 28 12.5 3.0 1.5 1981 1981",
+   "peak": "AUG",
+   "low": "MAR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "bengaluru-census",
+   "claim": "Bruhat Bengaluru Mahanagara Palike (BBMP) had 8,495,492 residents in the 2011 Census.",
+   "quote": "(a) BBMP ... 2011 ... 8495492"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "bengaluru-kf-sales",
+   "claim": "Bengaluru recorded 27,968 residential sales in H1 2026, up 5% year on year, and 34,749 launches, up 4%.",
+   "quote": "Bengaluru 27,968 (5%) 55,373 (0%) 34,749 (4%) 68,760 (23%) ... While annual growth remained positive at 4% ... the market recorded a year-on-year growth of 5%"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "bengaluru-kf-price",
+   "claim": "Bengaluru's average weighted residential price rose 9% year on year to INR 9,354 per sq ft in H1 2026.",
+   "quote": "The city's average weighted price increased by 9% YoY to INR 9,354 per sq ft."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "bengaluru-kf-south",
+   "claim": "Bengaluru South accounted for 36% of launches and 34% of sales in H1 2026, helped by its proximity to Electronic City and the Hosur Road corridor.",
+   "quote": "Bengaluru South continued to dominate the residential market in H1 2026, accounting for 36% of total launches and 34% of total sales. ... proximity to key employment hubs such as Electronic City and the Hosur Road corridor."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "bengaluru-kf-north",
+   "claim": "North Bengaluru was the city's fastest-growing residential corridor in H1 2026, with launches up 10% and sales up 11% year on year; the Namma Metro Blue Line (Phase 2B) to Hebbal, Yelahanka and the airport is targeted for June 2027.",
+   "quote": "North Bengaluru emerged as the city's fastest-growing residential corridor, with launches and sales increasing by 10% and 11% YoY, respectively, in H1 2026. ... Namma Metro Blue Line (Phase 2B), which will connect Hebbal, Yelahanka, and Kempegowda International Airport ... targeted for completion by June 2027."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "bengaluru-kf-tickets",
+   "claim": "Homes priced INR 10–20 million made up 48% of Bengaluru launches in H1 2026, while launches priced INR 20–50 million grew 50% year on year.",
+   "quote": "Units priced between INR 10 - 20 mn continued to account for the largest share of launches in H1 2026, contributing 48% of the total supply ... the INR 20-50 mn segment emerged as the fastest-growing category, with launches increasing by 50% YoY."
+  }
+ ]
+}

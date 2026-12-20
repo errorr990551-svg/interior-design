@@ -1,0 +1,167 @@
+{
+ "city": "Chennai",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-rain",
+   "claim": "IMD's Chennai (Nungambakkam) observatory records an average of 1376.8 mm of rain a year over 57.4 rainy days (1991–2020 normals).",
+   "quote": "STATION : CHENNAI (NUNGAMBAKKAM) ... ANNUAL TOTAL OR MEAN I 1009.2 28.1 24.8 33.4 25.1 41.9 18.5 45.0 31 13.9 29 76 28.8 4.6 1.8 1376.8 57.4 2556.3 522.2 452.4 25 6.2",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-monsoon",
+   "claim": "October to December bring 300.3, 373.6, 182.4 mm, 856.3 mm in total, which is about 62% of Chennai's annual 1376.8 mm.",
+   "quote": "OCT I 1009.3 27.9 25.6 32.6 25.0 35.9 22.6 39.4 1 16.7 28 82 30.9 5.4 2.3 300.3 10.5 1077.8 11.2 279.7 22 5.0 | NOV I 1011.6 26.5 24.5 30.3 23.5 33.0 20.8 35.4 2 15.0 26 84 29.3 5.2 2.5 373.6 11.3 1049.3 5.1 452.4 25 6.2 | DEC I 1013.5 25.1 22.9 29.4 22.2 31.2 19.6 33.0 12 13.9 11 82 26.2 4.4 2.1 182.4 5.5 781.9 0.3 291.5 2 6.8",
+   "note": "856.3 / 1376.8 = 62.2%",
+   "season": [
+    "OCT",
+    "DEC"
+   ],
+   "share": 62,
+   "total": 856.3
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-wettest",
+   "claim": "November is Chennai's wettest month, with 373.6 mm of rain over 11.3 rainy days on average.",
+   "quote": "NOV I 1011.6 26.5 24.5 30.3 23.5 33.0 20.8 35.4 2 15.0 26 84 29.3 5.2 2.5 373.6 11.3 1049.3 5.1 452.4 25 6.2",
+   "month": "NOV"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-dry",
+   "claim": "From January to May, Chennai averages 81.0 mm of rain in total (16.2, 5.5, 2.2, 14.1, 43.0 mm), the driest five-month stretch of the year.",
+   "quote": "JAN I 1014.2 24.4 22.1 29.7 21.5 31.6 18.9 34.4 25 13.9 29 81 24.9 3.6 1.7 16.2 0.9 244.1 0.0 212.9 15 5.8 | FEB I 1013.2 25.4 23.0 31.2 22.4 33.5 19.8 36.7 18 15.0 12 80 26.1 3.0 1.6 5.5 0.5 377.6 0.0 294.0 17 5.3 | MAR I 1011.4 27.6 24.7 33.1 24.5 35.8 21.8 40.6 29 16.7 9 77 28.9 3.2 1.8 2.2 0.2 262.6 0.0 88.1 5 5.3 | APR I 1009.2 30.1 26.6 34.7 26.9 37.7 24.1 42.8 27 20.0 3 74 32.0 4.2 2.4 14.1 0.9 191.0 0.0 100.3 12 6.2 | MAY I 1005.9 31.6 26.7 37.3 28.2 41.7 24.7 45.0 31 21.1 14 67 31.3 4.0 1.2 43.0 1.6 470.9 0.0 244.2 22 7.1",
+   "window": [
+    "JAN",
+    "MAY"
+   ],
+   "total": 81.0
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-heat",
+   "claim": "May is Chennai's hottest month, with an average daily maximum of 37.3 °C.",
+   "quote": "MAY I 1005.9 31.6 26.7 37.3 28.2 41.7 24.7 45.0 31 21.1 14 67 31.3 4.0 1.2 43.0 1.6 470.9 0.0 244.2 22 7.1",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-winter",
+   "claim": "January nights in Chennai average a minimum of 21.5 °C.",
+   "quote": "JAN I 1014.2 24.4 22.1 29.7 21.5 31.6 18.9 34.4 25 13.9 29 81 24.9 3.6 1.7 16.2 0.9 244.1 0.0 212.9 15 5.8",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chennai-imd-humidity",
+   "claim": "Chennai's average relative humidity peaks in November at 84% at 08:30 and 78% at 17:30, and is lowest in June at 64% and 62%.",
+   "quote": "NOV I 1011.6 26.5 24.5 30.3 23.5 33.0 20.8 35.4 2 15.0 26 84 29.3 5.2 2.5 373.6 11.3 1049.3 5.1 452.4 25 6.2 II 1008.8 27.3 24.3 1999 1901 78 28.1 5.6 2.6 2015 1904 1976 | JUN I 1004.4 30.9 25.6 37.2 27.9 40.3 23.9 43.3 3 20.6 16 64 28.6 5.0 1.1 58.8 4.2 697.5 3.3 347.9 14 7.6 II 1001.2 32.8 26.9 1948 1909 62 30.9 5.7 2.1 1996 1913 1996",
+   "peak": "NOV",
+   "low": "JUN"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "chennai-census",
+   "claim": "Chennai Municipal Corporation had 4,646,732 residents in the 2011 Census.",
+   "quote": "(a) Chennai M.Corp ... 2011 ... 4646732"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "chennai-kf-sales",
+   "claim": "Chennai recorded 9,198 residential sales in H1 2026, up 3% year on year, with launches broadly flat at 9,588 units.",
+   "quote": "Housing sales increased by 3% YoY to 9,198 units, while launches remained largely stable at 9,588 units, marginally lower by 0.3% YoY."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "chennai-kf-price",
+   "claim": "Chennai's average residential price rose 5% year on year to INR 7,555 per sq ft in H1 2026.",
+   "quote": "Chennai's residential prices increased by 5% YoY to INR 81,321/sq m (INR 7,555/sq ft) in H1 2026"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "chennai-kf-south",
+   "claim": "South Chennai accounted for 63% of launches and 57% of sales in H1 2026, helped by the OMR corridor; West Chennai took 21% of launches and 28% of sales.",
+   "quote": "South Chennai continued to dominate the city's residential market in H1 2026, accounting for 63% of launches and 57% of sales, supported by strong demand along the OMR corridor ... West Chennai followed with a 21% share of launches and 28% of sales"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "chennai-kf-tickets",
+   "claim": "Homes priced INR 5–10 million made up 47% of Chennai's sales in H1 2026, while the share of homes below INR 5 million fell from 22% to 12%.",
+   "quote": "Homes priced between INR 5-10 mn remained the largest contributor to sales, accounting for 47% of transactions ... the affordable segment below INR 5 mn saw its share decline sharply from 22% to 12%"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "chennai-kf-micro",
+   "claim": "Prices rose 35% year on year in Perambur, 20% in Perumbakkam and 13% in Mogappair in H1 2026.",
+   "quote": "Perambur recorded a 35% YoY increase ... Perumbakkam witnessed a 20% rise ... Mogappair registered a 13% increase"
+  }
+ ]
+}

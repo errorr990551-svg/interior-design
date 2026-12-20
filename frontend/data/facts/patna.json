@@ -1,0 +1,112 @@
+{
+ "city": "Patna",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-rain",
+   "claim": "IMD's Patna observatory records an average of 1077.6 mm of rain a year over 51.6 rainy days (1991–2020 normals).",
+   "quote": "STATION : PATNA ... ANNUAL TOTAL OR MEAN I 1002.7 24.2 20.9 31.3 20.0 43.1 5.0 46.6 9 1.4 21 75 23.6 3.0 1.6 1077.6 51.6 1885.6 579.8 273.5 20 4.4",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-monsoon",
+   "claim": "June to September bring 162.2, 289.1, 266.6, 209.7 mm, 927.6 mm in total, which is about 86% of Patna's annual 1077.6 mm.",
+   "quote": "JUN I 993.9 30.7 26.6 36.4 26.7 41.4 23.3 46.6 9 19.3 5 73 31.8 4.6 2.5 162.2 6.9 467.4 2.5 205.4 30 6.3 | JUL I 993.7 29.4 27.0 33.4 26.5 37.2 23.9 41.2 6 21.1 11 82 33.6 6.2 3.6 289.1 12.6 800.7 6.1 250.8 28 5.6 | AUG I 995.5 29.4 27.0 33.1 26.5 36.3 23.9 39.7 8 20.2 13 83 34.0 6.0 3.6 266.6 12.4 487.8 69.8 166.7 14 5.6 | SEP I 999.3 28.9 26.5 32.6 25.7 35.3 23.0 37.6 3 19.0 29 82 32.9 5.1 3.0 209.7 9.2 636.3 25.9 273.5 20 4.9",
+   "note": "927.6 / 1077.6 = 86.1%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 86,
+   "total": 927.6
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-wettest",
+   "claim": "July is Patna's wettest month, with 289.1 mm of rain over 12.6 rainy days on average.",
+   "quote": "JUL I 993.7 29.4 27.0 33.4 26.5 37.2 23.9 41.2 6 21.1 11 82 33.6 6.2 3.6 289.1 12.6 800.7 6.1 250.8 28 5.6",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-dry",
+   "claim": "From November to March, Patna averages 41.7 mm of rain in total (5.3, 4.7, 10.2, 12.6, 8.9 mm), the driest five-month stretch of the year.",
+   "quote": "NOV I 1008.9 20.5 18.1 29.1 15.4 32.1 10.7 34.6 1 7.7 29 78 19.1 1.2 0.4 5.3 0.4 70.4 0.0 65.0 10 1.9 | DEC I 1011.1 14.3 13.0 24.3 10.7 27.9 6.6 29.3 3 2.2 25 85 14.0 1.5 0.7 4.7 0.4 41.2 0.0 33.0 25 2.0 | JAN I 1010.9 12.3 11.1 22.1 9.2 26.8 5.0 33.1 2 1.4 21 87 12.5 2.5 1.3 10.2 1.1 104.9 0.0 51.8 10 2.8 | FEB I 1008.7 16.6 14.2 26.1 12.5 30.6 8.1 35.1 27 3.4 10 76 14.6 1.4 0.5 12.6 1.2 69.2 0.0 40.6 6 3.8 | MAR I 1005.2 23.0 17.8 32.2 17.0 37.3 11.9 41.4 27 8.2 10 59 16.5 1.6 0.5 8.9 0.6 69.0 0.0 36.7 12 4.5",
+   "window": [
+    "NOV",
+    "MAR"
+   ],
+   "total": 41.7
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-heat",
+   "claim": "May is Patna's hottest month, with an average daily maximum of 37.5 °C.",
+   "quote": "MAY I 997.6 30.2 24.5 37.5 25.2 42.9 20.8 45.6 30 17.7 3 62 26.3 2.5 1.1 48.4 3.0 155.4 0.0 69.0 11 7.1",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-winter",
+   "claim": "January nights in Patna average a minimum of 9.2 °C.",
+   "quote": "JAN I 1010.9 12.3 11.1 22.1 9.2 26.8 5.0 33.1 2 1.4 21 87 12.5 2.5 1.3 10.2 1.1 104.9 0.0 51.8 10 2.8",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "patna-imd-humidity",
+   "claim": "Patna's average relative humidity peaks in August at 83% at 08:30 and 76% at 17:30, and is lowest in April at 53% and 33%.",
+   "quote": "AUG I 995.5 29.4 27.0 33.1 26.5 36.3 23.9 39.7 8 20.2 13 83 34.0 6.0 3.6 266.6 12.4 487.8 69.8 166.7 14 5.6 II 992.3 30.8 27.3 1985 2008 76 33.7 6.0 3.9 2008 1979 2007 | APR I 1001.5 28.4 21.5 37.1 22.2 41.2 17.3 44.6 29 15.1 1 53 20.2 1.9 0.6 11.9 1.0 39.5 0.0 34.0 16 6.4 II 996.9 35.0 22.7 1980 1983 33 18.3 1.7 0.6 1983 1983",
+   "peak": "AUG",
+   "low": "APR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "patna-census",
+   "claim": "The city of Patna had 1,684,222 residents in the 2011 Census.",
+   "quote": "(i) Patna # ... 2011 ... 1684222"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "city": "Hyderabad",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-rain",
+   "claim": "IMD's Hyderabad observatory records an average of 859.6 mm of rain a year over 49.8 rainy days (1991–2020 normals).",
+   "quote": "STATION : HYDERABAD ... ANNUAL TOTAL OR MEAN I 950.0 25.1 20.7 33.0 21.1 42.9 10.2 45.5 2 6.1 8 68 21.7 3.9 1.9 859.6 49.8 1431.2 415.5 241.5 24 7.8",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-monsoon",
+   "claim": "June to September bring 113.8, 162.0, 203.9, 148.5 mm, 628.2 mm in total, which is about 73% of Hyderabad's annual 859.6 mm.",
+   "quote": "JUN I 944.9 27.4 23.1 35.1 24.4 40.6 21.2 45.5 2 17.8 12 70 25.3 5.7 2.9 113.8 6.8 323.6 15.8 122.7 26 11.8 | JUL I 944.6 25.4 22.7 31.5 22.9 35.2 21.0 38.0 2 18.6 26 79 25.7 6.5 3.7 162.0 9.5 422.1 30.5 140.5 24 12.6 | AUG I 945.9 24.8 22.6 30.5 22.5 33.8 20.8 37.6 20 18.7 31 82 25.9 6.4 3.8 203.9 11.3 469.0 20.5 241.5 24 11.0 | SEP I 947.9 25.3 22.8 31.2 22.3 34.1 20.4 36.5 25 17.8 30 80 26.0 5.6 3.0 148.5 8.4 499.4 14.3 153.2 27 8.2",
+   "note": "628.2 / 859.6 = 73.1%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 73,
+   "total": 628.2
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-wettest",
+   "claim": "August is Hyderabad's wettest month, with 203.9 mm of rain over 11.3 rainy days on average.",
+   "quote": "AUG I 945.9 24.8 22.6 30.5 22.5 33.8 20.8 37.6 20 18.7 31 82 25.9 6.4 3.8 203.9 11.3 469.0 20.5 241.5 24 11.0",
+   "month": "AUG"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-dry",
+   "claim": "From November to March, Hyderabad averages 55.8 mm of rain in total (19.1, 5.0, 9.2, 10.2, 12.3 mm), the driest five-month stretch of the year.",
+   "quote": "NOV I 953.6 23.1 19.2 30.2 17.8 32.5 13.6 34.0 28 7.4 26 69 19.6 3.2 1.4 19.1 1.3 238.7 0.0 112.5 4 6.0 | DEC I 955.0 20.2 16.7 29.2 15.3 31.6 11.3 35.0 13 7.1 14 69 16.7 2.4 0.9 5.0 0.3 94.5 0.0 46.6 14 5.0 | JAN I 954.5 20.1 16.9 29.7 15.9 33.0 11.5 35.9 31 6.1 8 72 17.2 2.4 1.2 9.2 0.6 132.3 0.0 93.2 3 5.5 | FEB I 953.6 22.5 17.9 32.5 18.3 36.0 14.6 39.1 26 8.9 3 64 17.4 1.9 1.0 10.2 0.6 96.0 0.0 75.8 26 6.1 | MAR I 951.8 26.3 19.9 36.1 21.5 39.4 18.1 42.2 29 13.2 6 55 18.8 1.9 0.8 12.3 0.9 166.0 0.0 103.1 31 6.4",
+   "window": [
+    "NOV",
+    "MAR"
+   ],
+   "total": 55.8
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-heat",
+   "claim": "May is Hyderabad's hottest month, with an average daily maximum of 39.7 °C.",
+   "quote": "MAY I 947.1 30.9 22.8 39.7 26.6 42.8 21.8 44.5 12 16.7 6 50 21.9 3.5 1.3 34.5 2.5 178.8 0.0 79.3 24 8.9",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-winter",
+   "claim": "December nights in Hyderabad average a minimum of 15.3 °C.",
+   "quote": "DEC I 955.0 20.2 16.7 29.2 15.3 31.6 11.3 35.0 13 7.1 14 69 16.7 2.4 0.9 5.0 0.3 94.5 0.0 46.6 14 5.0",
+   "month": "DEC"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "hyderabad-imd-humidity",
+   "claim": "Hyderabad's average relative humidity peaks in August at 82% at 08:30 and 70% at 17:30, and is lowest in March at 55% and 29%.",
+   "quote": "AUG I 945.9 24.8 22.6 30.5 22.5 33.8 20.8 37.6 20 18.7 31 82 25.9 6.4 3.8 203.9 11.3 469.0 20.5 241.5 24 11.0 II 943.0 28.0 23.8 2015 2009 70 26.4 6.6 4.1 2000 1968 2000 | MAR I 951.8 26.3 19.9 36.1 21.5 39.4 18.1 42.2 29 13.2 6 55 18.8 1.9 0.8 12.3 0.9 166.0 0.0 103.1 31 6.4 II 947.9 33.7 20.7 1892 1957 29 15.0 2.6 1.6 2008 1928",
+   "peak": "AUG",
+   "low": "MAR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "hyderabad-census",
+   "claim": "Greater Hyderabad Municipal Corporation, including its outgrowths, had 6,993,262 residents in the 2011 Census.",
+   "quote": "(M Corp.+OG) ... 2011 ... 6993262"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "hyderabad-kf-sales",
+   "claim": "Hyderabad recorded 19,249 residential sales in H1 2026, up 1% year on year, while launches fell 2% to 20,466 units.",
+   "quote": "Housing sales stood at 19,249 units, registering a modest 1% YoY growth, while launches declined marginally by 2% YoY to 20,466 units."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "hyderabad-kf-price",
+   "claim": "Hyderabad's average residential price rose 7% year on year to INR 8,258 per sq ft in H1 2026.",
+   "quote": "average prices increasing 7% YoY to INR 88,893/sq m (INR 8,258/sq ft)"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "hyderabad-kf-west",
+   "claim": "West Hyderabad accounted for 61% of launches and 60% of sales in H1 2026, driven by HITEC City, Gachibowli, the Financial District and Nanakramguda.",
+   "quote": "West Hyderabad continued to dominate the city's residential market in H1 2026, accounting for 61% of launches and 60% of sales. ... proximity to major employment hubs such as HITEC City, Gachibowli, Financial District, and Nanakramguda"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "hyderabad-kf-tickets",
+   "claim": "Homes priced INR 10–20 million made up 45% of Hyderabad's sales in H1 2026, and the INR 20–50 million bracket grew its share from 18% to 23%.",
+   "quote": "Homes priced between INR 10-20 mn remained the largest demand segment, accounting for 45% of total sales. ... the INR 20-50 mn segment increasing its share from 18% to 23%"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "hyderabad-kf-north",
+   "claim": "North Hyderabad took 17% of launches and 18% of sales in H1 2026; South Hyderabad took 11% and 9%.",
+   "quote": "North Hyderabad maintained a stable share of activity, accounting for 17% of launches and 18% of sales ... South Hyderabad increased its share of both launches and sales to 11% and 9% respectively"
+  }
+ ]
+}

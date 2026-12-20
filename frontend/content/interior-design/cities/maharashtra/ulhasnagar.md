@@ -103,6 +103,8 @@ Ulhasnagar is in Thane district, which the state reports together with Palghar; 
 
 **Agree protection and clean-up** in writing, especially if you are staying at home.
 
+If you are still weighing options, our guides to [a realistic 2BHK interior timeline](/blog/2bhk-interior-timeline/) and [our new-flat possession checklist](/blog/new-flat-possession-checklist/) can help.
+
 ## Frequently asked questions
 
 ### Should I rewire my flat during a renovation?

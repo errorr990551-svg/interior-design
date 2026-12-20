@@ -94,6 +94,8 @@ Sangli district had a per capita income of ₹2,58,557 in 2023-24, eighth of the
 
 **Keep the paperwork.** Get the warranty in writing, along with the laminate codes and paint shades for later repairs.
 
+Before meeting designers, it is worth reading [the questions to ask an interior designer](/blog/questions-to-ask-an-interior-designer/) and [how interior designers charge](/blog/how-interior-designers-charge/).
+
 ## Frequently asked questions
 
 ### Why do my cupboards smell musty in Sangli?

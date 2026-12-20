@@ -97,6 +97,8 @@ Nagpur district had a per capita income of ₹3,22,927 in 2023-24, fourth among 
 
 **Agree a schedule that avoids the worst weather for site finishes**, and get the warranty in writing.
 
+For more detail before you sign anything, read [plywood grades explained](/blog/plywood-grades-explained/) and [laminate, acrylic, veneer and PU finishes compared](/blog/laminate-acrylic-veneer-pu-finishes/) on our blog.
+
 ## Frequently asked questions
 
 ### How do I keep a Nagpur home cool in May?

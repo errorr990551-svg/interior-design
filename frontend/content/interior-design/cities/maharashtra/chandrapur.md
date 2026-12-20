@@ -95,6 +95,8 @@ Chandrapur district had a per capita income of ₹2,21,846 in 2023-24, 16th amon
 
 **Get the warranty on paper**, and check whether it covers swelling or water damage.
 
+Before meeting designers, it is worth reading [plywood grades explained](/blog/plywood-grades-explained/) and [laminate, acrylic, veneer and PU finishes compared](/blog/laminate-acrylic-veneer-pu-finishes/).
+
 ## Frequently asked questions
 
 ### Why do my wardrobe doors stick in the monsoon?

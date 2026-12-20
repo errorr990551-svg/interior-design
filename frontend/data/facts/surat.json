@@ -1,0 +1,112 @@
+{
+ "city": "Surat",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-rain",
+   "claim": "IMD's Surat observatory records an average of 1243.4 mm of rain a year over 46.5 rainy days (1991–2020 normals).",
+   "quote": "STATION : SURAT ... ANNUAL TOTAL OR MEAN I 1009.2 25.1 22.0 33.2 22.5 42.0 11.0 45.6 1 4.4 31 75 24.8 2.7 1.6 1243.4 46.5 2298.7 363.0 459.2 2 5.0",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-monsoon",
+   "claim": "June to September bring 255.9, 466.3, 281.7, 186.7 mm, 1190.6 mm in total, which is about 96% of Surat's annual 1243.4 mm.",
+   "quote": "JUN I 1002.9 29.6 26.8 33.8 27.3 37.7 23.8 45.6 10 20.2 19 80 33.0 5.2 3.6 255.9 8.0 836.7 0.0 260.1 27 8.4 | JUL I 1002.0 27.9 26.3 31.1 26.2 33.8 23.9 38.9 7 19.9 11 87 32.9 6.5 4.2 466.3 15.0 1614.0 0.0 459.2 2 8.1 | AUG I 1004.1 27.4 25.8 30.8 25.9 33.1 23.8 37.2 31 20.2 3 87 32.0 6.4 4.0 281.7 12.3 888.1 0.0 324.6 13 7.1 | SEP I 1007.1 27.5 25.6 32.0 25.6 35.5 23.4 41.1 26 20.6 9 85 31.4 4.7 2.8 186.7 8.1 1066.3 0.0 403.1 23 4.3",
+   "note": "1190.6 / 1243.4 = 95.8%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 96,
+   "total": 1190.6
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-wettest",
+   "claim": "July is Surat's wettest month, with 466.3 mm of rain over 15.0 rainy days on average.",
+   "quote": "JUL I 1002.0 27.9 26.3 31.1 26.2 33.8 23.9 38.9 7 19.9 11 87 32.9 6.5 4.2 466.3 15.0 1614.0 0.0 459.2 2 8.1",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-dry",
+   "claim": "From December to April, Surat averages 4.5 mm of rain in total (1.1, 1.9, 0.3, 0.7, 0.5 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 1014.5 19.2 15.9 31.6 16.6 34.7 12.7 38.9 2 6.7 27 70 15.6 1.0 0.1 1.1 0.1 42.5 0.0 42.2 20 3.1 | JAN I 1014.7 17.3 14.3 30.2 15.2 34.2 11.5 38.3 20 4.4 31 71 14.1 0.8 0.0 1.9 0.2 91.7 0.0 43.7 6 3.5 | FEB I 1013.4 19.6 16.1 32.2 17.2 37.0 12.9 41.7 28 5.6 1 68 15.8 0.7 0.1 0.3 0.1 65.0 0.0 65.0 19 3.5 | MAR I 1011.5 24.2 19.8 35.4 20.9 40.3 16.8 44.0 26 8.9 9 65 19.8 0.8 0.1 0.7 0.1 34.9 0.0 13.0 26 3.7 | APR I 1009.3 28.1 23.8 36.6 24.4 41.3 21.4 45.6 15 15.0 3 68 26.2 1.2 0.6 0.5 0.1 149.4 0.0 97.8 19 4.8",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 4.5
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-heat",
+   "claim": "April is Surat's hottest month, with an average daily maximum of 36.6 °C.",
+   "quote": "APR I 1009.3 28.1 23.8 36.6 24.4 41.3 21.4 45.6 15 15.0 3 68 26.2 1.2 0.6 0.5 0.1 149.4 0.0 97.8 19 4.8",
+   "month": "APR"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-winter",
+   "claim": "January nights in Surat average a minimum of 15.2 °C.",
+   "quote": "JAN I 1014.7 17.3 14.3 30.2 15.2 34.2 11.5 38.3 20 4.4 31 71 14.1 0.8 0.0 1.9 0.2 91.7 0.0 43.7 6 3.5",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "surat-imd-humidity",
+   "claim": "Surat's average relative humidity peaks in July at 87% at 08:30 and 81% at 17:30, and is lowest in March at 65% and 32%.",
+   "quote": "JUL I 1002.0 27.9 26.3 31.1 26.2 33.8 23.9 38.9 7 19.9 11 87 32.9 6.5 4.2 466.3 15.0 1614.0 0.0 459.2 2 8.1 II 1000.1 29.3 26.8 1902 1979 81 33.1 6.2 3.9 1988 1941 | MAR I 1011.5 24.2 19.8 35.4 20.9 40.3 16.8 44.0 26 8.9 9 65 19.8 0.8 0.1 0.7 0.1 34.9 0.0 13.0 26 3.7 II 1007.8 33.0 21.3 1973 1979 32 15.9 0.8 0.1 1967 1967",
+   "peak": "JUL",
+   "low": "MAR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "surat-census",
+   "claim": "Surat Municipal Corporation had 4,467,797 residents in the 2011 Census.",
+   "quote": "(i) Surat (M Corp.) + ... 2011 ... 4467797"
+  }
+ ]
+}

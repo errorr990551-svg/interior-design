@@ -1,0 +1,167 @@
+{
+ "city": "Ahmedabad",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-rain",
+   "claim": "IMD's Ahmedabad observatory records an average of 783.6 mm of rain a year over 33.9 rainy days (1991–2020 normals).",
+   "quote": "STATION : AHMEDABAD ... ANNUAL TOTAL OR MEAN I 1003.8 24.4 20.3 34.4 21.2 44.7 7.2 48.0 20 2.2 6 67 21.7 2.8 1.3 783.6 33.9 1997.5 119.9 414.8 27 7.2",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-monsoon",
+   "claim": "June to September bring 84.3, 310.1, 242.2, 120.2 mm, 756.8 mm in total, which is about 97% of Ahmedabad's annual 783.6 mm.",
+   "quote": "JUN I 996.9 30.3 26.4 39.0 27.7 43.2 24.1 47.2 7 19.4 13 73 31.2 4.7 3.0 84.3 3.9 713.6 0.0 249.3 27 11.3 | JUL I 995.8 28.0 26.1 33.7 26.1 38.1 23.5 42.2 6 20.4 7 84 32.1 6.7 4.0 310.1 11.3 1537.8 3.6 414.8 27 9.9 | AUG I 997.9 27.1 25.4 32.2 25.3 35.1 23.5 40.4 16 21.2 12 87 31.3 6.6 3.9 242.2 10.3 609.8 1.0 250.0 30 8.4 | SEP I 1001.3 27.2 25.1 33.6 24.9 37.0 22.8 41.7 29 17.2 25 83 30.2 4.5 2.4 120.2 6.1 636.8 0.0 257.8 17 6.6",
+   "note": "756.8 / 783.6 = 96.6%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 97,
+   "total": 756.8
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-wettest",
+   "claim": "July is Ahmedabad's wettest month, with 310.1 mm of rain over 11.3 rainy days on average.",
+   "quote": "JUL I 995.8 28.0 26.1 33.7 26.1 38.1 23.5 42.2 6 20.4 7 84 32.1 6.7 4.0 310.1 11.3 1537.8 3.6 414.8 27 9.9",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-dry",
+   "claim": "From November to March, Ahmedabad averages 5.7 mm of rain in total (1.9, 0.9, 1.2, 0.6, 1.1 mm), the driest five-month stretch of the year.",
+   "quote": "NOV I 1008.5 21.8 16.8 33.1 17.2 35.8 12.8 38.9 3 8.3 29 58 15.4 1.3 0.1 1.9 0.3 100.4 0.0 76.8 9 4.6 | DEC I 1010.1 17.3 13.3 29.5 13.6 33.0 9.0 35.6 31 3.6 27 61 12.3 1.4 0.1 0.9 0.1 31.2 0.0 29.4 5 5.3 | JAN I 1010.2 15.4 11.9 27.9 12.4 32.2 7.8 36.1 23 3.3 10 64 11.3 1.3 0.1 1.2 0.2 57.4 0.0 30.7 19 5.7 | FEB I 1008.6 18.3 13.7 31.0 14.6 35.7 9.1 40.6 28 2.2 6 57 12.2 1.1 0.1 0.6 0.1 26.4 0.0 26.4 3 5.8 | MAR I 1006.2 23.7 17.1 35.8 19.6 40.6 14.0 43.9 31 9.4 2 49 14.5 1.3 0.1 1.1 0.2 26.3 0.0 19.2 1 6.3",
+   "window": [
+    "NOV",
+    "MAR"
+   ],
+   "total": 5.7
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-heat",
+   "claim": "May is Ahmedabad's hottest month, with an average daily maximum of 41.8 °C.",
+   "quote": "MAY I 1000.9 30.3 24.9 41.8 27.3 44.5 24.5 48.0 20 19.1 27 63 27.3 2.0 1.5 5.5 0.3 230.7 0.0 138.3 9 10.6",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-winter",
+   "claim": "January nights in Ahmedabad average a minimum of 12.4 °C.",
+   "quote": "JAN I 1010.2 15.4 11.9 27.9 12.4 32.2 7.8 36.1 23 3.3 10 64 11.3 1.3 0.1 1.2 0.2 57.4 0.0 30.7 19 5.7",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "ahmedabad-imd-humidity",
+   "claim": "Ahmedabad's average relative humidity peaks in August at 87% at 08:30 and 72% at 17:30, and is lowest in April at 54% and 20%.",
+   "quote": "AUG I 997.9 27.1 25.4 32.2 25.3 35.1 23.5 40.4 16 21.2 12 87 31.3 6.6 3.9 242.2 10.3 609.8 1.0 250.0 30 8.4 II 995.1 30.7 26.6 1987 1984 72 31.5 6.3 4.0 1990 1899 1976 | APR I 1003.5 27.9 21.3 39.7 24.2 43.1 19.8 46.2 27 12.8 16 54 20.3 1.2 0.2 2.5 0.3 26.4 0.0 21.9 27 7.3 II 999.4 38.7 22.3 1958 1955 20 14.1 1.5 0.4 1947 1982",
+   "peak": "AUG",
+   "low": "APR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "ahmedabad-census",
+   "claim": "Ahmedabad Municipal Corporation had 5,577,940 residents in the 2011 Census.",
+   "quote": "(i) Ahmadabad (M Corp.) ... 2011 ... 5577940"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "ahmedabad-kf-sales",
+   "claim": "Ahmedabad recorded 9,581 residential sales in H1 2026, its highest since the pandemic and up 2% year on year; launches rose 3% to 11,077 units.",
+   "quote": "Residential sales in H1 2026 reached 9,581 units, the highest recorded since the pandemic, registering a modest 2% growth over H1 2025. New launches of 11,077 units grew 3% YoY"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "ahmedabad-kf-price",
+   "claim": "Ahmedabad's average residential price rose 3% year on year to INR 4,826 per sq ft in H1 2026.",
+   "quote": "Average residential prices rose a measured 3% YoY to INR 51,974 per sq m (INR 4,826 per sq ft)"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "ahmedabad-kf-tickets",
+   "claim": "Homes priced INR 5–10 million made up 44% of Ahmedabad launches in H1 2026, and homes above INR 10 million made up 27%.",
+   "quote": "Launches in the INR 5-10 mn range accounted for the dominant share of new supply (44%), while projects priced above INR 10 mn contributed a meaningful share (27%)"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "ahmedabad-kf-zones",
+   "claim": "Ahmedabad's West zone took 31% of launches in H1 2026 and the North zone 24%, with high-rise projects rising along SG Highway and North zone corridors near GIFT City.",
+   "quote": "Higher FSI norms introduced by the state government have catalysed a visible rise in high-rise projects, particularly along SG Highway and North zone corridors adjacent to GIFT City ... The West zone retained its position as the dominant launch corridor with 31% of total H1 2026 launches, followed by the North at 24%."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "ahmedabad-kf-metro",
+   "claim": "Ahmedabad Metro Phase 2 was fully commissioned on 11 January 2026, completing the Yellow Line from Motera Stadium to Mahatma Mandir in Gandhinagar.",
+   "quote": "The full commissioning of Ahmedabad Metro Phase 2 on 11 January 2026, completing the Yellow Line from Motera Stadium to Mahatma Mandir in Gandhinagar"
+  }
+ ]
+}

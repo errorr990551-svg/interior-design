@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-19",
   "mode": "production",
   "pages": {
     "/interior-design/maharashtra/mumbai/": {
@@ -13,6 +13,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/thane/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/save-money-on-2bhk-interiors/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/mira-bhayandar/",
         "/interior-design/maharashtra/panvel/",
@@ -22,13 +24,15 @@
       "inbound": [
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/thane/",
+        "/interior-design/gujarat/surat/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/kalyan-dombivli/",
         "/interior-design/maharashtra/mira-bhayandar/",
         "/interior-design/maharashtra/vasai-virar/",
         "/interior-design/maharashtra/panvel/",
         "/interior-design/maharashtra/",
-        "/interior-design/"
+        "/interior-design/",
+        "/blog/plywood-grades-explained/"
       ]
     },
     "/interior-design/maharashtra/navi-mumbai/": {
@@ -42,6 +46,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/panvel/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
         "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/ulhasnagar/",
@@ -73,6 +79,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/kalyan-dombivli/",
+        "/blog/plywood-grades-explained/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
         "/interior-design/maharashtra/mira-bhayandar/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/mumbai/",
@@ -104,6 +112,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/nashik/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/interior-design-contract-and-payments/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
         "/interior-design/maharashtra/panvel/",
         "/interior-design/maharashtra/navi-mumbai/",
@@ -121,7 +131,8 @@
         "/interior-design/maharashtra/latur/",
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/",
-        "/interior-design/"
+        "/interior-design/",
+        "/blog/2bhk-interior-timeline/"
       ]
     },
     "/interior-design/maharashtra/nashik/": {
@@ -135,6 +146,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/pune/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/new-flat-possession-checklist/",
         "/interior-design/maharashtra/kalyan-dombivli/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/vasai-virar/",
@@ -144,6 +157,9 @@
       "inbound": [
         "/interior-design/maharashtra/pune/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/",
         "/interior-design/"
@@ -160,6 +176,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/nashik/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/new-flat-possession-checklist/",
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/latur/",
@@ -168,6 +186,7 @@
       ],
       "inbound": [
         "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/indore/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/akola/",
@@ -188,6 +207,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/pune/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/save-money-on-2bhk-interiors/",
         "/interior-design/maharashtra/latur/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/ichalkaranji/",
@@ -197,6 +218,7 @@
       "inbound": [
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/kolhapur/",
+        "/interior-design/telangana/hyderabad/",
         "/interior-design/maharashtra/nagpur/",
         "/interior-design/maharashtra/ichalkaranji/",
         "/interior-design/maharashtra/chandrapur/",
@@ -216,6 +238,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/kolhapur/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/how-interior-designers-charge/",
         "/interior-design/maharashtra/ichalkaranji/",
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/pune/",
@@ -242,6 +266,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/ichalkaranji/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/how-online-interior-design-works/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/pune/",
         "/interior-design/maharashtra/solapur/",
@@ -251,8 +277,148 @@
       "inbound": [
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
         "/interior-design/maharashtra/ichalkaranji/",
         "/interior-design/maharashtra/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/karnataka/bengaluru/": {
+      "url": "/interior-design/karnataka/bengaluru/",
+      "title": "2BHK Interior Design in Bengaluru: Costs, Rain and Planning",
+      "type": "city",
+      "state": "Karnataka",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/karnataka/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/how-online-interior-design-works/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/maharashtra/ichalkaranji/"
+      ],
+      "inbound": [
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/karnataka/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/tamil-nadu/coimbatore/": {
+      "url": "/interior-design/tamil-nadu/coimbatore/",
+      "title": "2BHK Interior Design in Coimbatore: Mild Weather, Late Rains",
+      "type": "city",
+      "state": "Tamil Nadu",
+      "lat": 11.0168,
+      "lon": 76.9558,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/tamil-nadu/",
+        "/blog/plywood-grades-explained/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/how-interior-designers-charge/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/blog/compare-interior-design-quotes/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/maharashtra/ichalkaranji/",
+        "/interior-design/maharashtra/kolhapur/"
+      ],
+      "inbound": [
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/tamil-nadu/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/kerala/kochi/": {
+      "url": "/interior-design/kerala/kochi/",
+      "title": "2BHK Interior Design in Kochi: Heavy Rain and High Humidity",
+      "type": "city",
+      "state": "Kerala",
+      "lat": 9.967,
+      "lon": 76.217,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/kerala/",
+        "/blog/plywood-grades-explained/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/karnataka/bengaluru/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/maharashtra/ichalkaranji/",
+        "/interior-design/maharashtra/kolhapur/"
+      ],
+      "inbound": [
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/kerala/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/tamil-nadu/chennai/": {
+      "url": "/interior-design/tamil-nadu/chennai/",
+      "title": "2BHK Interior Design in Chennai: Humidity, Costs, Planning",
+      "type": "city",
+      "state": "Tamil Nadu",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/tamil-nadu/",
+        "/blog/plywood-grades-explained/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/how-to-measure-your-flat/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/andhra-pradesh/visakhapatnam/"
+      ],
+      "inbound": [
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/tamil-nadu/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/telangana/hyderabad/": {
+      "url": "/interior-design/telangana/hyderabad/",
+      "title": "2BHK Interior Design in Hyderabad: Costs, Heat and Planning",
+      "type": "city",
+      "state": "Telangana",
+      "lat": 17.385,
+      "lon": 78.4867,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/telangana/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/2bhk-interior-timeline/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/maharashtra/latur/",
+        "/interior-design/maharashtra/solapur/",
+        "/interior-design/maharashtra/chandrapur/"
+      ],
+      "inbound": [
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/telangana/",
         "/interior-design/"
       ]
     },
@@ -267,6 +433,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/chandrapur/",
+        "/blog/plywood-grades-explained/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/latur/",
@@ -274,10 +442,431 @@
         "/interior-design/maharashtra/solapur/"
       ],
       "inbound": [
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/madhya-pradesh/bhopal/": {
+      "url": "/interior-design/madhya-pradesh/bhopal/",
+      "title": "2BHK Interior Design in Bhopal: Heavy July Rain, Hot May",
+      "type": "city",
+      "state": "Madhya Pradesh",
+      "lat": 23.2599,
+      "lon": 77.4126,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/madhya-pradesh/",
+        "/blog/plywood-grades-explained/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/maharashtra/nagpur/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/interior-design/maharashtra/amravati/",
+        "/interior-design/maharashtra/akola/",
+        "/interior-design/maharashtra/chandrapur/"
+      ],
+      "inbound": [
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/madhya-pradesh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/madhya-pradesh/indore/": {
+      "url": "/interior-design/madhya-pradesh/indore/",
+      "title": "2BHK Interior Design in Indore: Dry Heat and Monsoon Swings",
+      "type": "city",
+      "state": "Madhya Pradesh",
+      "lat": 22.7196,
+      "lon": 75.8577,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/madhya-pradesh/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/gujarat/vadodara/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/interior-design/maharashtra/akola/",
+        "/interior-design/maharashtra/amravati/",
+        "/interior-design/maharashtra/chhatrapati-sambhajinagar/"
+      ],
+      "inbound": [
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/madhya-pradesh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/rajasthan/jaipur/": {
+      "url": "/interior-design/rajasthan/jaipur/",
+      "title": "2BHK Interior Design in Jaipur: Dry Heat, Dust and Planning",
+      "type": "city",
+      "state": "Rajasthan",
+      "lat": 26.9124,
+      "lon": 75.7873,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/rajasthan/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/interior-design-contract-and-payments/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/madhya-pradesh/bhopal/"
+      ],
+      "inbound": [
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/rajasthan/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/gujarat/ahmedabad/": {
+      "url": "/interior-design/gujarat/ahmedabad/",
+      "title": "2BHK Interior Design in Ahmedabad: Heat, Costs and Planning",
+      "type": "city",
+      "state": "Gujarat",
+      "lat": 23.0225,
+      "lon": 72.5714,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/gujarat/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/maharashtra/nashik/",
+        "/interior-design/maharashtra/vasai-virar/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/gujarat/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/gujarat/vadodara/": {
+      "url": "/interior-design/gujarat/vadodara/",
+      "title": "2BHK Interior Design in Vadodara: Heat, Rain and Planning",
+      "type": "city",
+      "state": "Gujarat",
+      "lat": 22.3072,
+      "lon": 73.1812,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/gujarat/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/maharashtra/nashik/",
+        "/interior-design/maharashtra/vasai-virar/"
+      ],
+      "inbound": [
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/gujarat/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/gujarat/surat/": {
+      "url": "/interior-design/gujarat/surat/",
+      "title": "2BHK Interior Design in Surat: Monsoon, Damp and Planning",
+      "type": "city",
+      "state": "Gujarat",
+      "lat": 21.1702,
+      "lon": 72.8311,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/gujarat/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/how-interior-designers-charge/",
+        "/interior-design/maharashtra/mumbai/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/maharashtra/nashik/",
+        "/interior-design/maharashtra/vasai-virar/",
+        "/interior-design/maharashtra/mira-bhayandar/",
+        "/interior-design/maharashtra/kalyan-dombivli/"
+      ],
+      "inbound": [
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/haryana/gurugram/": {
+      "url": "/interior-design/haryana/gurugram/",
+      "title": "2BHK Interior Design in Gurugram: New Flats, Heat and Costs",
+      "type": "city",
+      "state": "Haryana",
+      "lat": 28.456,
+      "lon": 77.029,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/haryana/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/kanpur/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/haryana/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/delhi/delhi/": {
+      "url": "/interior-design/delhi/delhi/",
+      "title": "2BHK Interior Design in Delhi: Costs, Climate and Planning",
+      "type": "city",
+      "state": "Delhi",
+      "lat": 28.7041,
+      "lon": 77.1025,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/delhi/",
+        "/blog/plywood-grades-explained/",
+        "/blog/interior-design-contract-and-payments/",
+        "/interior-design/haryana/gurugram/",
+        "/blog/compare-interior-design-quotes/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/kanpur/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/delhi/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/chandigarh/chandigarh/": {
+      "url": "/interior-design/chandigarh/chandigarh/",
+      "title": "2BHK Interior Design in Chandigarh: Cold, Heat and Planning",
+      "type": "city",
+      "state": "Chandigarh",
+      "lat": 30.75,
+      "lon": 76.78,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/chandigarh/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/uttar-pradesh/kanpur/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/chandigarh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/punjab/ludhiana/": {
+      "url": "/interior-design/punjab/ludhiana/",
+      "title": "2BHK Interior Design in Ludhiana: Cold, Foggy Winters",
+      "type": "city",
+      "state": "Punjab",
+      "lat": 30.9,
+      "lon": 75.8573,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/punjab/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/haryana/gurugram/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/uttar-pradesh/kanpur/"
+      ],
+      "inbound": [
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/uttar-pradesh/lucknow/": {
+      "url": "/interior-design/uttar-pradesh/lucknow/",
+      "title": "2BHK Interior Design in Lucknow: Heat, Humidity and Costs",
+      "type": "city",
+      "state": "Uttar Pradesh",
+      "lat": 26.8467,
+      "lon": 80.9462,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/uttar-pradesh/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/how-to-measure-your-flat/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/rajasthan/jaipur/"
+      ],
+      "inbound": [
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/uttar-pradesh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/uttar-pradesh/kanpur/": {
+      "url": "/interior-design/uttar-pradesh/kanpur/",
+      "title": "2BHK Interior Design in Kanpur: Heat, Dust and July Rains",
+      "type": "city",
+      "state": "Uttar Pradesh",
+      "lat": 26.4499,
+      "lon": 80.3319,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/uttar-pradesh/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/compare-interior-design-quotes/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/madhya-pradesh/bhopal/"
+      ],
+      "inbound": [
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/uttar-pradesh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/bihar/patna/": {
+      "url": "/interior-design/bihar/patna/",
+      "title": "2BHK Interior Design in Patna: Monsoon Damp and Winter Cold",
+      "type": "city",
+      "state": "Bihar",
+      "lat": 25.5941,
+      "lon": 85.1376,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/bihar/",
+        "/blog/plywood-grades-explained/",
+        "/blog/how-interior-designers-charge/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/blog/compare-interior-design-quotes/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/"
+      ],
+      "inbound": [
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/bihar/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/west-bengal/kolkata/": {
+      "url": "/interior-design/west-bengal/kolkata/",
+      "title": "2BHK Interior Design in Kolkata: Damp, Costs and Planning",
+      "type": "city",
+      "state": "West Bengal",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/west-bengal/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/maharashtra/nagpur/"
+      ],
+      "inbound": [
+        "/interior-design/bihar/patna/",
+        "/interior-design/west-bengal/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/andhra-pradesh/visakhapatnam/": {
+      "url": "/interior-design/andhra-pradesh/visakhapatnam/",
+      "title": "2BHK Interior Design in Visakhapatnam: Coastal Humidity",
+      "type": "city",
+      "state": "Andhra Pradesh",
+      "lat": 17.6868,
+      "lon": 83.2185,
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/andhra-pradesh/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/compare-interior-design-quotes/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/blog/plywood-grades-explained/",
+        "/interior-design/maharashtra/chandrapur/",
+        "/interior-design/maharashtra/nagpur/",
+        "/interior-design/maharashtra/amravati/"
+      ],
+      "inbound": [
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/andhra-pradesh/",
         "/interior-design/"
       ]
     },
@@ -292,6 +881,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/pune/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/how-online-interior-design-works/",
         "/interior-design/maharashtra/panvel/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/ulhasnagar/",
@@ -320,6 +911,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/kalyan-dombivli/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/new-flat-possession-checklist/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/panvel/",
@@ -353,6 +946,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/ulhasnagar/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/modular-vs-carpenter-made-furniture/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/panvel/",
@@ -365,6 +960,7 @@
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/pune/",
         "/interior-design/maharashtra/nashik/",
+        "/interior-design/gujarat/surat/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/mira-bhayandar/",
@@ -386,6 +982,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/vasai-virar/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/how-interior-designers-charge/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/kalyan-dombivli/",
@@ -397,6 +995,7 @@
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/nashik/",
+        "/interior-design/gujarat/surat/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/kalyan-dombivli/",
         "/interior-design/maharashtra/vasai-virar/",
@@ -416,6 +1015,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/mira-bhayandar/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/kalyan-dombivli/",
@@ -425,6 +1026,9 @@
       "inbound": [
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/nashik/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
         "/interior-design/maharashtra/mira-bhayandar/",
         "/interior-design/maharashtra/",
         "/interior-design/"
@@ -441,6 +1045,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/akola/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/save-money-on-2bhk-interiors/",
         "/interior-design/maharashtra/nagpur/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
@@ -449,6 +1055,9 @@
       ],
       "inbound": [
         "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/",
@@ -466,6 +1075,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/navi-mumbai/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/modular-vs-carpenter-made-furniture/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/kalyan-dombivli/",
@@ -494,6 +1105,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/kolhapur/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/pune/",
@@ -504,6 +1117,9 @@
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/kolhapur/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
         "/interior-design/maharashtra/",
         "/interior-design/"
       ]
@@ -519,6 +1135,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/nagpur/",
+        "/blog/plywood-grades-explained/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/latur/",
@@ -526,7 +1144,10 @@
         "/interior-design/maharashtra/solapur/"
       ],
       "inbound": [
+        "/interior-design/telangana/hyderabad/",
         "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/",
@@ -544,6 +1165,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/amravati/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/how-interior-designers-charge/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
         "/interior-design/maharashtra/nagpur/",
         "/interior-design/maharashtra/chandrapur/",
@@ -553,6 +1176,8 @@
       "inbound": [
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
         "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/madhya-pradesh/indore/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/latur/",
@@ -571,6 +1196,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/solapur/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/interior-design-contract-and-payments/",
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
         "/interior-design/maharashtra/akola/",
@@ -580,6 +1207,7 @@
       "inbound": [
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
         "/interior-design/maharashtra/solapur/",
+        "/interior-design/telangana/hyderabad/",
         "/interior-design/maharashtra/nagpur/",
         "/interior-design/maharashtra/amravati/",
         "/interior-design/maharashtra/chandrapur/",
@@ -599,6 +1227,8 @@
         "/interior-design/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/pune/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/interior-design-contract-and-payments/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
         "/interior-design/maharashtra/nashik/",
@@ -615,6 +1245,138 @@
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/latur/",
         "/interior-design/maharashtra/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/andhra-pradesh/": {
+      "url": "/interior-design/andhra-pradesh/",
+      "title": "Andhra Pradesh",
+      "type": "state-hub",
+      "state": "Andhra Pradesh",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/andhra-pradesh/visakhapatnam/"
+      ],
+      "inbound": [
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/bihar/": {
+      "url": "/interior-design/bihar/",
+      "title": "Bihar",
+      "type": "state-hub",
+      "state": "Bihar",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/bihar/patna/"
+      ],
+      "inbound": [
+        "/interior-design/bihar/patna/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/chandigarh/": {
+      "url": "/interior-design/chandigarh/",
+      "title": "Chandigarh",
+      "type": "state-hub",
+      "state": "Chandigarh",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/chandigarh/chandigarh/"
+      ],
+      "inbound": [
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/delhi/": {
+      "url": "/interior-design/delhi/",
+      "title": "Delhi",
+      "type": "state-hub",
+      "state": "Delhi",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/delhi/delhi/"
+      ],
+      "inbound": [
+        "/interior-design/delhi/delhi/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/gujarat/": {
+      "url": "/interior-design/gujarat/",
+      "title": "Gujarat",
+      "type": "state-hub",
+      "state": "Gujarat",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/gujarat/vadodara/"
+      ],
+      "inbound": [
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/haryana/": {
+      "url": "/interior-design/haryana/",
+      "title": "Haryana",
+      "type": "state-hub",
+      "state": "Haryana",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/haryana/gurugram/"
+      ],
+      "inbound": [
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/karnataka/": {
+      "url": "/interior-design/karnataka/",
+      "title": "Karnataka",
+      "type": "state-hub",
+      "state": "Karnataka",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/karnataka/bengaluru/"
+      ],
+      "inbound": [
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/kerala/": {
+      "url": "/interior-design/kerala/",
+      "title": "Kerala",
+      "type": "state-hub",
+      "state": "Kerala",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/kerala/kochi/"
+      ],
+      "inbound": [
+        "/interior-design/kerala/kochi/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/madhya-pradesh/": {
+      "url": "/interior-design/madhya-pradesh/",
+      "title": "Madhya Pradesh",
+      "type": "state-hub",
+      "state": "Madhya Pradesh",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/madhya-pradesh/bhopal/"
+      ],
+      "inbound": [
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/madhya-pradesh/indore/",
         "/interior-design/"
       ]
     },
@@ -674,11 +1436,127 @@
         "/interior-design/"
       ]
     },
+    "/interior-design/punjab/": {
+      "url": "/interior-design/punjab/",
+      "title": "Punjab",
+      "type": "state-hub",
+      "state": "Punjab",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/punjab/ludhiana/"
+      ],
+      "inbound": [
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/rajasthan/": {
+      "url": "/interior-design/rajasthan/",
+      "title": "Rajasthan",
+      "type": "state-hub",
+      "state": "Rajasthan",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/rajasthan/jaipur/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/tamil-nadu/": {
+      "url": "/interior-design/tamil-nadu/",
+      "title": "Tamil Nadu",
+      "type": "state-hub",
+      "state": "Tamil Nadu",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/tamil-nadu/coimbatore/"
+      ],
+      "inbound": [
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/telangana/": {
+      "url": "/interior-design/telangana/",
+      "title": "Telangana",
+      "type": "state-hub",
+      "state": "Telangana",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/telangana/hyderabad/"
+      ],
+      "inbound": [
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/uttar-pradesh/": {
+      "url": "/interior-design/uttar-pradesh/",
+      "title": "Uttar Pradesh",
+      "type": "state-hub",
+      "state": "Uttar Pradesh",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/"
+      ],
+      "inbound": [
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/"
+      ]
+    },
+    "/interior-design/west-bengal/": {
+      "url": "/interior-design/west-bengal/",
+      "title": "West Bengal",
+      "type": "state-hub",
+      "state": "West Bengal",
+      "outbound": [
+        "/interior-design/",
+        "/interior-design/west-bengal/kolkata/"
+      ],
+      "inbound": [
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/"
+      ]
+    },
     "/interior-design/": {
       "url": "/interior-design/",
       "title": "National hub",
       "type": "national-hub",
       "outbound": [
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/interior-design/andhra-pradesh/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/bihar/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/chandigarh/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/delhi/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/gujarat/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/haryana/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/karnataka/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/kerala/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/madhya-pradesh/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/madhya-pradesh/bhopal/",
         "/interior-design/maharashtra/",
         "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/pune/",
@@ -701,7 +1579,21 @@
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/chandrapur/",
         "/interior-design/maharashtra/ichalkaranji/",
-        "/interior-design/maharashtra/panvel/"
+        "/interior-design/maharashtra/panvel/",
+        "/interior-design/punjab/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/rajasthan/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/tamil-nadu/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/telangana/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/uttar-pradesh/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/west-bengal/",
+        "/interior-design/west-bengal/kolkata/"
       ],
       "inbound": [
         "/interior-design/maharashtra/mumbai/",
@@ -713,7 +1605,27 @@
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/kolhapur/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/telangana/hyderabad/",
         "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/interior-design/maharashtra/kalyan-dombivli/",
@@ -726,7 +1638,668 @@
         "/interior-design/maharashtra/akola/",
         "/interior-design/maharashtra/latur/",
         "/interior-design/maharashtra/ahilyanagar/",
-        "/interior-design/maharashtra/"
+        "/interior-design/andhra-pradesh/",
+        "/interior-design/bihar/",
+        "/interior-design/chandigarh/",
+        "/interior-design/delhi/",
+        "/interior-design/gujarat/",
+        "/interior-design/haryana/",
+        "/interior-design/karnataka/",
+        "/interior-design/kerala/",
+        "/interior-design/madhya-pradesh/",
+        "/interior-design/maharashtra/",
+        "/interior-design/punjab/",
+        "/interior-design/rajasthan/",
+        "/interior-design/tamil-nadu/",
+        "/interior-design/telangana/",
+        "/interior-design/uttar-pradesh/",
+        "/interior-design/west-bengal/",
+        "/blog/"
+      ]
+    },
+    "/blog/": {
+      "url": "/blog/",
+      "title": "Blog index",
+      "type": "blog-index",
+      "outbound": [
+        "/blog/2bhk-interior-timeline/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/work-from-home-setup-2bhk/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/plywood-grades-explained/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/interior-design/"
+      ],
+      "inbound": [
+        "/interior-design/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/plywood-grades-explained/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/work-from-home-setup-2bhk/"
+      ]
+    },
+    "/blog/2bhk-interior-timeline/": {
+      "url": "/blog/2bhk-interior-timeline/",
+      "title": "How Long Do 2BHK Interiors Take? A Stage-by-Stage Timeline",
+      "type": "post",
+      "category": "Process",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/interior-design/maharashtra/pune/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/how-online-interior-design-works/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/nashik/",
+        "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/maharashtra/ulhasnagar/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/new-flat-possession-checklist/"
+      ]
+    },
+    "/blog/2bhk-kitchen-layouts/": {
+      "url": "/blog/2bhk-kitchen-layouts/",
+      "title": "2BHK Kitchen Layouts: L-Shape, Parallel, Straight or U?",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/plywood-grades-explained/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/storage-ideas-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/interior-design/maharashtra/kalyan-dombivli/",
+        "/interior-design/maharashtra/panvel/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/plywood-grades-explained/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/vastu-for-2bhk-interiors/"
+      ]
+    },
+    "/blog/choosing-colours-for-2bhk/": {
+      "url": "/blog/choosing-colours-for-2bhk/",
+      "title": "How to Choose Colours for a 2BHK Flat, Room by Room",
+      "type": "post",
+      "category": "Materials",
+      "outbound": [
+        "/blog/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/save-money-on-2bhk-interiors/"
+      ],
+      "inbound": [
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/lighting-plan-for-2bhk/"
+      ]
+    },
+    "/blog/compare-interior-design-quotes/": {
+      "url": "/blog/compare-interior-design-quotes/",
+      "title": "How to Compare Interior Design Quotes Line by Line",
+      "type": "post",
+      "category": "Costs & budgeting",
+      "outbound": [
+        "/blog/",
+        "/blog/plywood-grades-explained/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/questions-to-ask-an-interior-designer/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/pune/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/maharashtra/latur/",
+        "/interior-design/maharashtra/ahilyanagar/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/plywood-grades-explained/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/what-decides-2bhk-interior-cost/"
+      ]
+    },
+    "/blog/design-only-vs-turnkey-vs-modular/": {
+      "url": "/blog/design-only-vs-turnkey-vs-modular/",
+      "title": "Design-Only, Turnkey or Modular: Which Should You Hire?",
+      "type": "post",
+      "category": "Hiring & contracts",
+      "outbound": [
+        "/blog/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/how-interior-designers-charge/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/kolhapur/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/maharashtra/pimpri-chinchwad/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/questions-to-ask-an-interior-designer/"
+      ]
+    },
+    "/blog/false-ceiling-for-2bhk/": {
+      "url": "/blog/false-ceiling-for-2bhk/",
+      "title": "False Ceiling for a 2BHK: Is It Worth It and Where?",
+      "type": "post",
+      "category": "Materials",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/save-money-on-2bhk-interiors/"
+      ],
+      "inbound": [
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/",
+        "/blog/",
+        "/blog/lighting-plan-for-2bhk/"
+      ]
+    },
+    "/blog/how-interior-designers-charge/": {
+      "url": "/blog/how-interior-designers-charge/",
+      "title": "How Interior Designers Charge: Design Fees Explained",
+      "type": "post",
+      "category": "Costs & budgeting",
+      "outbound": [
+        "/blog/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/compare-interior-design-quotes/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/maharashtra/mira-bhayandar/",
+        "/interior-design/maharashtra/akola/",
+        "/blog/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/questions-to-ask-an-interior-designer/"
+      ]
+    },
+    "/blog/how-online-interior-design-works/": {
+      "url": "/blog/how-online-interior-design-works/",
+      "title": "How Online Interior Design Works for a 2BHK, Step by Step",
+      "type": "post",
+      "category": "Process",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/2bhk-interior-timeline/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/kolhapur/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/maharashtra/pimpri-chinchwad/",
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/how-to-measure-your-flat/"
+      ]
+    },
+    "/blog/how-to-measure-your-flat/": {
+      "url": "/blog/how-to-measure-your-flat/",
+      "title": "How to Measure Your Flat for Interior Design: A Guide",
+      "type": "post",
+      "category": "Process",
+      "outbound": [
+        "/blog/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/2bhk-kitchen-layouts/"
+      ],
+      "inbound": [
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/how-online-interior-design-works/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/sliding-vs-hinged-wardrobes/"
+      ]
+    },
+    "/blog/interior-design-contract-and-payments/": {
+      "url": "/blog/interior-design-contract-and-payments/",
+      "title": "Interior Design Contracts: Payment Stages and Key Clauses",
+      "type": "post",
+      "category": "Hiring & contracts",
+      "outbound": [
+        "/blog/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/questions-to-ask-an-interior-designer/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/pune/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/maharashtra/latur/",
+        "/interior-design/maharashtra/ahilyanagar/",
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/new-flat-possession-checklist/",
+        "/blog/questions-to-ask-an-interior-designer/"
+      ]
+    },
+    "/blog/laminate-acrylic-veneer-pu-finishes/": {
+      "url": "/blog/laminate-acrylic-veneer-pu-finishes/",
+      "title": "Laminate, Acrylic, Veneer or PU: Choosing Shutter Finishes",
+      "type": "post",
+      "category": "Materials",
+      "outbound": [
+        "/blog/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/plywood-grades-explained/",
+        "/blog/sliding-vs-hinged-wardrobes/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/thane/",
+        "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/rajasthan/jaipur/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/maharashtra/chandrapur/",
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/plywood-grades-explained/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/what-decides-2bhk-interior-cost/"
+      ]
+    },
+    "/blog/lighting-plan-for-2bhk/": {
+      "url": "/blog/lighting-plan-for-2bhk/",
+      "title": "Lighting Plan for a 2BHK: Ambient, Task and Accent Lights",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/choosing-colours-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/chandigarh/chandigarh/",
+        "/blog/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/work-from-home-setup-2bhk/"
+      ]
+    },
+    "/blog/living-and-dining-layout-2bhk/": {
+      "url": "/blog/living-and-dining-layout-2bhk/",
+      "title": "Living and Dining Layout Ideas for a 2BHK Hall",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/lighting-plan-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/gujarat/ahmedabad/",
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/lighting-plan-for-2bhk/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/work-from-home-setup-2bhk/"
+      ]
+    },
+    "/blog/modular-vs-carpenter-made-furniture/": {
+      "url": "/blog/modular-vs-carpenter-made-furniture/",
+      "title": "Modular vs Carpenter-Made Furniture: Which Suits Your Home?",
+      "type": "post",
+      "category": "Materials",
+      "outbound": [
+        "/blog/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/plywood-grades-explained/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/2bhk-interior-timeline/"
+      ],
+      "inbound": [
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/chandigarh/chandigarh/",
+        "/interior-design/maharashtra/kalyan-dombivli/",
+        "/interior-design/maharashtra/panvel/",
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/plywood-grades-explained/",
+        "/blog/save-money-on-2bhk-interiors/"
+      ]
+    },
+    "/blog/new-flat-possession-checklist/": {
+      "url": "/blog/new-flat-possession-checklist/",
+      "title": "New Flat Possession Checklist Before Interiors Start",
+      "type": "post",
+      "category": "Process",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/interior-design-contract-and-payments/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/nashik/",
+        "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/haryana/gurugram/",
+        "/interior-design/maharashtra/ulhasnagar/",
+        "/blog/",
+        "/blog/2bhk-interior-timeline/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/interior-design-contract-and-payments/"
+      ]
+    },
+    "/blog/plywood-grades-explained/": {
+      "url": "/blog/plywood-grades-explained/",
+      "title": "Plywood Grades Explained: MR, BWR and BWP for Your Home",
+      "type": "post",
+      "category": "Materials",
+      "outbound": [
+        "/blog/",
+        "/interior-design/maharashtra/mumbai/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/2bhk-kitchen-layouts/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/thane/",
+        "/interior-design/tamil-nadu/coimbatore/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/tamil-nadu/chennai/",
+        "/interior-design/maharashtra/nagpur/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/delhi/delhi/",
+        "/interior-design/bihar/patna/",
+        "/interior-design/andhra-pradesh/visakhapatnam/",
+        "/interior-design/maharashtra/chandrapur/",
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/what-decides-2bhk-interior-cost/"
+      ]
+    },
+    "/blog/questions-to-ask-an-interior-designer/": {
+      "url": "/blog/questions-to-ask-an-interior-designer/",
+      "title": "Questions to Ask Before Hiring an Interior Designer",
+      "type": "post",
+      "category": "Hiring & contracts",
+      "outbound": [
+        "/blog/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/plywood-grades-explained/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/compare-interior-design-quotes/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/maharashtra/mira-bhayandar/",
+        "/interior-design/maharashtra/akola/",
+        "/blog/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/how-interior-designers-charge/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/vastu-for-2bhk-interiors/"
+      ]
+    },
+    "/blog/save-money-on-2bhk-interiors/": {
+      "url": "/blog/save-money-on-2bhk-interiors/",
+      "title": "How to Save Money on 2BHK Interiors Without Cutting Quality",
+      "type": "post",
+      "category": "Costs & budgeting",
+      "outbound": [
+        "/blog/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/what-decides-2bhk-interior-cost/",
+        "/blog/storage-ideas-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/mumbai/",
+        "/interior-design/maharashtra/solapur/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/gujarat/ahmedabad/",
+        "/interior-design/punjab/ludhiana/",
+        "/interior-design/maharashtra/amravati/",
+        "/blog/",
+        "/blog/choosing-colours-for-2bhk/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/what-decides-2bhk-interior-cost/"
+      ]
+    },
+    "/blog/second-bedroom-ideas-2bhk/": {
+      "url": "/blog/second-bedroom-ideas-2bhk/",
+      "title": "Second Bedroom Ideas for a 2BHK: Guest, Kids or Study",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/work-from-home-setup-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/storage-ideas-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/uttar-pradesh/lucknow/",
+        "/blog/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/work-from-home-setup-2bhk/"
+      ]
+    },
+    "/blog/sliding-vs-hinged-wardrobes/": {
+      "url": "/blog/sliding-vs-hinged-wardrobes/",
+      "title": "Sliding vs Hinged Wardrobes: Which Suits Your Bedroom?",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/how-to-measure-your-flat/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/second-bedroom-ideas-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/navi-mumbai/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/madhya-pradesh/indore/",
+        "/interior-design/gujarat/surat/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/maharashtra/vasai-virar/",
+        "/interior-design/maharashtra/ichalkaranji/",
+        "/blog/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/storage-ideas-for-2bhk/"
+      ]
+    },
+    "/blog/storage-ideas-for-2bhk/": {
+      "url": "/blog/storage-ideas-for-2bhk/",
+      "title": "Storage Ideas for a 2BHK Flat That Actually Get Used",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/plywood-grades-explained/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/navi-mumbai/",
+        "/interior-design/karnataka/bengaluru/",
+        "/interior-design/kerala/kochi/",
+        "/interior-design/gujarat/vadodara/",
+        "/interior-design/maharashtra/vasai-virar/",
+        "/interior-design/maharashtra/ichalkaranji/",
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/sliding-vs-hinged-wardrobes/"
+      ]
+    },
+    "/blog/vastu-for-2bhk-interiors/": {
+      "url": "/blog/vastu-for-2bhk-interiors/",
+      "title": "Vastu and 2BHK Interiors: Balancing Belief and Layout",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/living-and-dining-layout-2bhk/"
+      ],
+      "inbound": [
+        "/blog/",
+        "/blog/2bhk-kitchen-layouts/",
+        "/blog/second-bedroom-ideas-2bhk/"
+      ]
+    },
+    "/blog/what-decides-2bhk-interior-cost/": {
+      "url": "/blog/what-decides-2bhk-interior-cost/",
+      "title": "What Decides the Cost of 2BHK Interiors? A Clear Breakdown",
+      "type": "post",
+      "category": "Costs & budgeting",
+      "outbound": [
+        "/blog/",
+        "/blog/plywood-grades-explained/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/save-money-on-2bhk-interiors/"
+      ],
+      "inbound": [
+        "/interior-design/maharashtra/mumbai/",
+        "/interior-design/maharashtra/solapur/",
+        "/interior-design/telangana/hyderabad/",
+        "/interior-design/madhya-pradesh/bhopal/",
+        "/interior-design/uttar-pradesh/kanpur/",
+        "/interior-design/west-bengal/kolkata/",
+        "/interior-design/maharashtra/amravati/",
+        "/blog/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/false-ceiling-for-2bhk/",
+        "/blog/modular-vs-carpenter-made-furniture/",
+        "/blog/save-money-on-2bhk-interiors/"
+      ]
+    },
+    "/blog/work-from-home-setup-2bhk/": {
+      "url": "/blog/work-from-home-setup-2bhk/",
+      "title": "Work From Home Setup in a 2BHK: Where to Put the Desk",
+      "type": "post",
+      "category": "Layout & rooms",
+      "outbound": [
+        "/blog/",
+        "/blog/second-bedroom-ideas-2bhk/",
+        "/blog/living-and-dining-layout-2bhk/",
+        "/blog/lighting-plan-for-2bhk/"
+      ],
+      "inbound": [
+        "/blog/",
+        "/blog/second-bedroom-ideas-2bhk/"
       ]
     }
   }

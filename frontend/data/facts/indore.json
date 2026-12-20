@@ -1,0 +1,112 @@
+{
+ "city": "Indore",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-rain",
+   "claim": "IMD's Indore observatory records an average of 955.1 mm of rain a year over 45.8 rainy days (1991–2020 normals).",
+   "quote": "STATION : INDORE ... ANNUAL TOTAL OR MEAN I 946.8 22.9 17.7 32.1 18.4 44.0 5.4 46.0 31 -2.8 1 61 17.5 2.6 1.2 955.1 45.8 1916.6 400.1 293.4 27 7.3",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-monsoon",
+   "claim": "June to September bring 147.3, 310.1, 258.1, 167.2 mm, 882.7 mm in total, which is about 92% of Indore's annual 955.1 mm.",
+   "quote": "JUN I 940.5 27.8 23.4 36.4 24.4 42.1 21.4 45.8 3 18.9 12 69 25.6 4.3 2.3 147.3 6.7 430.0 0.0 127.3 23 12.6 | JUL I 939.5 24.9 23.2 30.2 22.8 35.1 20.9 39.9 12 18.9 11 86 27.3 6.1 3.6 310.1 13.0 773.8 29.3 293.4 27 11.9 | AUG I 941.5 24.0 22.8 28.6 22.0 32.2 20.4 35.8 19 18.6 22 90 26.9 6.4 3.7 258.1 12.0 707.1 16.0 212.6 10 9.3 | SEP I 944.6 24.2 22.4 30.6 21.1 34.0 18.8 37.4 27 13.6 24 85 25.7 4.3 2.3 167.2 7.7 848.7 8.1 164.3 14 6.1",
+   "note": "882.7 / 955.1 = 92.4%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 92,
+   "total": 882.7
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-wettest",
+   "claim": "July is Indore's wettest month, with 310.1 mm of rain over 13.0 rainy days on average.",
+   "quote": "JUL I 939.5 24.9 23.2 30.2 22.8 35.1 20.9 39.9 12 18.9 11 86 27.3 6.1 3.6 310.1 13.0 773.8 29.3 293.4 27 11.9",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-dry",
+   "claim": "From December to April, Indore averages 19.3 mm of rain in total (3.7, 7.0, 2.4, 2.7, 3.5 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 952.3 16.0 11.7 27.6 11.4 30.9 7.7 33.0 31 1.1 27 60 10.9 1.4 0.3 3.7 0.2 108.5 0.0 53.0 17 3.6 | JAN I 952.0 14.0 10.3 26.2 10.3 30.9 5.7 33.9 27 -1.1 16 62 10.0 1.4 0.4 7.0 0.5 104.7 0.0 80.5 6 4.5 | FEB I 950.6 17.3 11.8 29.4 12.6 34.6 8.0 37.9 22 -2.8 1 51 10.0 1.1 0.3 2.4 0.4 46.0 0.0 46.0 23 5.5 | MAR I 949.0 23.3 14.3 34.5 16.9 38.8 11.9 41.1 28 5.0 4 36 10.0 1.1 0.2 2.7 0.4 48.8 0.0 22.6 14 6.3 | APR I 946.8 28.2 17.2 38.7 21.3 42.1 16.5 44.6 25 7.8 1 31 11.9 1.1 0.3 3.5 0.3 57.4 0.0 51.1 16 7.9",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 19.3
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-heat",
+   "claim": "May is Indore's hottest month, with an average daily maximum of 40.4 °C.",
+   "quote": "MAY I 944.0 30.1 21.5 40.4 24.6 43.7 21.0 46.0 31 16.7 3 46 19.4 1.2 0.6 13.4 1.5 107.7 0.0 99.1 29 11.5",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-winter",
+   "claim": "January nights in Indore average a minimum of 10.3 °C.",
+   "quote": "JAN I 952.0 14.0 10.3 26.2 10.3 30.9 5.7 33.9 27 -1.1 16 62 10.0 1.4 0.4 7.0 0.5 104.7 0.0 80.5 6 4.5",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "indore-imd-humidity",
+   "claim": "Indore's average relative humidity peaks in August at 90% at 08:30 and 78% at 17:30, and is lowest in April at 31% and 15%.",
+   "quote": "AUG I 941.5 24.0 22.8 28.6 22.0 32.2 20.4 35.8 19 18.6 22 90 26.9 6.4 3.7 258.1 12.0 707.1 16.0 212.6 10 9.3 II 939.0 26.7 23.7 1987 2008 78 27.2 5.8 3.3 1944 1899 1981 | APR I 946.8 28.2 17.2 38.7 21.3 42.1 16.5 44.6 25 7.8 1 31 11.9 1.1 0.3 3.5 0.3 57.4 0.0 51.1 16 7.9 II 942.7 36.7 18.9 1958 1905 15 9.0 2.1 1.3 1895 1895",
+   "peak": "AUG",
+   "low": "APR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "indore-census",
+   "claim": "The city of Indore had 1,964,086 residents in the 2011 Census.",
+   "quote": "(i) Indore 1 ... 2011 ... 1964086"
+  }
+ ]
+}

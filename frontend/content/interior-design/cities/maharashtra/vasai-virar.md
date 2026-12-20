@@ -94,6 +94,8 @@ Vasai-Virar is now in Palghar district, but the state's Economic Survey still re
 
 **A written warranty and a dated schedule.** Ask what happens if a stage slips, especially during the monsoon.
 
+Before meeting designers, it is worth reading [storage ideas for a 2BHK](/blog/storage-ideas-for-2bhk/) and [sliding vs hinged wardrobes](/blog/sliding-vs-hinged-wardrobes/).
+
 ## Frequently asked questions
 
 ### How much should I spend on interiors for a first 1BHK?

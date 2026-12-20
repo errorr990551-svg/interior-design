@@ -98,6 +98,8 @@ Kolhapur district had a per capita income of ₹2,82,297 in 2023-24, sixth among
 
 **Ask for the warranty in writing**, and check whether it covers termite or moisture damage.
 
+Before meeting designers, it is worth reading [design-only vs turnkey vs modular](/blog/design-only-vs-turnkey-vs-modular/) and [how online interior design works](/blog/how-online-interior-design-works/).
+
 ## Frequently asked questions
 
 ### Why do my cupboards smell musty after the monsoon?

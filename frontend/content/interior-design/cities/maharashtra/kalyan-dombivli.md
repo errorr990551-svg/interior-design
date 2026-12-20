@@ -94,6 +94,8 @@ Kalyan-Dombivli sits in Thane district, which the state's Economic Survey report
 
 **Keep the society informed.** Most societies set working hours and rules for debris and lift use. Get them in writing first.
 
+If you are still weighing options, our guides to [2BHK kitchen layouts](/blog/2bhk-kitchen-layouts/) and [modular vs carpenter-made furniture](/blog/modular-vs-carpenter-made-furniture/) can help.
+
 ## Frequently asked questions
 
 ### How can I make a 1BHK in Dombivli feel bigger?

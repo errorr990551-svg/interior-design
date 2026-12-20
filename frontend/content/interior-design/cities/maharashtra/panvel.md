@@ -88,6 +88,8 @@ Panvel is in Raigad district. The Economic Survey of Maharashtra puts Raigad's p
 
 **Get the warranty in writing**, product by product.
 
+Before meeting designers, it is worth reading [2BHK kitchen layouts](/blog/2bhk-kitchen-layouts/) and [modular vs carpenter-made furniture](/blog/modular-vs-carpenter-made-furniture/).
+
 ## Frequently asked questions
 
 ### Does Panvel Municipal Corporation include Kharghar and Kamothe?

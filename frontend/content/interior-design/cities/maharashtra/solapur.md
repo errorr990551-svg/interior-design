@@ -97,6 +97,8 @@ Solapur district had a per capita income of ₹2,53,088 in 2023-24, ninth among 
 
 **Ask about the warranty in writing**, including whether it covers cracking or warping.
 
+For more detail before you sign anything, read [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) and [ways to save on 2BHK interiors](/blog/save-money-on-2bhk-interiors/) on our blog.
+
 ## Frequently asked questions
 
 ### How do I fit more storage into a small Solapur home?

@@ -88,6 +88,8 @@ Mumbai's combined districts had the highest average income in the state: a per c
 
 **Agree a dated schedule.** In Mumbai, ask specifically how the schedule handles the June to September rains{{f:mumbai-imd-monsoon}} and the society's working hours.
 
+Before meeting designers, it is worth reading [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) and [ways to save on 2BHK interiors](/blog/save-money-on-2bhk-interiors/).
+
 ## Frequently asked questions
 
 ### Which time of year suits interior work in Mumbai?

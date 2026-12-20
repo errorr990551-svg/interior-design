@@ -1,0 +1,112 @@
+{
+ "city": "Visakhapatnam",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-rain",
+   "claim": "IMD's Visakhapatnam observatory records an average of 1113.1 mm of rain a year over 53.7 rainy days (1991–2020 normals).",
+   "quote": "STATION : VISAKHAPATNAM ... ANNUAL TOTAL OR MEAN I 1002.5 27.7 24.2 31.0 24.7 38.0 17.2 42.0 19 14.8 15 73 27.6 4.2 1.5 1113.1 53.7 1933.6 592.4 371.2 17 8.9",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-monsoon",
+   "claim": "June to September bring 134.5, 133.0, 165.3, 194.9 mm, 627.7 mm in total, which is about 56% of Visakhapatnam's annual 1113.1 mm.",
+   "quote": "JUN I 995.6 30.1 26.5 32.8 27.4 37.0 23.5 41.0 3 21.4 27 74 31.9 6.2 2.2 134.5 6.5 488.0 5.7 157.0 27 11.0 | JUL I 995.4 28.8 25.9 31.4 26.4 35.3 23.8 39.9 16 21.0 22 78 31.1 6.6 2.3 133.0 8.5 241.9 27.6 94.2 11 10.6 | AUG I 996.4 28.7 25.8 31.5 26.2 34.7 23.7 37.4 13 20.2 21 78 30.9 6.4 2.2 165.3 9.2 504.7 13.8 177.8 12 9.6 | SEP I 999.4 28.8 26.0 31.6 26.0 34.3 23.6 37.5 27 21.3 20 79 31.5 6.0 2.2 194.9 10.3 644.3 23.5 195.4 20 7.8",
+   "note": "627.7 / 1113.1 = 56.4%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 56,
+   "total": 627.7
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-wettest",
+   "claim": "October is Visakhapatnam's wettest month, with 239.9 mm of rain over 8.4 rainy days on average.",
+   "quote": "OCT I 1003.3 28.3 24.9 31.5 25.2 33.8 22.6 35.9 10 20.4 30 75 28.9 4.7 1.8 239.9 8.4 617.7 2.6 371.2 17 6.8",
+   "month": "OCT"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-dry",
+   "claim": "From December to April, Visakhapatnam averages 70.2 mm of rain in total (13.2, 10.8, 8.9, 8.9, 28.4 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 1008.8 24.1 20.0 28.7 21.0 30.7 18.0 33.2 17 16.0 31 67 20.3 2.5 0.5 13.2 0.9 204.1 0.0 114.7 18 6.8 | JAN I 1008.9 23.5 20.2 28.1 20.5 29.7 17.9 32.1 31 14.8 15 73 21.3 2.3 0.7 10.8 0.6 97.4 0.0 80.3 24 6.0 | FEB I 1007.5 25.4 21.8 29.6 22.1 31.5 19.5 34.0 29 17.5 4 72 23.4 2.1 0.9 8.9 0.8 326.3 0.0 278.9 23 7.2 | MAR I 1005.3 27.9 24.1 31.2 24.6 33.1 22.0 36.6 25 19.4 22 71 26.9 2.6 1.2 8.9 0.7 138.2 0.0 98.5 27 9.7 | APR I 1002.9 29.8 25.7 32.1 26.5 34.0 23.1 36.5 21 19.5 18 71 29.8 3.4 1.7 28.4 1.4 276.3 0.0 92.7 9 12.4",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 70.2
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-heat",
+   "claim": "May is Visakhapatnam's hottest month, with an average daily maximum of 33.3 °C.",
+   "quote": "MAY I 998.7 31.1 27.1 33.3 27.8 36.5 23.3 42.0 19 21.0 2 72 32.6 4.5 1.8 73.6 3.3 375.5 0.0 106.9 19 12.0",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-winter",
+   "claim": "January nights in Visakhapatnam average a minimum of 20.5 °C.",
+   "quote": "JAN I 1008.9 23.5 20.2 28.1 20.5 29.7 17.9 32.1 31 14.8 15 73 21.3 2.3 0.7 10.8 0.6 97.4 0.0 80.3 24 6.0",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "visakhapatnam-imd-humidity",
+   "claim": "Visakhapatnam's average relative humidity peaks in September at 79% at 08:30 and 80% at 17:30, and is lowest in December at 67% and 65%.",
+   "quote": "SEP I 999.4 28.8 26.0 31.6 26.0 34.3 23.6 37.5 27 21.3 20 79 31.5 6.0 2.2 194.9 10.3 644.3 23.5 195.4 20 7.8 II 996.5 29.2 26.4 2002 1996 80 32.3 6.2 2.7 2005 2002 2005 | DEC I 1008.8 24.1 20.0 28.7 21.0 30.7 18.0 33.2 17 16.0 31 67 20.3 2.5 0.5 13.2 0.9 204.1 0.0 114.7 18 6.8 II 1005.7 25.5 21.0 2017 2018 65 21.4 2.9 0.6 2010 2018",
+   "peak": "SEP",
+   "low": "DEC"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "visakhapatnam-census",
+   "claim": "The city of Visakhapatnam had 1,728,128 residents in the 2011 Census.",
+   "quote": "Visakhapatnam @ ... 2011 ... 1728128"
+  }
+ ]
+}

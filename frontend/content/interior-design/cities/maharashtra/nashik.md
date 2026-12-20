@@ -123,6 +123,8 @@ Nashik is about 180 km from Mumbai{{f:nashik-credai-distance}}, and many buyers 
 
 **Red flags in any proposal:** no itemised quote; materials described only as "premium" or "branded"; pressure to pay before the drawings are final; and no written warranty.
 
+Two guides on our blog go further: [a realistic 2BHK interior timeline](/blog/2bhk-interior-timeline/), and [our new-flat possession checklist](/blog/new-flat-possession-checklist/).
+
 ## Frequently asked questions
 
 ### How much does a 2BHK interior cost in Nashik?

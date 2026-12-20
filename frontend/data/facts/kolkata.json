@@ -1,0 +1,167 @@
+{
+ "city": "Kolkata",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-rain",
+   "claim": "IMD's Kolkata (Alipore) observatory records an average of 1813.3 mm of rain a year over 84.2 rainy days (1991–2020 normals).",
+   "quote": "STATION : KOLKATA (ALIPORE) ... ANNUAL TOTAL OR MEAN I 1008.7 26.1 23.3 31.7 22.9 39.8 10.0 43.9 1 6.7 20 78 27.4 3.7 2.1 1813.3 84.2 2597.0 909.1 369.6 28 3.6",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-monsoon",
+   "claim": "June to September bring 276.7, 371.6, 372.1, 325.0 mm, 1345.4 mm in total, which is about 74% of Kolkata's annual 1813.3 mm.",
+   "quote": "JUN I 1000.6 30.4 27.6 34.1 27.1 37.8 23.9 43.9 1 20.4 1 80 34.8 5.8 3.6 276.7 12.6 946.2 40.6 303.5 18 5.3 | JUL I 1000.1 29.4 27.2 32.5 26.7 36.0 24.3 39.9 10 20.6 5 84 34.4 6.5 4.1 371.6 17.5 928.9 108.6 183.6 28 4.5 | AUG I 1001.7 29.1 27.2 32.3 26.6 35.3 24.6 38.4 12 22.6 28 85 34.5 6.4 3.9 372.1 16.8 679.2 122.4 253.0 24 3.9 | SEP I 1005.5 28.9 26.8 32.6 26.3 35.5 23.9 38.9 10 20.6 21 84 33.6 5.6 3.4 325.0 13.6 1157.0 56.1 369.6 28 3.5",
+   "note": "1345.4 / 1813.3 = 74.2%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 74,
+   "total": 1345.4
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-wettest",
+   "claim": "August is Kolkata's wettest month, with 372.1 mm of rain over 16.8 rainy days on average.",
+   "quote": "AUG I 1001.7 29.1 27.2 32.3 26.6 35.3 24.6 38.4 12 22.6 28 85 34.5 6.4 3.9 372.1 16.8 679.2 122.4 253.0 24 3.9",
+   "month": "AUG"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-dry",
+   "claim": "From November to March, Kolkata averages 115.0 mm of rain in total (32.6, 5.6, 15.4, 24.6, 36.8 mm), the driest five-month stretch of the year.",
+   "quote": "NOV I 1014.3 23.8 20.7 30.2 20.1 33.1 16.0 34.9 15 10.6 22 74 22.1 1.7 0.7 32.6 1.4 238.6 0.0 143.8 9 1.7 | DEC I 1016.5 18.8 16.4 26.7 15.5 30.0 11.9 32.5 7 7.2 22 76 16.8 1.1 0.4 5.6 0.7 145.3 0.0 132.7 11 1.7 | JAN I 1016.7 17.1 14.9 25.5 14.3 29.8 10.9 32.8 10 6.7 20 78 15.4 1.4 0.6 15.4 1.1 120.7 0.0 99.9 8 2.1 | FEB I 1014.6 21.2 18.3 29.4 18.1 33.9 12.4 38.4 28 7.2 12 74 19.0 1.8 0.8 24.6 1.5 202.3 0.0 83.5 25 2.8 | MAR I 1011.5 26.1 22.3 33.7 22.9 37.5 18.2 41.1 23 10.0 5 71 24.3 2.4 1.5 36.8 2.1 224.6 0.0 70.2 25 4.0",
+   "window": [
+    "NOV",
+    "MAR"
+   ],
+   "total": 115.0
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-heat",
+   "claim": "May is Kolkata's hottest month, with an average daily maximum of 35.5 °C.",
+   "quote": "MAY I 1004.3 30.8 27.1 35.5 26.8 39.0 21.8 43.7 28 17.9 3 74 33.1 4.3 2.7 118.5 6.2 434.6 10.6 236.3 21 6.0",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-winter",
+   "claim": "January nights in Kolkata average a minimum of 14.3 °C.",
+   "quote": "JAN I 1016.7 17.1 14.9 25.5 14.3 29.8 10.9 32.8 10 6.7 20 78 15.4 1.4 0.6 15.4 1.1 120.7 0.0 99.9 8 2.1",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kolkata-imd-humidity",
+   "claim": "Kolkata's average relative humidity peaks in August at 85% at 08:30 and 83% at 17:30, and is lowest in March at 71% and 51%.",
+   "quote": "AUG I 1001.7 29.1 27.2 32.3 26.6 35.3 24.6 38.4 12 22.6 28 85 34.5 6.4 3.9 372.1 16.8 679.2 122.4 253.0 24 3.9 II 998.8 29.4 27.2 1994 1968 83 34.2 6.5 3.6 2013 1894 1888 | MAR I 1011.5 26.1 22.3 33.7 22.9 37.5 18.2 41.1 23 10.0 5 71 24.3 2.4 1.5 36.8 2.1 224.6 0.0 70.2 25 4.0 II 1007.2 30.4 23.0 1941 1898 51 22.3 2.3 1.0 1998 1974",
+   "peak": "AUG",
+   "low": "MAR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "kolkata-census",
+   "claim": "Kolkata Municipal Corporation had 4,496,694 residents in the 2011 Census.",
+   "quote": "(a) Kolkata  # $ ... 2011 ... 4496694"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "kolkata-kf-sales",
+   "claim": "Kolkata recorded 8,368 residential sales in H1 2026, up 3% year on year, while launches fell 5% to 7,316 units.",
+   "quote": "Housing sales increased by 3% YoY to 8,368 units, while launches declined by 5% YoY to 7,316 units"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "kolkata-kf-price",
+   "claim": "Kolkata's average residential price rose 5% year on year to INR 5,942 per sq ft in H1 2026.",
+   "quote": "Residential prices in Kolkata increased by 5% YoY to INR 63,961/sq m (INR 5,942/sq ft) in H1 2026"
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "kolkata-kf-south",
+   "claim": "South Kolkata and Rajarhat together accounted for around 60% of launches and over 62% of sales in H1 2026; Knight Frank names Sonarpur, Jadavpur, Behala and Narendrapur in South Kolkata.",
+   "quote": "South Kolkata and Rajarhat continued to dominate residential activity in H1 2026, together accounting for around 60% of new launches and over 62% of total sales. ... expanding metro access across locations such as Sonarpur, Jadavpur, Behala and Narendrapur."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "kolkata-kf-tickets",
+   "claim": "The share of Kolkata's sales below INR 5 million fell from 41% to 38% between H1 2025 and H1 2026, while INR 5–10 million homes took 36% and INR 10–20 million homes 15%.",
+   "quote": "The share of homes priced below INR 5 mn declined from 41% in H1 2025 to 38%, while the INR 5-10 mn and INR 10-20 mn categories increased their share of sales to 36% and 15% respectively."
+  },
+  {
+   "source_url": "https://content.knightfrank.com/research/3116/documents/en/india-real-estate-office-and-residential-market-h1-2026-12927.pdf",
+   "source_title": "India Real Estate – Office and Residential Market H1 2026",
+   "publisher": "Knight Frank India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Knight Frank market report",
+   "id": "kolkata-kf-unsold",
+   "claim": "Kolkata's unsold housing stock fell 9% year on year to 18,578 units in H1 2026, its lowest recorded level.",
+   "quote": "Unsold inventory declined by 9% YoY to 18,578 units, reaching its lowest recorded level"
+  }
+ ]
+}

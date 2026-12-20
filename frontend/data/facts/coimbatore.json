@@ -1,0 +1,112 @@
+{
+ "city": "Coimbatore",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-rain",
+   "claim": "IMD's Coimbatore aerodrome observatory records an average of 618.5 mm of rain a year over 37.5 rainy days (1991–2020 normals).",
+   "quote": "STATION : COIMBATORE (A) ... ANNUAL TOTAL OR MEAN I 966.7 24.7 22.1 32.5 22.0 38.8 15.4 42.6 22 12.2 12 79 24.7 4.6 1.8 618.5 37.5 1133.7 216.0 165.4 9 7.7",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-monsoon",
+   "claim": "October to December bring 156.1, 139.7, 33.1 mm, 328.9 mm in total, which is about 53% of Coimbatore's annual 618.5 mm.",
+   "quote": "OCT I 966.8 25.0 22.8 31.7 22.3 34.6 20.2 36.4 1 14.3 16 81 25.9 5.3 2.0 156.1 8.0 418.1 7.4 161.4 23 6.0 | NOV I 968.2 23.9 21.9 30.2 21.5 32.8 18.6 35.6 1 14.1 28 83 24.8 5.3 2.2 139.7 7.2 379.6 3.7 117.9 21 3.7 | DEC I 969.7 22.2 20.2 29.5 19.7 31.9 16.6 34.4 12 12.4 12 82 22.2 4.6 1.8 33.1 2.1 217.9 0.0 165.4 9 3.8",
+   "note": "328.9 / 618.5 = 53.2%",
+   "season": [
+    "OCT",
+    "DEC"
+   ],
+   "share": 53,
+   "total": 328.9
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-wettest",
+   "claim": "October is Coimbatore's wettest month, with 156.1 mm of rain over 8.0 rainy days on average.",
+   "quote": "OCT I 966.8 25.0 22.8 31.7 22.3 34.6 20.2 36.4 1 14.3 16 81 25.9 5.3 2.0 156.1 8.0 418.1 7.4 161.4 23 6.0",
+   "month": "OCT"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-dry",
+   "claim": "From December to April, Coimbatore averages 106.4 mm of rain in total (33.1, 4.1, 10.3, 15.6, 43.3 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 969.7 22.2 20.2 29.5 19.7 31.9 16.6 34.4 12 12.4 12 82 22.2 4.6 1.8 33.1 2.1 217.9 0.0 165.4 9 3.8 | JAN I 970.3 21.8 19.6 30.9 19.2 33.2 16.0 35.9 12 12.2 12 80 21.1 3.9 1.6 4.1 0.2 64.0 0.0 39.4 9 4.5 | FEB I 969.5 23.1 20.2 33.2 20.3 35.9 17.2 38.8 23 12.8 8 75 21.4 3.4 1.4 10.3 0.4 111.7 0.0 98.5 19 5.4 | MAR I 968.1 25.4 21.9 35.6 22.3 37.9 19.3 40.8 29 15.6 11 72 23.6 2.9 1.1 15.6 1.0 171.7 0.0 87.0 4 6.1 | APR I 966.4 27.1 23.8 36.4 24.1 38.6 21.5 42.6 22 18.2 5 75 26.9 3.7 1.3 43.3 2.9 192.2 0.0 111.0 15 6.9",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 106.4
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-heat",
+   "claim": "April is Coimbatore's hottest month, with an average daily maximum of 36.4 °C.",
+   "quote": "APR I 966.4 27.1 23.8 36.4 24.1 38.6 21.5 42.6 22 18.2 5 75 26.9 3.7 1.3 43.3 2.9 192.2 0.0 111.0 15 6.9",
+   "month": "APR"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-winter",
+   "claim": "January nights in Coimbatore average a minimum of 19.2 °C.",
+   "quote": "JAN I 970.3 21.8 19.6 30.9 19.2 33.2 16.0 35.9 12 12.2 12 80 21.1 3.9 1.6 4.1 0.2 64.0 0.0 39.4 9 4.5",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "coimbatore-imd-humidity",
+   "claim": "Coimbatore's average relative humidity peaks in August at 82% at 08:30 and 67% at 17:30, and is lowest in March at 72% and 30%.",
+   "quote": "AUG I 964.6 24.8 22.6 31.8 22.4 34.2 21.1 35.4 23 16.1 16 82 25.7 5.6 2.3 44.3 3.0 182.1 0.0 106.4 9 11.5 II 961.6 27.9 23.4 2014 1949 67 25.1 5.9 2.7 2000 2019 | MAR I 968.1 25.4 21.9 35.6 22.3 37.9 19.3 40.8 29 15.6 11 72 23.6 2.9 1.1 15.6 1.0 171.7 0.0 87.0 4 6.1 II 963.2 34.0 21.6 1983 1949 30 16.1 3.1 1.3 2003 2006",
+   "peak": "AUG",
+   "low": "MAR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "coimbatore-census",
+   "claim": "The city of Coimbatore had 1,050,721 residents in the 2011 Census.",
+   "quote": "(a) Coimbatore $ ... 2011 ... 1050721"
+  }
+ ]
+}

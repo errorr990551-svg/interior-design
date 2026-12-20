@@ -97,6 +97,8 @@ Akola district had a per capita income of ₹1,97,334 in 2023-24, 17th of the 34
 
 **Ask what the warranty covers**, in writing, and whether it includes cracking, warping or lifting edges.
 
+Two guides on our blog go further: [the questions to ask an interior designer](/blog/questions-to-ask-an-interior-designer/), and [how interior designers charge](/blog/how-interior-designers-charge/).
+
 ## Frequently asked questions
 
 ### Why does my furniture crack in Akola's summer?

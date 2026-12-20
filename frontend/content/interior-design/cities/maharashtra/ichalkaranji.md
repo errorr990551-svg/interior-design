@@ -92,6 +92,8 @@ Ichalkaranji is in Kolhapur district, which had a per capita income of ₹2,82,2
 
 **Ask about the warranty**, and get it in writing.
 
+Two guides on our blog go further: [storage ideas for a 2BHK](/blog/storage-ideas-for-2bhk/), and [sliding vs hinged wardrobes](/blog/sliding-vs-hinged-wardrobes/).
+
 ## Frequently asked questions
 
 ### How can I fit more storage into one room?

@@ -95,6 +95,8 @@ Aurangabad district, now Chhatrapati Sambhajinagar district, had a per capita in
 
 **For rentals, ask for a handover file.** Laminate codes, paint shades, hardware brands and the written warranty make later repairs quick.
 
+For more detail before you sign anything, read [a realistic 2BHK interior timeline](/blog/2bhk-interior-timeline/) and [our new-flat possession checklist](/blog/new-flat-possession-checklist/) on our blog.
+
 ## Frequently asked questions
 
 ### Should I furnish a flat before renting it out?

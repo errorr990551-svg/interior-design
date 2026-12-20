@@ -1,0 +1,112 @@
+{
+ "city": "Kochi",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-rain",
+   "claim": "IMD's Kochi international airport (CIAL) observatory records an average of 2953.5 mm of rain a year over 125.0 rainy days (1991–2020 normals).",
+   "quote": "STATION : KOCHI (CIAL) ... ANNUAL TOTAL OR MEAN I 1010.1 26.1 24.2 32.5 23.1 37.1 17.2 38.1 19 14.8 14 84 28.8 4.7 1.9 2953.5 125.0 3582.4 2015.4 212.7 9 5.1",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-monsoon",
+   "claim": "June to September bring 595.8, 571.0, 458.3, 358.8 mm, 1983.9 mm in total, which is about 67% of Kochi's annual 2953.5 mm.",
+   "quote": "JUN I 1008.4 26.0 24.9 30.7 23.5 33.3 21.9 34.6 3 20.0 9 90 30.6 6.7 3.2 595.8 22.9 1118.1 377.7 160.6 13 5.6 | JUL I 1008.8 25.4 24.4 30.0 23.1 32.4 21.7 33.8 1 20.8 23 92 29.8 6.8 3.3 571.0 23.6 1050.7 332.2 162.0 16 5.4 | AUG I 1009.2 25.6 24.5 30.2 23.3 32.3 21.9 35.6 1 20.9 11 91 29.9 6.6 3.1 458.3 17.9 1202.7 248.7 212.7 9 5.3 | SEP I 1009.8 26.0 24.7 30.9 23.3 33.1 21.9 34.1 30 20.9 9 89 29.9 5.9 2.6 358.8 16.1 569.3 31.7 153.4 4 5.1",
+   "note": "1983.9 / 2953.5 = 67.2%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 67,
+   "total": 1983.9
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-wettest",
+   "claim": "June is Kochi's wettest month, with 595.8 mm of rain over 22.9 rainy days on average.",
+   "quote": "JUN I 1008.4 26.0 24.9 30.7 23.5 33.3 21.9 34.6 3 20.0 9 90 30.6 6.7 3.2 595.8 22.9 1118.1 377.7 160.6 13 5.6",
+   "month": "JUN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-dry",
+   "claim": "From December to April, Kochi averages 225.2 mm of rain in total (53.4, 1.8, 14.5, 39.5, 116.0 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 1011.2 25.1 22.7 32.9 21.8 34.6 18.5 35.3 30 15.9 31 80 25.8 3.5 0.8 53.4 2.2 243.1 0.0 87.0 14 4.1 | JAN I 1012.4 24.0 21.4 33.7 20.6 35.3 17.6 37.1 23 15.7 2 78 23.5 2.1 0.4 1.8 0.3 13.7 0.0 11.1 17 4.4 | FEB I 1011.8 25.0 22.4 34.6 21.8 36.5 18.4 37.4 25 14.8 14 78 25.2 2.4 0.6 14.5 0.9 73.8 0.0 48.6 19 4.9 | MAR I 1010.9 27.1 24.6 34.8 23.9 36.8 21.3 38.1 19 16.7 9 80 29.0 3.1 1.0 39.5 2.4 302.3 0.0 111.8 14 5.5 | APR I 1009.6 28.2 25.8 34.4 24.7 36.2 21.9 38.0 2 20.1 19 81 31.3 4.1 1.5 116.0 6.8 351.2 3.3 100.9 25 5.7",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 225.2
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-heat",
+   "claim": "March is Kochi's hottest month, with an average daily maximum of 34.8 °C.",
+   "quote": "MAR I 1010.9 27.1 24.6 34.8 23.9 36.8 21.3 38.1 19 16.7 9 80 29.0 3.1 1.0 39.5 2.4 302.3 0.0 111.8 14 5.5",
+   "month": "MAR"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-winter",
+   "claim": "January nights in Kochi average a minimum of 20.6 °C.",
+   "quote": "JAN I 1012.4 24.0 21.4 33.7 20.6 35.3 17.6 37.1 23 15.7 2 78 23.5 2.1 0.4 1.8 0.3 13.7 0.0 11.1 17 4.4",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "kochi-imd-humidity",
+   "claim": "Kochi's average relative humidity peaks in July at 92% at 08:30 and 80% at 17:30, and is lowest in January at 78% and 54%.",
+   "quote": "JUL I 1008.8 25.4 24.4 30.0 23.1 32.4 21.7 33.8 1 20.8 23 92 29.8 6.8 3.3 571.0 23.6 1050.7 332.2 162.0 16 5.4 II 1006.6 27.7 25.1 2020 2019 80 29.7 6.8 3.4 2007 2015 2018 | JAN I 1012.4 24.0 21.4 33.7 20.6 35.3 17.6 37.1 23 15.7 2 78 23.5 2.1 0.4 1.8 0.3 13.7 0.0 11.1 17 4.4 II 1007.9 30.7 23.7 2020 2008 54 23.7 2.4 0.7 2006 2006",
+   "peak": "JUL",
+   "low": "JAN"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "kochi-census",
+   "claim": "Kochi Municipal Corporation had 602,046 residents in the 2011 Census.",
+   "quote": "(i) Kochi 1 ... 2011 ... 602046"
+  }
+ ]
+}

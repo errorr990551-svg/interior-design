@@ -90,6 +90,8 @@ Pune district, which includes Pimpri-Chinchwad, had a per capita income of ₹3,
 
 **Ask for the warranty and a dated schedule in writing.** If you are paying a loan on an empty flat, delays cost money, so agree what happens if a stage slips.
 
+For more detail before you sign anything, read [design-only vs turnkey vs modular](/blog/design-only-vs-turnkey-vs-modular/) and [how online interior design works](/blog/how-online-interior-design-works/) on our blog.
+
 ## Frequently asked questions
 
 ### Should I furnish a Pimpri-Chinchwad flat before renting it out?

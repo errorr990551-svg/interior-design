@@ -94,6 +94,8 @@ Ahmednagar district, now Ahilyanagar district, had a per capita income of ₹2,3
 
 **Get the warranty in writing**, and ask whether it covers cracking, warping or edge lifting.
 
+For more detail before you sign anything, read [how to compare interior design quotes](/blog/compare-interior-design-quotes/) and [what belongs in an interior contract](/blog/interior-design-contract-and-payments/) on our blog.
+
 ## Frequently asked questions
 
 ### Why does solid wood crack in Ahilyanagar?

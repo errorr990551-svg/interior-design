@@ -1,0 +1,112 @@
+{
+ "city": "Vadodara",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-rain",
+   "claim": "IMD's Vadodara aerodrome observatory records an average of 1007.1 mm of rain a year over 39.4 rainy days (1991–2020 normals).",
+   "quote": "STATION : VADODARA (A) ... ANNUAL TOTAL OR MEAN I 1005.6 24.3 20.7 34.4 21.6 43.5 8.6 46.2 5 2.8 22 71 22.7 2.6 1.3 1007.1 39.4 1983.0 262.6 556.8 1 8.9",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-monsoon",
+   "claim": "June to September bring 128.8, 363.7, 316.1, 163.0 mm, 971.6 mm in total, which is about 96% of Vadodara's annual 1007.1 mm.",
+   "quote": "JUN I 999.1 29.9 26.3 37.3 27.6 41.6 24.2 45.6 6 21.2 5 75 31.4 4.5 2.9 128.8 4.2 618.2 0.0 187.3 6 13.1 | JUL I 998.0 27.7 26.0 32.6 26.1 36.5 23.9 40.1 6 22.2 29 86 32.3 6.4 4.0 363.7 13.8 899.9 38.5 297.4 1 11.5 | AUG I 1000.0 27.0 25.4 31.7 25.5 34.5 24.0 37.7 26 21.7 16 88 31.3 6.4 3.9 316.1 12.2 1155.3 20.1 556.8 1 10.4 | SEP I 1003.4 27.1 25.1 33.2 25.2 36.7 23.5 41.1 29 18.1 25 84 30.2 4.5 2.4 163.0 6.8 508.6 0.0 233.2 24 8.2",
+   "note": "971.6 / 1007.1 = 96.5%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 96,
+   "total": 971.6
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-wettest",
+   "claim": "July is Vadodara's wettest month, with 363.7 mm of rain over 13.8 rainy days on average.",
+   "quote": "JUL I 998.0 27.7 26.0 32.6 26.1 36.5 23.9 40.1 6 22.2 29 86 32.3 6.4 4.0 363.7 13.8 899.9 38.5 297.4 1 11.5",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-dry",
+   "claim": "From December to April, Vadodara averages 7.8 mm of rain in total (2.0, 4.4, 0.0, 0.1, 1.3 mm), the driest five-month stretch of the year.",
+   "quote": "DEC I 1011.5 17.0 14.1 30.8 14.3 33.9 10.5 37.2 6 5.5 28 70 13.9 1.1 0.1 2.0 0.2 34.2 0.0 34.2 1 7.3 | JAN I 1011.6 15.4 12.6 29.4 13.2 33.7 9.0 37.4 28 2.8 22 70 12.5 0.9 0.1 4.4 0.3 39.2 0.0 35.4 22 7.9 | FEB I 1010.2 18.2 14.4 32.1 15.4 36.6 10.8 40.6 28 3.9 10 64 13.6 0.9 0.1 0.0 0.0 50.4 0.0 50.4 19 7.7 | MAR I 1008.1 23.4 17.7 36.5 19.7 41.1 15.3 44.2 30 9.3 8 55 15.9 0.9 0.1 0.1 0.0 21.4 0.0 11.5 25 7.5 | APR I 1005.6 27.9 21.7 39.3 24.2 42.7 20.5 45.9 29 14.4 15 56 21.2 1.0 0.3 1.3 0.1 30.0 0.0 30.0 2 8.4",
+   "window": [
+    "DEC",
+    "APR"
+   ],
+   "total": 7.8
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-heat",
+   "claim": "May is Vadodara's hottest month, with an average daily maximum of 40.1 °C.",
+   "quote": "MAY I 1003.0 30.3 25.3 40.1 27.4 43.2 25.1 46.2 5 19.4 27 65 28.2 1.7 1.3 3.6 0.2 73.0 0.0 52.0 20 12.2",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-winter",
+   "claim": "January nights in Vadodara average a minimum of 13.2 °C.",
+   "quote": "JAN I 1011.6 15.4 12.6 29.4 13.2 33.7 9.0 37.4 28 2.8 22 70 12.5 0.9 0.1 4.4 0.3 39.2 0.0 35.4 22 7.9",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "vadodara-imd-humidity",
+   "claim": "Vadodara's average relative humidity peaks in August at 88% at 08:30 and 74% at 17:30, and is lowest in April at 56% and 24%.",
+   "quote": "AUG I 1000.0 27.0 25.4 31.7 25.5 34.5 24.0 37.7 26 21.7 16 88 31.3 6.4 3.9 316.1 12.2 1155.3 20.1 556.8 1 10.4 II 997.2 30.1 26.4 2000 1956 74 31.5 6.2 4.1 2019 1993 2019 | APR I 1005.6 27.9 21.7 39.3 24.2 42.7 20.5 45.9 29 14.4 15 56 21.2 1.0 0.3 1.3 0.1 30.0 0.0 30.0 2 8.4 II 1001.3 38.0 23.0 1979 1955 24 16.4 1.0 0.2 1985 1985",
+   "peak": "AUG",
+   "low": "APR"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "vadodara-census",
+   "claim": "Vadodara Municipal Corporation had 1,670,806 residents in the 2011 Census.",
+   "quote": "(i) Vadodara (M Corp.)+ ... 2011 ... 1670806"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "city": "Chandigarh",
+ "checked": "2026-12-18",
+ "facts": [
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-rain",
+   "claim": "IMD's Chandigarh observatory records an average of 1038.4 mm of rain a year over 47.5 rainy days (1991–2020 normals).",
+   "quote": "STATION : CHANDIGARH ... ANNUAL TOTAL OR MEAN I 970.3 21.6 17.7 29.9 18.2 42.7 2.9 45.1 1 0.0 9 69 18.4 2.8 1.4 1038.4 47.5 1869.1 69.0 262.0 18 3.6",
+   "note": "Row I columns: station-level pressure, dry bulb, wet bulb, mean daily max, mean daily min, highest in month, lowest in month, extreme highest, date, extreme lowest, date, relative humidity (08:30 IST), vapour pressure, all clouds, low clouds, rainfall total (mm), rainy days, wettest month, driest month, heaviest 24h fall, date, wind speed. Row II repeats some fields for 17:30 IST (relative humidity in the 5th value) and extreme years."
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-monsoon",
+   "claim": "June to September bring 146.7, 275.6, 273.0, 154.6 mm, 849.9 mm in total, which is about 82% of Chandigarh's annual 1038.4 mm.",
+   "quote": "JUN I 962.1 30.8 23.9 37.7 26.7 43.0 21.0 45.1 1 15.2 14 55 24.2 3.2 1.6 146.7 6.5 449.8 2.4 146.4 18 4.8 | JUL I 961.9 29.2 25.8 34.1 26.9 38.5 23.0 42.0 1 15.1 26 75 30.6 5.0 2.7 275.6 9.8 598.4 0.0 262.0 18 4.1 | AUG I 963.7 28.4 25.7 33.2 26.2 35.9 23.5 39.0 4 17.2 3 80 30.9 5.2 2.6 273.0 11.1 780.2 15.0 175.0 27 3.3 | SEP I 967.6 27.1 24.2 32.9 24.4 35.5 21.0 37.5 16 14.3 23 77 27.8 3.0 1.6 154.6 6.0 719.3 0.0 235.0 26 3.4",
+   "note": "849.9 / 1038.4 = 81.8%",
+   "season": [
+    "JUN",
+    "SEP"
+   ],
+   "share": 82,
+   "total": 849.9
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-wettest",
+   "claim": "July is Chandigarh's wettest month, with 275.6 mm of rain over 9.8 rainy days on average.",
+   "quote": "JUL I 961.9 29.2 25.8 34.1 26.9 38.5 23.0 42.0 1 15.1 26 75 30.6 5.0 2.7 275.6 9.8 598.4 0.0 262.0 18 4.1",
+   "month": "JUL"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-dry",
+   "claim": "From October to February, Chandigarh averages 116.8 mm of rain in total (14.2, 5.2, 22.3, 37.8, 37.3 mm), the driest five-month stretch of the year.",
+   "quote": "OCT I 973.0 22.9 18.6 32.0 18.4 34.2 13.3 36.2 20 4.2 28 64 18.2 0.8 0.3 14.2 0.8 231.8 0.0 82.2 5 2.3 | NOV I 976.1 15.8 13.1 27.0 12.3 30.6 8.3 34.0 1 3.7 21 72 13.0 1.3 0.3 5.2 0.5 38.9 0.0 24.8 16 2.4 | DEC I 977.2 9.9 8.6 22.1 8.0 27.5 4.5 35.1 3 0.0 31 83 10.3 1.8 1.0 22.3 1.3 124.3 0.0 74.3 14 2.7 | JAN I 977.5 8.7 7.7 18.2 7.2 23.6 3.4 26.7 6 0.0 28 87 9.9 3.8 2.7 37.8 2.3 149.3 0.0 82.3 9 3.3 | FEB I 976.0 12.7 10.8 22.6 10.4 27.2 6.1 30.1 23 0.0 9 78 11.6 3.3 1.4 37.3 3.0 137.3 0.0 48.9 2 4.2",
+   "window": [
+    "OCT",
+    "FEB"
+   ],
+   "total": 116.8
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-heat",
+   "claim": "May is Chandigarh's hottest month, with an average daily maximum of 38.6 °C.",
+   "quote": "MAY I 965.6 30.6 21.0 38.6 24.7 42.9 19.6 44.4 15 14.7 19 40 17.3 1.9 0.7 26.8 2.2 162.4 0.0 97.3 13 4.5",
+   "month": "MAY"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-winter",
+   "claim": "January nights in Chandigarh average a minimum of 7.2 °C.",
+   "quote": "JAN I 977.5 8.7 7.7 18.2 7.2 23.6 3.4 26.7 6 0.0 28 87 9.9 3.8 2.7 37.8 2.3 149.3 0.0 82.3 9 3.3",
+   "month": "JAN"
+  },
+  {
+   "source_url": "https://www.imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf",
+   "source_title": "Climatological Tables of Observatories in India 1991–2020 (9th edition, 2022)",
+   "publisher": "India Meteorological Department",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "IMD climate normals",
+   "id": "chandigarh-imd-humidity",
+   "claim": "Chandigarh's average relative humidity peaks in January at 87% at 08:30 and 65% at 17:30, and is lowest in May at 40% and 24%.",
+   "quote": "JAN I 977.5 8.7 7.7 18.2 7.2 23.6 3.4 26.7 6 0.0 28 87 9.9 3.8 2.7 37.8 2.3 149.3 0.0 82.3 9 3.3 II 976.2 15.4 12.0 1973 1973 65 11.3 3.2 1.4 1957 1995 | MAY I 965.6 30.6 21.0 38.6 24.7 42.9 19.6 44.4 15 14.7 19 40 17.3 1.9 0.7 26.8 2.2 162.4 0.0 97.3 13 4.5 II 962.6 36.8 21.9 1970 1974 24 16.0 2.1 0.9 1971 1971",
+   "peak": "JAN",
+   "low": "MAY"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-18",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "chandigarh-census",
+   "claim": "The city of Chandigarh had 961,587 residents in the 2011 Census.",
+   "quote": "(i) Chandigarh ... 2011 ... 961587"
+  }
+ ]
+}

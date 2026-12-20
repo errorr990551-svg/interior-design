@@ -50,7 +50,7 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
         </PageLink>
 
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wide text-neutral-300">
+        <nav className="hidden xl:flex items-center space-x-8 whitespace-nowrap text-sm font-medium tracking-wide text-neutral-300">
           {navLinks.map((link) => {
             const isActive = currentPage === link.page && !link.sectionId;
             return (
@@ -80,13 +80,20 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
             City Guides
             <span className="absolute bottom-0 left-0 h-0.5 bg-amber-400 transition-all duration-300 w-0 group-hover:w-full"></span>
           </a>
+          <a
+            href="/blog/"
+            className="transition-colors duration-200 py-1 relative group cursor-pointer text-sm font-medium hover:text-white text-neutral-300"
+          >
+            Blog
+            <span className="absolute bottom-0 left-0 h-0.5 bg-amber-400 transition-all duration-300 w-0 group-hover:w-full"></span>
+          </a>
         </nav>
 
         {/* Action CTA */}
-        <div className="hidden md:flex items-center space-x-4">
+        <div className="hidden xl:flex items-center space-x-4">
           <button
             onClick={onOpenConsultation}
-            className="group flex items-center gap-2 text-xs font-semibold tracking-widest uppercase border border-amber-400/40 text-amber-200 px-5 py-2.5 rounded-full hover:bg-amber-400 hover:text-black transition-all duration-300 shadow-md cursor-pointer"
+            className="group flex items-center gap-2 whitespace-nowrap text-xs font-semibold tracking-widest uppercase border border-amber-400/40 text-amber-200 px-5 py-2.5 rounded-full hover:bg-amber-400 hover:text-black transition-all duration-300 shadow-md cursor-pointer"
           >
             <span>Book Consultation</span>
             <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -96,7 +103,7 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden text-neutral-200 hover:text-white focus:outline-none p-2"
+          className="xl:hidden text-neutral-200 hover:text-white focus:outline-none p-2"
           aria-label="Toggle navigation"
           aria-expanded={mobileMenuOpen}
         >
@@ -106,7 +113,7 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
 
       {/* Mobile Navigation Drawer */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed inset-x-0 top-18 bg-[#0e0e0e]/95 backdrop-blur-xl border-b border-white/10 px-6 py-8 shadow-2xl animate-fadeIn">
+        <div className="xl:hidden fixed inset-x-0 top-18 bg-[#0e0e0e]/95 backdrop-blur-xl border-b border-white/10 px-6 py-8 shadow-2xl animate-fadeIn">
           <div className="flex flex-col space-y-6">
             {navLinks.map((link) => (
               <PageLink
@@ -123,6 +130,9 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
             ))}
             <a href="/interior-design/" className="text-left text-lg font-medium transition-colors text-neutral-200 hover:text-white">
               City Guides
+            </a>
+            <a href="/blog/" className="text-left text-lg font-medium transition-colors text-neutral-200 hover:text-white">
+              Blog
             </a>
             <div className="pt-4 border-t border-white/10">
               <button

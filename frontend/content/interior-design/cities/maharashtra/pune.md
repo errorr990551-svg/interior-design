@@ -129,6 +129,8 @@ Rather than listing every neighbourhood, here is what the research above says ab
 
 Pune Municipal Corporation alone counted over three million residents in the 2011 Census{{f:pune-census}}, and the corridors above extend beyond its boundaries. Wherever you are, the same rule applies: measure after possession, then design.
 
+If you are still weighing options, our guides to [how to compare interior design quotes](/blog/compare-interior-design-quotes/) and [what belongs in an interior contract](/blog/interior-design-contract-and-payments/) can help.
+
 ## Frequently asked questions
 
 ### How much does a 2BHK interior cost in Pune?

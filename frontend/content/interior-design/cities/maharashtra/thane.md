@@ -88,6 +88,8 @@ Thane district, which the state reports together with Palghar, had the second-hi
 
 **Get the warranty and the schedule in writing.** Ask what is covered, for how long, and what happens if a stage slips.
 
+Two guides on our blog go further: [plywood grades explained](/blog/plywood-grades-explained/), and [laminate, acrylic, veneer and PU finishes compared](/blog/laminate-acrylic-veneer-pu-finishes/).
+
 ## Frequently asked questions
 
 ### How should I plan the second bedroom in a Thane 2BHK?

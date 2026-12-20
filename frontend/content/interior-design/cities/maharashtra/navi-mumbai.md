@@ -92,6 +92,8 @@ Navi Mumbai falls in Thane district for the state's income statistics. The Econo
 
 **Ask for the warranty in writing**, product by product, and keep it with your flat documents.
 
+If you are still weighing options, our guides to [storage ideas for a 2BHK](/blog/storage-ideas-for-2bhk/) and [sliding vs hinged wardrobes](/blog/sliding-vs-hinged-wardrobes/) can help.
+
 ## Frequently asked questions
 
 ### Should I furnish a Navi Mumbai flat before renting it out?

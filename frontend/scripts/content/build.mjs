@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'node-html-parser';
 import {
-  ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadGuides,
+  ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadPosts, BLOG,
   renderBody, km, escapeHtml as esc, h2Sections, isFaqHeading, today,
 } from './lib.mjs';
 
@@ -21,7 +21,9 @@ const SITE = config.siteUrl.replace(/\/$/, '');
 const cities = loadCities();
 const built = cities.filter((c) => statuses.includes(c.status) && loadCityPage(c));
 const builtUrls = new Set(built.map((c) => c.url));
-const guides = loadGuides().filter((g) => statuses.includes(g.status));
+const posts = loadPosts().filter((p) => statuses.includes(p.status))
+  .sort((a, b) => String(b.meta.published).localeCompare(String(a.meta.published)) || a.slug.localeCompare(b.slug));
+const blogFacts = loadFacts('blog').facts;
 const states = [...new Map(built.map((c) => [c.state_slug, c.state])).entries()]
   .map(([slug, name]) => ({ slug, name, url: `${SECTION}/${slug}/`, cities: built.filter((c) => c.state_slug === slug) }))
   .sort((a, b) => a.name.localeCompare(b.name));
@@ -57,12 +59,13 @@ function insertImages(html, images = {}, file = '') {
 const leadUrl = () => (config.leadUrl ? config.leadUrl + (config.leadUrlParams || '') : '');
 
 function nearbyFor(c, alreadyLinked) {
-  return built
+  const others = built
     .filter((o) => o.slug !== c.slug && !alreadyLinked.has(o.url))
-    .map((o) => ({ o, d: km(c, o), same: o.state_slug === c.state_slug }))
-    .filter((x) => x.d <= 300 || x.same)
-    .sort((a, b) => (b.same - a.same) || (a.d - b.d))
-    .slice(0, 5);
+    .map((o) => ({ o, d: km(c, o), same: o.state_slug === c.state_slug }));
+  const close = others.filter((x) => x.d <= 300 || x.same).sort((a, b) => (b.same - a.same) || (a.d - b.d));
+  // Cities with few published neighbours within 300 km still get a short list: top up with the closest guides.
+  const topUp = others.filter((x) => !close.includes(x)).sort((a, b) => a.d - b.d).slice(0, Math.max(0, 3 - close.length));
+  return [...close, ...topUp].slice(0, 5);
 }
 
 function extractFaqs(body) {
@@ -140,6 +143,7 @@ footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 2fr;gap:48px;padd
 footer.site h2{font:600 12px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--amber3);margin:0 0 18px}
 footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 8px}footer.site a{color:#d4d4d4;text-decoration:none;font-size:13px}footer.site a:hover{color:#fff}footer.site a.btn,.mnav .drawer a.btn{color:#111;font-size:12px}footer.site a.btn:hover,.mnav .drawer a.btn:hover{color:#111}
 footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340px;font-size:13px;margin:18px 0}footer.site .bottom{padding-top:24px;font-size:12px;color:#737373;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.related{margin-top:72px}.post-meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:22px}.hub nav .stat{margin:0 0 8px}
 .draft{background:#7f1d1d;color:#fee2e2;padding:8px 16px;text-align:center;font-size:14px}
 @media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta{display:none}article{max-width:none}
  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}body.has-mcta{padding-bottom:76px}}
@@ -150,10 +154,10 @@ const ARROW = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" strok
 const MENU = '<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>';
 const NAV = [
   { name: 'Home', url: '/' }, { name: 'About Studio', url: '/about/' }, { name: 'Services', url: '/services/' },
-  { name: 'Portfolio', url: '/portfolio/' }, { name: 'City Guides', url: `${SECTION}/` },
+  { name: 'Portfolio', url: '/portfolio/' }, { name: 'City Guides', url: `${SECTION}/` }, { name: 'Blog', url: `${BLOG}/` },
 ];
 const logo = (tag = '') => `<a class="logo" href="/" aria-label="${esc(config.siteName)} home"${tag}><b>2BHK</b><span>INTERIORS</span></a>`;
-const navLinks = () => NAV.map((n) => `<a href="${n.url}"${n.url === `${SECTION}/` ? ' aria-current="page"' : ''}>${n.name}</a>`).join('');
+const navLinks = (current) => NAV.map((n) => `<a href="${n.url}"${n.url === current ? ' aria-current="page"' : ''}>${n.name}</a>`).join('');
 const photoFor = (images = {}) => {
   const first = Object.values(images)[0];
   return first ? (first.photo ? { ...PHOTOS[first.photo], ...first } : first) : null;
@@ -173,7 +177,7 @@ ${list.length ? `<div><h2>City guides</h2><ul class="cities">${list.map((c) => `
 </div></footer>`;
 }
 
-function layout({ url, title, description, status, jsonld, body, image, ogType = 'article', mobileCta = false }) {
+function layout({ url, title, description, status, jsonld, body, image, ogType = 'article', mobileCta = false, current = `${SECTION}/`, articleMeta = null }) {
   const canonical = SITE + url;
   return `<!doctype html>
 <html lang="en-IN">
@@ -190,20 +194,21 @@ function layout({ url, title, description, status, jsonld, body, image, ogType =
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:site_name" content="${esc(config.siteName)}">
-${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta property="og:image:width" content="${image.width}">\n<meta property="og:image:height" content="${image.height}">\n<meta property="og:image:alt" content="${esc(image.alt)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+${articleMeta ? `<meta property="article:published_time" content="${articleMeta.published}">\n<meta property="article:modified_time" content="${articleMeta.modified}">${articleMeta.section ? `\n<meta property="article:section" content="${esc(articleMeta.section)}">` : ''}` : ''}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FONTS}">
-${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
+${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <style>${CSS}</style>
 </head>
 <body${mobileCta ? ' class="has-mcta"' : ''}>
 ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}", not for publishing (noindex)</div>` : ''}
 <header class="site"><div class="in">${logo()}
-<nav class="main" aria-label="Main">${navLinks()}</nav>
+<nav class="main" aria-label="Main">${navLinks(current)}</nav>
 <a class="btn-o" href="${leadUrl()}">Book consultation ${ARROW}</a>
-<details class="mnav"><summary aria-label="Open menu">${MENU}</summary><nav class="drawer" aria-label="Mobile">${navLinks()}<a class="btn" href="${leadUrl()}">Book consultation ${ARROW}</a></nav></details>
+<details class="mnav"><summary aria-label="Open menu">${MENU}</summary><nav class="drawer" aria-label="Mobile">${navLinks(current)}<a class="btn" href="${leadUrl()}">Book consultation ${ARROW}</a></nav></details>
 </div></header>
 ${body}
 ${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">Book a design consultation ${ARROW}</a>` : ''}
@@ -300,7 +305,7 @@ ${prose}
 ${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || `Planning interiors in ${c.city}?`)}</h2>
 <p>${esc(m.cta_text || `Tell us about your home and we will get back to you to talk through your floor plan, budget and timeline.`)}</p>
 <a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
-${nearby.length ? `<section class="nearby" aria-labelledby="nearby-h"><h2 id="nearby-h">Nearby city guides</h2><ul class="cards">${nearby
+${nearby.length ? `<section class="nearby" aria-labelledby="nearby-h"><h2 id="nearby-h">${nearby.some((x) => x.d > 300 && !x.same) ? 'More city guides' : 'Nearby city guides'}</h2><ul class="cards">${nearby
     .map(({ o, d }) => `<li><a href="${o.url}"><span class="t">Interior design in ${esc(o.city)}</span><small>${Math.round(d)} km away</small><span class="go">Read guide →</span></a></li>`).join('')}</ul></section>` : ''}
 <section class="sources" aria-labelledby="src-h"><h2 id="src-h">How we researched this page</h2>
 <p>We checked every figure on this page against the sources below on the dates shown${sourceTypes.length ? ` (${sourceTypes.map(esc).join(', ')})` : ''}. If you spot something out of date, tell us and we will correct it.</p>
@@ -314,16 +319,6 @@ ${lead ? `<div class="side-cta"><span class="eyebrow">Free to ask</span><p class
 </div>
 </main>`;
   write(c.url, layout({ url: c.url, title: m.title, description: m.description, status: c.status, jsonld, body, image: photoFor(m.images), mobileCta: !!lead }));
-}
-
-// --- Guides --------------------------------------------------------------------
-for (const g of guides) {
-  const { html } = renderBody(g.body, []);
-  const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Interior Design', url: `${SECTION}/` }, { name: g.meta.h1, url: g.url }]);
-  write(g.url, layout({
-    url: g.url, title: g.meta.title, description: g.meta.description, status: g.status, jsonld: [bc.ld],
-    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">Planning guide</span><h1>${esc(g.meta.h1)}</h1></div></section><div class="in layout"><article><div class="prose">${finishHtml(html)}</div></article></div></main>`,
-  }));
 }
 
 // --- Hubs (only when there is something to list) --------------------------------
@@ -345,7 +340,7 @@ for (const s of states) {
 if (states.length) {
   const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Interior Design', url: `${SECTION}/` }]);
   const groups = states.map((s) => `<section aria-labelledby="st-${s.slug}"><h2 id="st-${s.slug}"><a href="${s.url}">${esc(s.name)}</a></h2><ul class="grid">${[...s.cities].sort(byPopulation).map(hubCard).join('')}</ul></section>`).join('');
-  const guideList = guides.length ? `<section><h2>Planning guides</h2><ul class="cards">${guides.map((g) => `<li><a href="${g.url}"><span class="t">${esc(g.meta.h1)}</span></a></li>`).join('')}</ul></section>` : '';
+  const guideList = posts.length ? `<section aria-labelledby="blog-h"><h2 id="blog-h"><a href="${BLOG}/">From the 2BHK Interiors blog</a></h2><ul class="cards">${posts.slice(0, 6).map((p) => `<li><a href="${p.url}"><span class="t">${esc(p.meta.h1)}</span><small>${esc(p.meta.category || '')}</small><span class="go">Read article →</span></a></li>`).join('')}</ul></section>` : '';
   write(`${SECTION}/`, layout({
     url: `${SECTION}/`, status: built.some((c) => c.status === 'published') ? 'published' : 'drafted', ogType: 'website',
     title: `Interior Design Guides for Indian Cities | ${config.siteName}`,
@@ -357,12 +352,124 @@ if (states.length) {
   }));
 }
 
+// --- Blog ------------------------------------------------------------------------
+// Posts answer common 2BHK planning questions. Schema: BlogPosting + BreadcrumbList,
+// plus FAQPage when the post has a visible "Frequently asked questions" section.
+const BLOG_ID = `${SITE}${BLOG}/#blog`;
+const FOUNDER_ID = `${SITE}/about/#founder`;
+const authorLd = () => ({
+  '@type': 'Person', '@id': FOUNDER_ID, name: author.name,
+  ...(author.url ? { url: author.url } : {}), jobTitle: 'Founder',
+  worksFor: { '@id': SITE + '/#organization' },
+});
+const publisherLd = () => ({ '@type': 'Organization', '@id': SITE + '/#organization', name: config.siteName, url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/favicon.svg' } });
+const fmtDate = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+const postCard = (p, i) => {
+  const img = photoFor(p.meta.images);
+  return `<li><a href="${p.url}">${img ? `<img src="${esc(img.src)}" width="${img.width}" height="${img.height}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">` : ''}<span class="b"><span class="k">${esc(p.meta.category || 'Planning')}</span><span class="n">${esc(p.meta.h1)}</span><span class="d">${esc(p.meta.description)}</span><span class="go">Read article →</span></span></a></li>`;
+};
+function relatedFor(p) {
+  const pick = (p.meta.related || []).map((slug) => posts.find((o) => o.slug === slug)).filter(Boolean);
+  const same = posts.filter((o) => o.slug !== p.slug && o.meta.category === p.meta.category && !pick.includes(o));
+  const rest = posts.filter((o) => o.slug !== p.slug && !pick.includes(o) && !same.includes(o));
+  return [...pick, ...same, ...rest].filter((o) => o.slug !== p.slug).slice(0, 3);
+}
+
+for (const p of posts) {
+  const m = p.meta;
+  const { html, sources } = renderBody(p.body, blogFacts);
+  const content = insertImages(finishHtml(html), m.images, p.file);
+  const { html: prose, toc } = addHeadingIds(content);
+  const faqs = extractFaqs(p.body);
+  const image = photoFor(m.images);
+  const published = String(m.published);
+  const updated = String(m.updated || m.published);
+  const words = parse(html).textContent.split(/\s+/).filter(Boolean).length;
+  const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: `${BLOG}/` }, { name: m.h1, url: p.url }]);
+  const lead = leadUrl();
+  const jsonld = [
+    {
+      '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': `${SITE}${p.url}#article`,
+      headline: m.h1, description: m.description,
+      ...(image ? { image: { '@type': 'ImageObject', url: SITE + image.src, width: image.width, height: image.height } } : {}),
+      author: authorLd(), publisher: publisherLd(),
+      datePublished: published, dateModified: updated,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + p.url },
+      isPartOf: { '@type': 'Blog', '@id': BLOG_ID, name: `${config.siteName} Blog` },
+      articleSection: m.category, keywords: [m.primary_keyword, ...(m.secondary_keywords || [])].filter(Boolean).join(', '),
+      wordCount: words, inLanguage: 'en-IN',
+    },
+    bc.ld,
+    ...(faqs.length ? [{
+      '@context': 'https://schema.org', '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+    }] : []),
+  ];
+  const related = relatedFor(p);
+  const body = `<main>
+<section class="hero"><div class="in">
+${bc.html}
+<span class="eyebrow pill">${esc(m.category || 'Planning')}</span>
+<h1>${esc(m.h1)}</h1>
+<p class="lede">${esc(m.description)}</p>
+<div class="post-meta"><p class="byline">Written by <b>${authorLine}</b></p><p class="byline">Published <time datetime="${published}">${fmtDate(published)}</time>${updated !== published ? ` · Updated <time datetime="${updated}">${fmtDate(updated)}</time>` : ''}</p><p class="byline">${Math.max(1, Math.round(words / 220))} min read</p></div>
+</div></section>
+<div class="in layout">
+<article>
+<div class="prose">
+${prose}
+</div>
+${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || 'Want a second opinion on your 2BHK plan?')}</h2>
+<p>${esc(m.cta_text || 'Share your floor plan and budget. We will talk you through layouts, storage and materials before you commit to anything.')}</p>
+<a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
+${related.length ? `<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul class="cards">${related
+    .map((o) => `<li><a href="${o.url}"><span class="t">${esc(o.meta.h1)}</span><small>${esc(o.meta.category || '')}</small><span class="go">Read article →</span></a></li>`).join('')}</ul></section>` : ''}
+${sources.length ? `<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>${sources.map((s, i) => `<li id="source-${i + 1}">${esc(s.publisher)}: <a href="${s.url}" rel="noopener">${esc(s.title)}</a> (accessed ${esc(s.accessed)})</li>`).join('')}</ol></section>` : ''}
+</article>
+<aside class="side" aria-label="On this page">
+${toc.length ? `<details class="toc" open><summary class="eyebrow">On this page</summary><ol>${toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join('')}</ol></details>` : ''}
+${lead ? `<div class="side-cta"><span class="eyebrow">Free to ask</span><p class="t">Planning a 2BHK?</p><p>Share your floor plan and budget. We will suggest layouts and materials that suit your home.</p><a class="btn" href="${lead}">Book consultation ${ARROW}</a></div>` : ''}
+</aside>
+</div>
+</main>`;
+  write(p.url, layout({
+    url: p.url, title: m.title, description: m.description, status: p.status, jsonld, body, image,
+    mobileCta: !!lead, current: `${BLOG}/`, articleMeta: { published, modified: updated, section: m.category },
+  }));
+}
+
+if (posts.length) {
+  const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: `${BLOG}/` }]);
+  const cats = [...new Set(posts.map((p) => p.meta.category || 'Planning'))];
+  const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const groups = cats.map((cat) => `<section aria-labelledby="cat-${slugify(cat)}"><h2 id="cat-${slugify(cat)}">${esc(cat)}</h2><ul class="grid">${posts.filter((p) => (p.meta.category || 'Planning') === cat).map(postCard).join('')}</ul></section>`).join('');
+  const jsonld = [
+    {
+      '@context': 'https://schema.org', '@type': 'Blog', '@id': BLOG_ID, name: `${config.siteName} Blog`,
+      url: `${SITE}${BLOG}/`, description: 'Answers to common 2BHK interior design questions: costs, layouts, materials, storage, timelines and hiring a designer.',
+      inLanguage: 'en-IN', publisher: publisherLd(),
+      blogPost: posts.map((p) => ({ '@type': 'BlogPosting', '@id': `${SITE}${p.url}#article`, headline: p.meta.h1, url: SITE + p.url, datePublished: String(p.meta.published), dateModified: String(p.meta.updated || p.meta.published), author: { '@id': FOUNDER_ID } })),
+    },
+    bc.ld,
+  ];
+  const nav = `<nav aria-label="Blog categories"><div class="stat">${cats.map((cat) => `<a class="btn-o" href="#cat-${slugify(cat)}">${esc(cat)}</a>`).join('')}</div></nav>`;
+  write(`${BLOG}/`, layout({
+    url: `${BLOG}/`, status: posts.some((p) => p.status === 'published') ? 'published' : 'drafted', ogType: 'website', current: `${BLOG}/`,
+    title: `2BHK Interior Design Blog: Costs & Planning | ${config.siteName}`,
+    description: 'Straight answers to common 2BHK interior design questions: what drives cost, layouts, storage, materials, timelines, contracts and choosing a designer.',
+    image: photoFor(posts[0].meta.images), jsonld,
+    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">Blog</span><h1>2BHK interior design, answered</h1><p class="lede">Practical answers to the questions people ask us most when planning a two-bedroom home: where the money goes, how to plan each room, which materials hold up, and how to hire and pay a designer safely.</p>${nav}</div></section>
+<div class="in hub">${groups}<section><p>Looking for advice for a specific city? See our <a href="${SECTION}/">city-by-city interior design guides</a>, or read the <a href="/2bhk-interior-design/">complete 2BHK planning guide</a>.</p>${hubCta()}</section></div></main>`,
+  }));
+}
+
 // --- Sitemap + robots -------------------------------------------------------------
 const pages = [
   ...(states.length ? [{ url: `${SECTION}/`, lastmod: today() }] : []),
   ...states.map((s) => ({ url: s.url, lastmod: today() })),
   ...built.map((c) => ({ url: c.url, lastmod: loadCityPage(c).meta.updated || today(), status: c.status })),
-  ...guides.map((g) => ({ url: g.url, lastmod: g.meta.updated || today(), status: g.status })),
+  ...(posts.length ? [{ url: `${BLOG}/`, lastmod: posts.map((p) => String(p.meta.updated || p.meta.published)).sort().pop() }] : []),
+  ...posts.map((p) => ({ url: p.url, lastmod: String(p.meta.updated || p.meta.published || today()), status: p.status })),
 ].filter((p) => MODE === 'preview' || !p.status || p.status === 'published');
 fs.mkdirSync(OUT, { recursive: true });
 const urlTags = pages.map((p) => `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n  </url>`).join('\n');
@@ -389,16 +496,17 @@ const allPages = [
   ...built.map((c) => ({ url: c.url, title: loadCityPage(c).meta.title, type: 'city', state: c.state, lat: c.lat, lon: c.lon })),
   ...states.map((s) => ({ url: s.url, title: s.name, type: 'state-hub', state: s.name })),
   ...(states.length ? [{ url: `${SECTION}/`, title: 'National hub', type: 'national-hub' }] : []),
-  ...guides.map((g) => ({ url: g.url, title: g.meta.title, type: 'guide' })),
+  ...(posts.length ? [{ url: `${BLOG}/`, title: 'Blog index', type: 'blog-index' }] : []),
+  ...posts.map((p) => ({ url: p.url, title: p.meta.title, type: 'post', category: p.meta.category })),
 ];
 for (const p of allPages) {
   const root = parse(fs.readFileSync(path.join(OUT, p.url, 'index.html'), 'utf8'));
-  const out = [...new Set(root.querySelectorAll('main a').map((a) => a.getAttribute('href')).filter((h) => h && h.startsWith(SECTION)))];
+  const out = [...new Set(root.querySelectorAll('main a').map((a) => a.getAttribute('href')).filter((h) => h && (h.startsWith(SECTION) || h.startsWith(`${BLOG}/`))))];
   graph[p.url] = { ...p, outbound: out, inbound: [] };
 }
 for (const [from, p] of Object.entries(graph)) for (const to of p.outbound) graph[to]?.inbound.push(from);
 const graphFile = MODE === 'production' ? path.join(DATA, 'link-graph.json') : path.join(OUT, 'link-graph.json');
 fs.writeFileSync(graphFile, JSON.stringify({ generated: today(), mode: MODE, pages: graph }, null, 2) + '\n');
 
-console.log(`[content] ${MODE}: ${built.length} city pages, ${states.length} state hubs, ${guides.length} guides -> ${path.relative(ROOT, OUT)}`);
+console.log(`[content] ${MODE}: ${built.length} city pages, ${states.length} state hubs, ${posts.length} blog posts -> ${path.relative(ROOT, OUT)}`);
 if (!builtUrls.size) console.log('[content] no city pages with a buildable status yet');
