@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["living-and-dining-layout-2bhk", "2bhk-kitchen-layouts", "questions-to-ask-an-interior-designer"]
+hero:
+  photo: p03-1
+  caption: "Master bedroom with cane headboard bed, bench and dark wood ceiling cove. A 2BHK Interiors design (3D visualisation)."
 images:
   bed:
     photo: p03-2

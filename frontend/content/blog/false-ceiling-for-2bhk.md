@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["lighting-plan-for-2bhk", "what-decides-2bhk-interior-cost", "save-money-on-2bhk-interiors"]
+hero:
+  photo: p08-1
+  caption: "View down the length of the living room showing the beam ceiling and window seat. A 2BHK Interiors design (3D visualisation)."
 images:
   bedroom:
     photo: p03-1

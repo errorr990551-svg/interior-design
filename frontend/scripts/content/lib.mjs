@@ -118,13 +118,48 @@ export function renderBody(body, facts) {
     const nums = [...new Set(ids.split(',').map((s) => byId.get(s.trim())).filter(Boolean).map(numberFor))];
     return nums.map((n) => `<sup class="ref"><a href="#source-${n}" aria-label="Source ${n}">${n}</a></sup>`).join('');
   });
-  return { html: marked.parse(withRefs), sources };
+  const blocks = [];
+  const withBlocks = withRefs.replace(BLOCK, (_, type, title, inner) => {
+    blocks.push(renderBlock(type, title.trim(), inner));
+    return `\n\n<div data-blk="${blocks.length - 1}"></div>\n\n`;
+  });
+  const html = marked.parse(withBlocks).replace(/<div data-blk="(\d+)"><\/div>/g, (_, i) => blocks[Number(i)]);
+  return { html, sources };
+}
+
+// Visual blocks in Markdown: a line ":::type Optional title", the content, then a line ":::".
+//   tip | note | warn  -> callout boxes          takeaways -> summary card with ticks
+//   checklist          -> tick-box list          steps     -> numbered step cards (ordered list)
+//   compare | dodont   -> side-by-side cards, columns separated by a line "+++"
+export const BLOCK = /^:::(tip|note|warn|takeaways|checklist|steps|compare|dodont)([^\n]*)\n([\s\S]*?)\n:::[ \t]*$/gm;
+const BLOCK_TITLES = { tip: "Designer's tip", note: 'Good to know', warn: 'Watch out', takeaways: 'Key takeaways', checklist: 'Checklist', steps: '' };
+const ICONS = {
+  tip: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/>',
+  note: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  warn: '<path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/>',
+  takeaways: '<path d="m5 12 4 4L19 6"/>',
+  checklist: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 3 3 5-6"/>',
+};
+const icon = (t) => (ICONS[t] ? `<svg class="bi" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[t]}</svg>` : '');
+function renderBlock(type, title, inner) {
+  const md = (s) => marked.parse(s.trim());
+  const t = title || BLOCK_TITLES[type] || '';
+  if (type === 'compare' || type === 'dodont') {
+    const cols = inner.split(/^\+\+\+[ \t]*$/m);
+    const labels = type === 'dodont' ? ['Do', 'Avoid'] : [];
+    return `<div class="compare${type === 'dodont' ? ' dodont' : ''}">${t ? `<p class="blk-t">${escapeHtml(t)}</p>` : ''}<div class="cols">${cols
+      .map((c, i) => `<div class="col">${labels[i] ? `<p class="col-t">${labels[i]}</p>` : ''}${md(c)}</div>`).join('')}</div></div>`;
+  }
+  if (type === 'steps') return `<div class="steps">${t ? `<p class="blk-t">${escapeHtml(t)}</p>` : ''}${md(inner)}</div>`;
+  const cls = ['tip', 'note', 'warn'].includes(type) ? `callout ${type}` : type;
+  return `<div class="${cls}"><p class="blk-t">${icon(type)}<span>${escapeHtml(t)}</span></p>${md(inner)}</div>`;
 }
 
 // Plain prose of a Markdown body: no markers, link targets, tables syntax or headings.
 export function plainText(body, { keepHeadings = false } = {}) {
   return body
     .replace(FACT_TOKEN, '')
+    .replace(/^:::.*$|^\+\+\+[ \t]*$/gm, '')
     .replace(/^\s*#{1,6} .*$/gm, keepHeadings ? '$&' : '')
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')

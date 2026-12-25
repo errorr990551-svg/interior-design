@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["how-online-interior-design-works", "new-flat-possession-checklist", "2bhk-kitchen-layouts"]
+hero:
+  photo: p12-2
+  caption: "Dining room with gallery wall of black and white frames. A 2BHK Interiors design (3D visualisation)."
 images:
   living:
     photo: p16-2

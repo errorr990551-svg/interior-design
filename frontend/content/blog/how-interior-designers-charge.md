@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["design-only-vs-turnkey-vs-modular", "questions-to-ask-an-interior-designer", "compare-interior-design-quotes"]
+hero:
+  photo: p06-2
+  caption: "View along the study room from the desk towards the window seat. A 2BHK Interiors design (3D visualisation)."
 images:
   study:
     photo: p05-2

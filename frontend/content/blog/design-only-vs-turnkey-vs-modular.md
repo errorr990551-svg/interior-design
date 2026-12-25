@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["how-interior-designers-charge", "questions-to-ask-an-interior-designer", "how-online-interior-design-works"]
+hero:
+  photo: p15-1
+  caption: "Living room with herringbone wood panel, grey wall and white sectional sofa. A 2BHK Interiors design (3D visualisation)."
 images:
   living:
     photo: p07-1

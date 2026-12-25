@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["second-bedroom-ideas-2bhk", "lighting-plan-for-2bhk", "living-and-dining-layout-2bhk"]
+hero:
+  photo: p13-1
+  caption: "Bedroom with black fluted headboard wall and a wall-mounted study desk. A 2BHK Interiors design (3D visualisation)."
 images:
   desk:
     photo: p13-2

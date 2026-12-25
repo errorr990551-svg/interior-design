@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["design-only-vs-turnkey-vs-modular", "how-to-measure-your-flat", "2bhk-interior-timeline"]
+hero:
+  photo: p07-1
+  caption: "Living room with low L-shaped sofa under a dark coffered beam ceiling. A 2BHK Interiors design (3D visualisation)."
 images:
   living:
     photo: p16-1
@@ -26,7 +29,7 @@ Online interior design used to mean a few inspiration images and a shopping list
 
 Everything starts with accurate information about the flat. You, a family member or your contractor measures each room, including walls, windows, doors, beams, columns, and the positions of plumbing points and switchboards. A short video walk-through and photos of every wall fill in what numbers miss. Our guide to [measuring your flat for interior design](/blog/how-to-measure-your-flat/) shows what to record.
 
-Alongside this, you share a brief: who lives in the home, how you use each room, what you want to keep, a list of must-haves and a budget range. Images you like help, and so do images you dislike.
+Alongside this, you share a brief: who lives in the home, how you use each room, what you want to keep, a list of must-haves and a budget range. Images you like help, and so do images you dislike. Our checklist on [preparing for a design consultation](/blog/prepare-for-interior-design-consultation/) lists what to gather.
 
 If you have the builder's floor plan, send it, but measure anyway. Builder plans are often approximate.
 
@@ -48,7 +51,7 @@ You review the plan on a video call and mark changes. A good [2D space plan](/se
 
 Once the layout is fixed, the designer produces photorealistic renders of the main views: the living and dining area, kitchen, bedrooms and any feature walls. Renders show proportions, colours and lighting far better than a plan, which is especially useful when you cannot stand in a showroom together.
 
-This is the stage to check whether a colour is too dark, a unit too tall or a room too busy. Changes on a render cost a fraction of changes on site. Our [3D visualisation](/services/3d-visualisation/) page shows what these images look like.
+This is the stage to check whether a colour is too dark, a unit too tall or a room too busy. Changes on a render cost a fraction of changes on site. Our guide on [how to review 3D designs](/blog/how-to-review-3d-interior-designs/) explains what to check in each view. Our [3D visualisation](/services/3d-visualisation/) page shows what these images look like.
 
 ## Step five: specification and handover package
 

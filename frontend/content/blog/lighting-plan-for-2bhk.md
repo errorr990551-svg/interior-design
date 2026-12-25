@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["false-ceiling-for-2bhk", "living-and-dining-layout-2bhk", "choosing-colours-for-2bhk"]
+hero:
+  photo: p11-2
+  caption: "Dining room with long tufted bench, wall lights and patterned floor. A 2BHK Interiors design (3D visualisation)."
 images:
   lounge:
     photo: p09-2

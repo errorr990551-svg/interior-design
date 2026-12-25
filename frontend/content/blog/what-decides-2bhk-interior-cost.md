@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["save-money-on-2bhk-interiors", "compare-interior-design-quotes", "plywood-grades-explained"]
+hero:
+  photo: p07-2
+  caption: "TV wall with arched niche, low TV unit and window seat with sheer curtains. A 2BHK Interiors design (3D visualisation)."
 images:
   living:
     photo: p15-1

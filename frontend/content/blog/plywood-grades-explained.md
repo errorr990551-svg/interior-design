@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["laminate-acrylic-veneer-pu-finishes", "modular-vs-carpenter-made-furniture", "2bhk-kitchen-layouts"]
+hero:
+  photo: p10-2
+  caption: "Bedroom view towards the slatted wood strip and TV unit. A 2BHK Interiors design (3D visualisation)."
 images:
   wardrobe:
     photo: p02-1

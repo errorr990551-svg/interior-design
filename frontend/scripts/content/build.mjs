@@ -7,7 +7,7 @@ import path from 'node:path';
 import { parse } from 'node-html-parser';
 import {
   ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadPosts, BLOG,
-  renderBody, km, escapeHtml as esc, h2Sections, isFaqHeading, today,
+  renderBody, plainText, km, escapeHtml as esc, h2Sections, isFaqHeading, today,
 } from './lib.mjs';
 
 const arg = (name, dflt) => (process.argv.find((a) => a.startsWith(`--${name}=`)) || '').split('=')[1] || dflt;
@@ -54,6 +54,25 @@ function insertImages(html, images = {}, file = '') {
     if (!im) throw new Error(`${file}: {{img:${key}}} has no entry under images in the front matter`);
     return `<figure><img src="${esc(im.src)}" width="${im.width}" height="${im.height}" alt="${esc(im.alt)}" loading="lazy" decoding="async">${im.caption ? `<figcaption>${esc(im.caption)}</figcaption>` : ''}</figure>`;
   });
+}
+
+// {{palette:key}} on its own line -> colour swatches from the front-matter `palettes`
+// ({ title, note?, colours: [{ name, hex, use }] }). Hex values stay out of the prose.
+function insertPalettes(html, palettes = {}, file = '') {
+  return html.replace(/<p>\{\{palette:([a-z0-9-]+)\}\}<\/p>/g, (_, key) => {
+    const p = palettes[key];
+    if (!p) throw new Error(`${file}: {{palette:${key}}} has no entry under palettes in the front matter`);
+    return `<div class="palette"><p class="blk-t"><span>${esc(p.title)}</span></p><ul class="swatches">${p.colours
+      .map((c) => `<li><span class="sw" style="background:${esc(c.hex)}"></span><b>${esc(c.name)}</b><small>${esc(c.use || '')}</small></li>`).join('')}</ul><p class="pal-note">${esc(p.note || 'Screen colours are approximate. Always check real paint and laminate samples in your own light before you decide.')}</p></div>`;
+  });
+}
+
+// One mid-article prompt, placed before the fourth H2 of longer pieces.
+const midCta = (lead, text) => `<div class="mid-cta"><p><b>Planning a 2BHK of your own?</b> ${esc(text)}</p><a class="btn" href="${lead}">Book a consultation ${ARROW}</a></div>`;
+function insertMidCta(html, lead, text) {
+  if (!lead) return html;
+  let n = 0;
+  return html.replace(/<h2 id=/g, (m) => (++n === 4 && (html.match(/<h2 id=/g) || []).length >= 5 ? midCta(lead, text) + m : m));
 }
 
 const leadUrl = () => (config.leadUrl ? config.leadUrl + (config.leadUrlParams || '') : '');
@@ -145,6 +164,33 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 8px}
 footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340px;font-size:13px;margin:18px 0}footer.site .bottom{padding-top:24px;font-size:12px;color:#737373;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .related{margin-top:72px}.post-meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:22px}.hub nav .stat{margin:0 0 8px}
 .draft{background:#7f1d1d;color:#fee2e2;padding:8px 16px;text-align:center;font-size:14px}
+/* hero with image */
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}.hgrid h1{font-size:clamp(30px,4.2vw,54px)}
+.hero-fig{margin:0}.hero-fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px;background:#1c1c1c;box-shadow:0 40px 80px -40px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}.hero-fig figcaption{color:#8a8a8a;font-size:12px;margin-top:10px}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:380px}.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;background:#1c1c1c}.mosaic img:first-child{grid-row:1/3}
+/* reading progress */
+.progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;background:var(--amber);transform-origin:0 50%;transform:scaleX(0)}
+/* visual blocks */
+.blk-t{display:flex;align-items:center;gap:10px;margin:0 0 8px;font:700 12px/1.3 "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#92400e}.blk-t .bi{flex:none}
+.callout,.takeaways,.checklist,.palette{margin:36px 0;border-radius:20px;padding:22px 26px;border:1px solid var(--line);background:var(--card)}
+.callout>:last-child,.takeaways>:last-child,.checklist>:last-child,.compare .col>:last-child,.steps>:last-child{margin-bottom:0}.callout p,.takeaways p{margin:8px 0}
+.callout.tip{background:#fffbeb;border-color:#fde68a}.callout.note{background:#f5f5f4;border-color:#e7e5e4}.callout.note .blk-t{color:#44403c}.callout.warn{background:#fff5f5;border-color:#fecaca}.callout.warn .blk-t{color:#b91c1c}
+.takeaways{background:radial-gradient(500px 160px at 100% 0,rgba(251,191,36,.14),transparent 70%),var(--dark);border:0;color:#e5e5e5;padding:26px 30px}.takeaways .blk-t{color:var(--amber3)}.takeaways strong{color:#fff}.takeaways a{color:var(--amber2)}
+.takeaways ul,.checklist ul{list-style:none;padding:0;margin:8px 0 0}.takeaways li{position:relative;padding-left:32px;margin:10px 0}.takeaways li:before{content:"";position:absolute;left:0;top:.42em;width:20px;height:20px;border-radius:50%;background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 4 4L19 6'/%3E%3C/svg%3E") center/12px no-repeat}
+.checklist li{position:relative;padding:11px 0 11px 38px;margin:0;border-top:1px solid #f0eee9}.checklist li:first-child{border-top:0}.checklist li:before{content:"";position:absolute;left:2px;top:15px;width:20px;height:20px;border:2px solid #d4a017;border-radius:6px;background:#fffbeb}
+.steps{margin:36px 0}.steps ol{list-style:none;padding:0;margin:0;counter-reset:s}.steps li{counter-increment:s;position:relative;padding:6px 0 26px 66px;margin:0}.steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:14px;background:var(--dark);color:var(--amber3);font:700 15px/46px Syne,sans-serif;text-align:center}.steps li:after{content:"";position:absolute;left:22px;top:54px;bottom:4px;width:2px;background:var(--line)}.steps li:last-child{padding-bottom:0}.steps li:last-child:after{display:none}.steps li>strong:first-child{display:block;font:600 18px/1.4 Syne,sans-serif;color:var(--ink);margin-bottom:2px}
+.compare{margin:36px 0}.compare .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.compare .col{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px}.compare .col>:first-child{margin-top:0}.compare .col p{margin:8px 0}.compare .col ul{margin:8px 0;padding-left:20px}.compare .col p:first-child>strong:only-child{display:block;font:700 19px/1.3 Syne,sans-serif}
+.col-t{font:700 12px/1 "Plus Jakarta Sans",sans-serif!important;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px!important}.dodont .col:first-child{border-top:4px solid #16a34a}.dodont .col:first-child .col-t{color:#15803d}.dodont .col:last-child{border-top:4px solid #dc2626}.dodont .col:last-child .col-t{color:#b91c1c}
+.swatches{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:14px}.swatches li{margin:0;line-height:1.4}.sw{display:block;height:96px;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08);margin-bottom:10px}.swatches b{display:block;font-size:14px;color:var(--ink)}.swatches small{display:block;font-size:12px;color:var(--muted)}.pal-note{font-size:12px;color:var(--muted);margin:16px 0 0}
+.mid-cta{display:flex;gap:20px;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#fffbeb,#fef3c7);border:1px solid #fde68a;border-radius:20px;padding:22px 26px;margin:48px 0 8px}.mid-cta p{margin:0;font-size:16px;line-height:1.6}.mid-cta b{color:var(--ink)}.mid-cta .btn{flex:none}
+.studio{display:flex;gap:20px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;margin-top:64px}.studio .mono{flex:none;width:56px;height:56px;border-radius:50%;background:var(--dark);color:var(--amber3);font:800 17px/56px Syne,sans-serif;text-align:center}.studio p{margin:0 0 10px;font-size:15px;line-height:1.7}.studio .links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:600}
+/* blog index */
+.feature{display:grid;grid-template-columns:1.5fr 1fr;gap:24px}.feature .side-list{display:grid;gap:24px}.feature .big a{display:block;position:relative;height:100%;min-height:420px;border-radius:24px;overflow:hidden;color:#fff;text-decoration:none}.feature .big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.feature .big a:hover img{transform:scale(1.03)}.feature .big .ov{position:absolute;inset:auto 0 0 0;padding:32px;background:linear-gradient(transparent,rgba(0,0,0,.85))}.feature .big .n{font:700 clamp(24px,2.6vw,34px)/1.15 Syne,sans-serif;display:block;margin:10px 0}.feature .big .d{color:#e5e5e5;font-size:15px;line-height:1.6;display:block;max-width:560px}
+.feature ul{list-style:none;padding:0;margin:0}.feature .side-list a{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .2s}.feature .side-list a:hover{border-color:var(--amber)}.feature .side-list img{width:100%;height:100%;min-height:130px;object-fit:cover;display:block}.feature .side-list .n{font:600 17px/1.3 Syne,sans-serif;display:block;padding-right:18px}.feature .side-list .k{display:block;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#b45309}
+.tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}@media(min-width:1000px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:560px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}.tiles a{position:relative;display:block;aspect-ratio:4/5;border-radius:20px;overflow:hidden;color:#fff;text-decoration:none}.tiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.tiles a:hover img{transform:scale(1.05)}.tiles span{position:absolute;inset:auto 0 0 0;padding:18px;font:700 18px/1.25 Syne,sans-serif;background:linear-gradient(transparent,rgba(0,0,0,.82))}
+.grid .rt{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none}.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.sec-head p{margin:0 0 24px;color:var(--muted);font-size:15px;max-width:560px}
+@media (max-width:900px){.hgrid{grid-template-columns:1fr;gap:28px}.mosaic{height:260px}.feature{grid-template-columns:1fr}.feature .big a{min-height:340px}.mid-cta{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){.feature .side-list a{grid-template-columns:110px 1fr}.studio{flex-direction:column}.callout,.takeaways,.checklist,.palette{padding:20px}.steps li{padding-left:58px}.mosaic{height:200px}}
 @media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta{display:none}article{max-width:none}
  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}body.has-mcta{padding-bottom:76px}}
 @media (max-width:900px){header.site nav.main,header.site .btn-o{display:none}.mnav{display:block}footer.site .cols{grid-template-columns:1fr 1fr}footer.site .brand{grid-column:1/-1}footer.site .cities{columns:2}}
@@ -213,7 +259,7 @@ ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}
 ${body}
 ${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">Book a design consultation ${ARROW}</a>` : ''}
 ${siteFooter()}
-<script>try{if(matchMedia('(max-width:1060px)').matches)document.querySelectorAll('details.toc').forEach(function(d){d.removeAttribute('open')});document.querySelectorAll('.mnav .drawer a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})}catch(e){}</script>
+<script>try{var pb=document.querySelector('.progress span');if(pb){var u=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')'};addEventListener('scroll',u,{passive:true});u()}}catch(e){}try{if(matchMedia('(max-width:1060px)').matches)document.querySelectorAll('details.toc').forEach(function(d){d.removeAttribute('open')});document.querySelectorAll('.mnav .drawer a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})}catch(e){}</script>
 </body>
 </html>
 `;
@@ -363,10 +409,19 @@ const authorLd = () => ({
   worksFor: { '@id': SITE + '/#organization' },
 });
 const publisherLd = () => ({ '@type': 'Organization', '@id': SITE + '/#organization', name: config.siteName, url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/favicon.svg' } });
+const readMins = (words) => Math.max(1, Math.round(words / 220));
+const heroFor = (m) => {
+  const h = m.hero;
+  if (!h) return null;
+  const img = h.photo ? { ...PHOTOS[h.photo], ...h } : h;
+  if (!img.src) throw new Error(`hero photo ${h.photo} not found in portfolio-images.json`);
+  return img;
+};
+const cardImg = (p) => heroFor(p.meta) || photoFor(p.meta.images);
 const fmtDate = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
 const postCard = (p, i) => {
-  const img = photoFor(p.meta.images);
-  return `<li><a href="${p.url}">${img ? `<img src="${esc(img.src)}" width="${img.width}" height="${img.height}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">` : ''}<span class="b"><span class="k">${esc(p.meta.category || 'Planning')}</span><span class="n">${esc(p.meta.h1)}</span><span class="d">${esc(p.meta.description)}</span><span class="go">Read article →</span></span></a></li>`;
+  const img = cardImg(p);
+  return `<li><a href="${p.url}">${img ? `<img src="${esc(img.src)}" width="${img.width}" height="${img.height}" alt="" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async">` : ''}<span class="b"><span class="k">${esc(p.meta.category || 'Planning')}${p.words ? ` <span class="rt">· ${readMins(p.words)} min read</span>` : ''}</span><span class="n">${esc(p.meta.h1)}</span><span class="d">${esc(p.meta.description)}</span><span class="go">Read article →</span></span></a></li>`;
 };
 function relatedFor(p) {
   const pick = (p.meta.related || []).map((slug) => posts.find((o) => o.slug === slug)).filter(Boolean);
@@ -375,18 +430,21 @@ function relatedFor(p) {
   return [...pick, ...same, ...rest].filter((o) => o.slug !== p.slug).slice(0, 3);
 }
 
+for (const p of posts) p.words = plainText(p.body).split(/\s+/).filter(Boolean).length;
 for (const p of posts) {
   const m = p.meta;
   const { html, sources } = renderBody(p.body, blogFacts);
-  const content = insertImages(finishHtml(html), m.images, p.file);
-  const { html: prose, toc } = addHeadingIds(content);
+  const content = insertPalettes(insertImages(finishHtml(html), m.images, p.file), m.palettes, p.file);
+  const { html: withIds, toc } = addHeadingIds(content);
+  const lead = leadUrl();
+  const prose = insertMidCta(withIds, lead, m.mid_cta || 'Send us your floor plan. We will suggest a layout and a storage plan before you spend on anything.');
   const faqs = extractFaqs(p.body);
-  const image = photoFor(m.images);
+  const hero = heroFor(m);
+  const image = hero || photoFor(m.images);
   const published = String(m.published);
   const updated = String(m.updated || m.published);
   const words = parse(html).textContent.split(/\s+/).filter(Boolean).length;
   const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: `${BLOG}/` }, { name: m.h1, url: p.url }]);
-  const lead = leadUrl();
   const jsonld = [
     {
       '@context': 'https://schema.org', '@type': 'BlogPosting', '@id': `${SITE}${p.url}#article`,
@@ -407,12 +465,15 @@ for (const p of posts) {
   ];
   const related = relatedFor(p);
   const body = `<main>
+<div class="progress" aria-hidden="true"><span></span></div>
 <section class="hero"><div class="in">
 ${bc.html}
+<div${hero ? ' class="hgrid"' : ''}><div>
 <span class="eyebrow pill">${esc(m.category || 'Planning')}</span>
 <h1>${esc(m.h1)}</h1>
 <p class="lede">${esc(m.description)}</p>
-<div class="post-meta"><p class="byline">Written by <b>${authorLine}</b></p><p class="byline">Published <time datetime="${published}">${fmtDate(published)}</time>${updated !== published ? ` · Updated <time datetime="${updated}">${fmtDate(updated)}</time>` : ''}</p><p class="byline">${Math.max(1, Math.round(words / 220))} min read</p></div>
+<div class="post-meta"><p class="byline">Written by <b>${authorLine}</b></p><p class="byline">Published <time datetime="${published}">${fmtDate(published)}</time>${updated !== published ? ` · Updated <time datetime="${updated}">${fmtDate(updated)}</time>` : ''}</p><p class="byline">${readMins(words)} min read</p></div>
+</div>${hero ? `<figure class="hero-fig"><img src="${esc(hero.src)}" width="${hero.width}" height="${hero.height}" alt="${esc(hero.alt)}" fetchpriority="high" decoding="async"><figcaption>${esc(hero.caption || 'A 2BHK Interiors design (3D visualisation)')}</figcaption></figure>` : ''}</div>
 </div></section>
 <div class="in layout">
 <article>
@@ -422,8 +483,8 @@ ${prose}
 ${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || 'Want a second opinion on your 2BHK plan?')}</h2>
 <p>${esc(m.cta_text || 'Share your floor plan and budget. We will talk you through layouts, storage and materials before you commit to anything.')}</p>
 <a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
-${related.length ? `<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul class="cards">${related
-    .map((o) => `<li><a href="${o.url}"><span class="t">${esc(o.meta.h1)}</span><small>${esc(o.meta.category || '')}</small><span class="go">Read article →</span></a></li>`).join('')}</ul></section>` : ''}
+<section class="studio" aria-label="About the author"><span class="mono" aria-hidden="true">${esc(author.name.slice(0, 2).toUpperCase())}</span><div><p><b>Written by ${authorLine}.</b> ${esc(config.siteName)} is a residential interior design studio based in Bengaluru that plans two-bedroom homes for clients in cities across India, from mood boards to scaled 2D layouts and 3D visualisation.</p><p class="links"><a href="/about/">About the studio</a><a href="/portfolio/">See our portfolio</a><a href="/services/">How we work</a></p></div></section>
+${related.length ? `<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul class="grid">${related.map((o) => postCard(o, 9)).join('')}</ul></section>` : ''}
 ${sources.length ? `<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>${sources.map((s, i) => `<li id="source-${i + 1}">${esc(s.publisher)}: <a href="${s.url}" rel="noopener">${esc(s.title)}</a> (accessed ${esc(s.accessed)})</li>`).join('')}</ol></section>` : ''}
 </article>
 <aside class="side" aria-label="On this page">
@@ -442,7 +503,24 @@ if (posts.length) {
   const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Blog', url: `${BLOG}/` }]);
   const cats = [...new Set(posts.map((p) => p.meta.category || 'Planning'))];
   const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const groups = cats.map((cat) => `<section aria-labelledby="cat-${slugify(cat)}"><h2 id="cat-${slugify(cat)}">${esc(cat)}</h2><ul class="grid">${posts.filter((p) => (p.meta.category || 'Planning') === cat).map(postCard).join('')}</ul></section>`).join('');
+  const CAT_INTRO = {
+    'Room ideas': 'Room-by-room plans for a two-bedroom flat, shown with our own 3D visualisations.',
+    'Styles & colour': 'Looks that suit compact Indian homes, with palettes and the materials that carry them.',
+    'Layout & rooms': 'Space planning, storage and how each room should work day to day.',
+    Materials: 'Boards, finishes, ceilings and colours: what lasts and what to skip.',
+    'Costs & budgeting': 'Where the money goes, how quotes differ and where you can save.',
+    Process: 'From possession to handover: what happens when, and what you need to prepare.',
+    'Hiring & contracts': 'Choosing a designer, reading a contract and paying in safe stages.',
+  };
+  const order = Object.keys(CAT_INTRO);
+  cats.sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99);
+  const featured = [...posts].sort((a, b) => (b.meta.featured ? 1 : 0) - (a.meta.featured ? 1 : 0) || String(b.meta.published).localeCompare(String(a.meta.published))).slice(0, 4);
+  const [big, ...side] = featured;
+  const bigImg = cardImg(big);
+  const featureHtml = `<section aria-labelledby="start-h"><div class="sec-head"><h2 id="start-h">Start here</h2><p>New to planning a two-bedroom home? These guides are a good place to begin.</p></div><div class="feature"><div class="big"><a href="${big.url}">${bigImg ? `<img src="${esc(bigImg.src)}" width="${bigImg.width}" height="${bigImg.height}" alt="" fetchpriority="high" decoding="async">` : ''}<span class="ov"><span class="eyebrow pill">${esc(big.meta.category)}</span><span class="n">${esc(big.meta.h1)}</span><span class="d">${esc(big.meta.description)}</span></span></a></div><ul class="side-list">${side.map((o) => { const im = cardImg(o); return `<li><a href="${o.url}">${im ? `<img src="${esc(im.src)}" width="${im.width}" height="${im.height}" alt="" decoding="async">` : '<span></span>'}<span><span class="k">${esc(o.meta.category)}</span><span class="n">${esc(o.meta.h1)}</span></span></a></li>`; }).join('')}</ul></div></section>`;
+  const roomPosts = posts.filter((o) => o.meta.tile);
+  const tilesHtml = roomPosts.length ? `<section aria-labelledby="rooms-h"><div class="sec-head"><h2 id="rooms-h">Browse by room</h2><p>Pick a room to see layouts, storage and finishes that work in a two-bedroom flat.</p></div><ul class="tiles">${roomPosts.map((o) => { const im = cardImg(o); return `<li><a href="${o.url}"><img src="${esc(im.src)}" width="${im.width}" height="${im.height}" alt="" loading="lazy" decoding="async"><span>${esc(o.meta.tile)}</span></a></li>`; }).join('')}</ul></section>` : '';
+  const groups = featureHtml + tilesHtml + cats.map((cat) => { const list = posts.filter((p) => (p.meta.category || 'Planning') === cat); return `<section aria-labelledby="cat-${slugify(cat)}"><div class="sec-head"><h2 id="cat-${slugify(cat)}">${esc(cat)}</h2>${CAT_INTRO[cat] ? `<p>${esc(CAT_INTRO[cat])} ${list.length} ${list.length === 1 ? 'article' : 'articles'}.</p>` : ''}</div><ul class="grid">${list.map((o, i) => postCard(o, i + 4)).join('')}</ul></section>`; }).join('');
   const jsonld = [
     {
       '@context': 'https://schema.org', '@type': 'Blog', '@id': BLOG_ID, name: `${config.siteName} Blog`,
@@ -457,8 +535,8 @@ if (posts.length) {
     url: `${BLOG}/`, status: posts.some((p) => p.status === 'published') ? 'published' : 'drafted', ogType: 'website', current: `${BLOG}/`,
     title: `2BHK Interior Design Blog: Costs & Planning | ${config.siteName}`,
     description: 'Straight answers to common 2BHK interior design questions: what drives cost, layouts, storage, materials, timelines, contracts and choosing a designer.',
-    image: photoFor(posts[0].meta.images), jsonld,
-    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">Blog</span><h1>2BHK interior design, answered</h1><p class="lede">Practical answers to the questions people ask us most when planning a two-bedroom home: where the money goes, how to plan each room, which materials hold up, and how to hire and pay a designer safely.</p>${nav}</div></section>
+    image: bigImg, jsonld,
+    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">Blog</span><h1>2BHK interior design, answered</h1><p class="lede">Room ideas, styles and straight answers for planning a two-bedroom home: how to plan each room, which looks and materials hold up, where the money goes, and how to hire and pay a designer safely.</p>${nav}</div></section>
 <div class="in hub">${groups}<section><p>Looking for advice for a specific city? See our <a href="${SECTION}/">city-by-city interior design guides</a>, or read the <a href="/2bhk-interior-design/">complete 2BHK planning guide</a>.</p>${hubCta()}</section></div></main>`,
   }));
 }

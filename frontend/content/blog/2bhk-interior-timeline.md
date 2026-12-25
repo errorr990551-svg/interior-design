@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["interior-design-contract-and-payments", "new-flat-possession-checklist", "how-online-interior-design-works"]
+hero:
+  photo: p16-1
+  caption: "View across the living room towards the herringbone feature and TV. A 2BHK Interiors design (3D visualisation)."
 images:
   bedroom:
     photo: p09-1

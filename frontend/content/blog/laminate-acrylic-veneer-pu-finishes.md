@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["plywood-grades-explained", "sliding-vs-hinged-wardrobes", "save-money-on-2bhk-interiors"]
+hero:
+  photo: p10-1
+  caption: "Bed with grey panelled wall and stone-look tall panel beside the TV unit. A 2BHK Interiors design (3D visualisation)."
 images:
   wardrobe:
     photo: p02-2

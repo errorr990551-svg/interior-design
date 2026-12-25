@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["sliding-vs-hinged-wardrobes", "2bhk-kitchen-layouts", "second-bedroom-ideas-2bhk"]
+hero:
+  photo: p05-1
+  caption: "Study room with printed wardrobe shutters and a cushioned window seat. A 2BHK Interiors design (3D visualisation)."
 images:
   seat:
     photo: p06-1
@@ -34,7 +37,7 @@ Floor area is scarce in a 2BHK; wall height usually is not. Take wardrobes and k
 
 Over doors and corridors, a shallow loft can hold suitcases. In the kitchen, tall pantry units hold far more than a row of wall cabinets. In bathrooms, a tall narrow cabinet beside the basin often works better than a mirror cabinet alone.
 
-Keep a sturdy step stool somewhere sensible, because high storage that nobody can reach does not get used.
+Keep a sturdy step stool somewhere sensible, because high storage that nobody can reach does not get used. For layout ideas that free up floor as well as storage, see our [space-saving ideas for a small 2BHK](/blog/small-2bhk-space-saving-ideas/).
 
 {{img:seat}}
 

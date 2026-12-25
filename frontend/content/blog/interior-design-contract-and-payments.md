@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["questions-to-ask-an-interior-designer", "compare-interior-design-quotes", "new-flat-possession-checklist"]
+hero:
+  photo: p04-2
+  caption: "Opposite wall with dark wood door and compact dressing table with round mirror. A 2BHK Interiors design (3D visualisation)."
 images:
   tv:
     photo: p07-2

@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["what-decides-2bhk-interior-cost", "modular-vs-carpenter-made-furniture", "storage-ideas-for-2bhk"]
+hero:
+  photo: p09-2
+  caption: "Lounge end of the bedroom with armchairs, rug and wall-mounted TV. A 2BHK Interiors design (3D visualisation)."
 images:
   living:
     photo: p17-2

@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["work-from-home-setup-2bhk", "sliding-vs-hinged-wardrobes", "storage-ideas-for-2bhk"]
+hero:
+  photo: p06-1
+  caption: "Window seat with blue cushion and storage below, next to the printed wardrobe. A 2BHK Interiors design (3D visualisation)."
 images:
   twin:
     photo: p05-2
@@ -44,13 +47,13 @@ A child's room changes as the child grows, so plan the fixed units for the long 
 - **Wardrobe:** full-height, with adjustable shelves and hanging rods that can move up as clothes get longer.
 - **Safety:** rounded corners, anchored tall furniture and child-safe sockets.
 
-Choose wall colours and finishes that can grow up with the child, and add personality with bedding, rugs and art rather than fixed themes.
+Choose wall colours and finishes that can grow up with the child, and add personality with bedding, rugs and art rather than fixed themes. Our [kids' room design guide](/blog/kids-room-design-2bhk/) goes deeper into beds, study corners and safety.
 
 {{img:twin}}
 
 ## As a guest room or for parents
 
-If the room mainly hosts guests or ageing parents, comfort and accessibility matter most:
+If the room mainly hosts guests or ageing parents, comfort and accessibility matter most. Our guide to [designing for elderly parents](/blog/2bhk-design-for-elderly-parents/) covers bathrooms, lighting and seating in detail. In short:
 
 - **A proper bed,** not just a sofa-cum-bed, if parents stay often.
 - **A clear path** from the bed to the door and bathroom, with a night light.

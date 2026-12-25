@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["how-to-measure-your-flat", "2bhk-interior-timeline", "interior-design-contract-and-payments"]
+hero:
+  photo: p16-2
+  caption: "Living room with black door, accent chair and padded wall panel. A 2BHK Interiors design (3D visualisation)."
 images:
   bedroom:
     photo: p14-1
@@ -25,11 +28,13 @@ Take a tape, a torch, a spirit level or a level app, a phone charger with a plug
 
 Ask the builder for, or check you have received:
 
+:::checklist Documents and keys to collect
 - the possession letter and handover documents
 - approved floor plans and, if available, electrical and plumbing layouts
 - warranty information for fittings, doors, windows and any appliances
 - keys for every door, window and meter box
 - meter numbers and connection details for electricity, water and gas
+:::
 
 ## Walls, ceilings and floors
 
@@ -51,7 +56,9 @@ Ask the builder for, or check you have received:
 - Check that the geyser, exhaust and lights work.
 - Look for gaps in grout and silicone around the shower, basin and WC.
 
+:::warn
 Waterproofing problems are much easier to fix now than after a vanity or wardrobe sits against the wall.
+:::
 
 {{img:bedroom}}
 

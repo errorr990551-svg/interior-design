@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["2bhk-kitchen-layouts", "lighting-plan-for-2bhk", "storage-ideas-for-2bhk"]
+hero:
+  photo: p12-1
+  caption: "Close view of the dining table set in front of the arch-cut mirror wall. A 2BHK Interiors design (3D visualisation)."
 images:
   dining:
     photo: p11-2
@@ -30,7 +33,7 @@ Those paths are your walkway, and furniture should not cut across them. A sofa p
 
 ## Decide where the TV and sofa go
 
-Most families want the TV, so plan it deliberately. The TV wall is usually a solid wall without doors or windows, ideally not facing a window, which causes glare. The sofa then faces it at a comfortable viewing distance.
+Most families want the TV, so plan it deliberately. The TV wall is usually a solid wall without doors or windows, ideally not facing a window, which causes glare. The sofa then faces it at a comfortable viewing distance. Our [TV unit design ideas](/blog/tv-unit-design-ideas/) cover the wall itself.
 
 Common arrangements in a 2BHK hall:
 
@@ -44,7 +47,7 @@ Plan TV points, sockets and data cables on the electrical layout before walls ar
 
 ## Place and size the dining table
 
-The dining table usually sits near the kitchen door, because that is where food comes from. Leave enough room for chairs to pull out and for someone to walk behind a seated person.
+The dining table usually sits near the kitchen door, because that is where food comes from. Leave enough room for chairs to pull out and for someone to walk behind a seated person. Our guide to [designing the dining area](/blog/dining-area-design-2bhk/) covers table shapes, benches and lighting in more detail.
 
 Choose the table for daily use, not for the largest festival gathering:
 

@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["plywood-grades-explained", "design-only-vs-turnkey-vs-modular", "2bhk-interior-timeline"]
+hero:
+  photo: p14-1
+  caption: "Bed and TV unit with dark slatted panel and wood door. A 2BHK Interiors design (3D visualisation)."
 images:
   wardrobe:
     photo: p02-1

@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["interior-design-contract-and-payments", "compare-interior-design-quotes", "design-only-vs-turnkey-vs-modular"]
+hero:
+  photo: p15-2
+  caption: "Seating area with curved white sofa, oval coffee tables and round mirror wall decor. A 2BHK Interiors design (3D visualisation)."
 images:
   bedroom:
     photo: p03-1

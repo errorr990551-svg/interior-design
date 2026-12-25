@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["storage-ideas-for-2bhk", "laminate-acrylic-veneer-pu-finishes", "second-bedroom-ideas-2bhk"]
+hero:
+  photo: p02-2
+  caption: "Two-tone wardrobe with sage upper shutters, oak lower shutters and long vertical handles. A 2BHK Interiors design (3D visualisation)."
 images:
   wardrobe:
     photo: p02-1

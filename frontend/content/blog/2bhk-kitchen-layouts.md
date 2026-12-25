@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["plywood-grades-explained", "storage-ideas-for-2bhk", "living-and-dining-layout-2bhk"]
+hero:
+  photo: p11-1
+  caption: "Dining room with long table, arched mirror panels and sideboard. A 2BHK Interiors design (3D visualisation)."
 images:
   dining:
     photo: p12-1

@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["what-decides-2bhk-interior-cost", "interior-design-contract-and-payments", "questions-to-ask-an-interior-designer"]
+hero:
+  photo: p13-2
+  caption: "Wall-mounted desk with floating shelves and the TV wall of the bedroom. A 2BHK Interiors design (3D visualisation)."
 images:
   wardrobe:
     photo: p02-2

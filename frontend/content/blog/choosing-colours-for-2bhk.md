@@ -9,6 +9,9 @@ published: "2026-12-18"
 updated: "2026-12-18"
 status: published
 related: ["laminate-acrylic-veneer-pu-finishes", "lighting-plan-for-2bhk", "save-money-on-2bhk-interiors"]
+hero:
+  photo: p01-2
+  caption: "Side view of the sage bedroom showing the curved bedside shelf and pendant light. A 2BHK Interiors design (3D visualisation)."
 images:
   sage:
     photo: p01-1
@@ -26,7 +29,7 @@ Colour is one of the least expensive ways to change how a 2BHK feels, and one of
 
 In a 2BHK, the hall, passage and often the kitchen are visible together. If each has a different strong colour, the flat feels chopped up and smaller. Choose a single base colour for these connecting walls, usually a soft white, warm off-white, light greige or pale neutral.
 
-Then build a palette around it: the base, one or two accent colours, and the main materials such as wood tone, flooring and metal finishes. A [mood board](/services/mood-boards/) puts all of these on one page so you can see them together before anything is painted or ordered.
+Then build a palette around it: the base, one or two accent colours, and the main materials such as wood tone, flooring and metal finishes. If you want a starting point, our [ready-made colour palettes for a 2BHK](/blog/colour-palettes-for-2bhk/) pair paint shades with wood and fabric tones. A [mood board](/services/mood-boards/) puts all of these on one page so you can see them together before anything is painted or ordered.
 
 Do not forget the colours you cannot easily change. Builder-supplied floor tiles, bathroom tiles, window frames and the main door all have their own colour and undertone. Your palette has to sit comfortably with them, so photograph them in daylight and keep them on the mood board alongside your choices.
 
@@ -42,7 +45,7 @@ Look at each room at different times of day before choosing. Our [lighting plan 
 
 ## Room by room
 
-**Living and dining:** a calm base on most walls, with one accent wall or material, such as a wood panel, a textured paint or a feature colour behind the sofa or TV. Keep the ceiling light.
+**Living and dining:** a calm base on most walls, with one accent wall or material, such as a wood panel, a textured paint or a feature colour behind the sofa or TV. Keep the ceiling light. Our [accent wall ideas](/blog/accent-wall-ideas-2bhk/) compare paint, panels and wallpaper for that one feature wall.
 
 **Master bedroom:** softer, restful colours such as muted greens, dusty blues, warm greys or earthy tones. The wall behind the bed is the natural place for a deeper shade, as in the sage bedroom below.
 
