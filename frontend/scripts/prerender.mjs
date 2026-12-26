@@ -14,7 +14,12 @@ const { render, ROUTES, NOT_FOUND_ROUTE, headHtml, sitemapXml, robotsTxt } = awa
   pathToFileURL(path.join(SSR_DIR, ssrEntry)).href
 );
 
-const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+// GA4 (if a measurement ID is configured) and the lead-source script go into every page's <head>.
+const siteConfig = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'site.config.json'), 'utf8'));
+const { analyticsHead } = await import(pathToFileURL(path.join(ROOT, 'src', 'lib', 'tracking.js')).href);
+const template = fs
+  .readFileSync(path.join(DIST, 'index.html'), 'utf8')
+  .replace('</head>', `${analyticsHead(siteConfig.ga4Id)}\n  </head>`);
 const HEAD_BLOCK = /<!--head:start-->[\s\S]*?<!--head:end-->/;
 if (!HEAD_BLOCK.test(template) || !template.includes('<!--app-html-->')) {
   throw new Error('dist/index.html is missing the <!--head:start/end--> or <!--app-html--> markers');

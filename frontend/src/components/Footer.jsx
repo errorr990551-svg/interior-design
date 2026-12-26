@@ -3,6 +3,7 @@ import { ArrowUpRight, ArrowUp, Send, CheckCircle2, MapPin, Phone, Mail, Loader2
 import PageLink from './PageLink';
 import { BUSINESS } from '../site';
 import { submitContact } from '../lib/contact';
+import { track } from '../lib/tracking';
 
 export default function Footer({ onNavigate, onOpenConsultation }) {
   const [email, setEmail] = useState('');
@@ -18,6 +19,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
     setError(null);
     try {
       await submitContact({ name: 'Newsletter sign-up', email: email.trim(), message: 'Footer newsletter sign-up' });
+      track('sign_up', { method: 'newsletter' });
       setSubscribed(true);
       setEmail('');
     } catch (err) {

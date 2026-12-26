@@ -10,6 +10,12 @@ const escapeHtml = (value) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
 
+// One label/value row of the lead email; values must already be escaped.
+const row = (label, value) =>
+  value
+    ? `<tr><td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666; width: 40%;"><strong>${label}:</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${value}</td></tr>`
+    : "";
+
 
 export default {
   async fetch(request, env, ctx) {
@@ -49,6 +55,14 @@ export default {
         const phone = escapeHtml(body.phone).trim();
         const company = escapeHtml(body.company).trim();
         const message = escapeHtml(body.message);
+        // Qualifying answers and where the visitor came from (all optional, short).
+        const short = (v) => escapeHtml(String(v ?? "").slice(0, 300)).trim();
+        const homeType = short(body.homeType);
+        const timing = short(body.timing);
+        const budget = short(body.budget);
+        const landingPage = short(body.landingPage);
+        const referrer = short(body.referrer);
+        const formPage = short(body.formPage);
 
         // Honeypot field is hidden from people; bots that fill it get a success response and no email.
         if (website) {
@@ -108,10 +122,13 @@ export default {
                 </tr>
                 ${company ? `
                 <tr>
-                  <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>Company / Location:</strong></td>
+                  <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>City / Locality:</strong></td>
                   <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${company}</td>
                 </tr>
                 ` : ""}
+                ${row("Home Type", homeType)}
+                ${row("Stage / Timing", timing)}
+                ${row("Interiors Budget", budget)}
               </table>
 
               <div style="margin-top: 24px; padding: 16px; background-color: #f8f8f8; border-left: 4px solid #121212; border-radius: 4px;">
@@ -119,6 +136,14 @@ export default {
                 <p style="margin: 8px 0 0; color: #222222; font-size: 14px; line-height: 1.6; white-space: pre-wrap;">${message || "No additional project notes provided."}</p>
               </div>
             </div>
+            ${landingPage || referrer || formPage ? `
+            <div style="padding: 0 24px 16px; font-size: 12px; color: #666666; line-height: 1.6;">
+              <strong>Lead source</strong><br>
+              First page this visit: ${landingPage || "Unknown"}<br>
+              Came from: ${referrer || "Direct / unknown"}<br>
+              Form sent from: ${formPage || "Unknown"}
+            </div>
+            ` : ""}
             <div style="text-align: center; padding: 16px; font-size: 11px; color: #888888; border-top: 1px solid #eeeeee;">
               Received from 2BHK Interiors Consultation Form
             </div>
@@ -130,7 +155,7 @@ export default {
             from: "2BHK Interiors <no-reply@inquiry.errorr.in>",
             to: ["akshat99055@gmail.com"],
             cc: ["errorr990551@gmail.com"],
-            subject: `New Consultation Request: ${name}`,
+            subject: `New Consultation Request: ${name}${homeType ? ` (${homeType}${company ? `, ${company}` : ""})` : ""}`,
             html: emailHtml,
           })
           .then((res) => console.log("Cloudflare Worker Resend SUCCESS:", res))

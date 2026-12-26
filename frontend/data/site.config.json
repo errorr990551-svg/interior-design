@@ -10,5 +10,7 @@
     "url": "https://2bhkinteriors.in/about/"
   },
   "reviewer": null,
-  "disclosure": ""
+  "disclosure": "",
+  "_readme_ga4Id": "Google Analytics 4 measurement ID (G-XXXXXXXXXX) from analytics.google.com > Admin > Data streams. null = no analytics loaded on any page.",
+  "ga4Id": null
 }

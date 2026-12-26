@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'node-html-parser';
+import { analyticsHead } from '../../src/lib/tracking.js';
 import {
   ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadPosts, BLOG,
   renderBody, plainText, km, escapeHtml as esc, h2Sections, isFaqHeading, today,
@@ -248,6 +249,7 @@ ${articleMeta ? `<meta property="article:published_time" content="${articleMeta.
 <link rel="stylesheet" href="${FONTS}">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <style>${CSS}</style>
+${analyticsHead(config.ga4Id)}
 </head>
 <body${mobileCta ? ' class="has-mcta"' : ''}>
 ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}", not for publishing (noindex)</div>` : ''}

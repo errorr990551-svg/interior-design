@@ -6,6 +6,7 @@ import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
 import PortfolioPage from './pages/PortfolioPage';
 import ConsultationModal from './components/ConsultationModal';
+import { track } from './lib/tracking';
 import ProjectModal from './components/ProjectModal';
 import NotFoundPage from './pages/NotFoundPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
@@ -35,6 +36,7 @@ export default function App({ initialPath }) {
         if (done) return;
         done = true;
         setIsConsultationOpen(true);
+        track('consultation_open', { method: 'auto_popup' });
         try {
           localStorage.setItem('twobhk_seen_consultation_popup', 'true');
         } catch (_) {}
@@ -59,7 +61,10 @@ export default function App({ initialPath }) {
   // /#consultation (used by the city guide pages) opens the consultation form directly
   useEffect(() => {
     const openFromHash = () => {
-      if (window.location.hash === '#consultation') setIsConsultationOpen(true);
+      if (window.location.hash === '#consultation') {
+        setIsConsultationOpen(true);
+        track('consultation_open', { method: 'link' });
+      }
     };
     openFromHash();
     window.addEventListener('hashchange', openFromHash);
@@ -92,7 +97,10 @@ export default function App({ initialPath }) {
     }
   };
 
-  const handleOpenConsultation = () => setIsConsultationOpen(true);
+  const handleOpenConsultation = () => {
+    setIsConsultationOpen(true);
+    track('consultation_open', { method: 'button' });
+  };
   const handleCloseConsultation = () => {
     setIsConsultationOpen(false);
     if (window.location.hash === '#consultation') {

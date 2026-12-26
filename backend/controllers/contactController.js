@@ -10,6 +10,12 @@ const escapeHtml = (value) =>
     .replace(/"/g, "&quot;")
     .replace(/'/g, "&#39;");
 
+// One label/value row of the lead email; values must already be escaped.
+const row = (label, value) =>
+  value
+    ? `<tr><td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666; width: 40%;"><strong>${label}:</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${value}</td></tr>`
+    : "";
+
 
 exports.submitContactForm = async (req, res) => {
   try {
@@ -17,8 +23,11 @@ exports.submitContactForm = async (req, res) => {
     const email = escapeHtml(req.body.email).trim();
     const phone = escapeHtml(req.body.phone).trim();
     const company = escapeHtml(req.body.company).trim();
-    const projectType = escapeHtml(req.body.projectType).trim();
+    const homeType = escapeHtml(req.body.homeType || req.body.projectType).trim();
+    const timing = escapeHtml(req.body.timing).trim();
     const budget = escapeHtml(req.body.budget).trim();
+    const landingPage = escapeHtml(req.body.landingPage).trim();
+    const referrer = escapeHtml(req.body.referrer).trim();
     const message = escapeHtml(req.body.message);
 
     // Honeypot field is hidden from people; bots that fill it get a success response and no email.
@@ -55,18 +64,15 @@ exports.submitContactForm = async (req, res) => {
             </tr>
             ${company ? `
             <tr>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>Company / Location:</strong></td>
+              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>City / Locality:</strong></td>
               <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${company}</td>
             </tr>
             ` : ""}
-            <tr>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>Project Type:</strong></td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${projectType || "Residential Interiors"}</td>
-            </tr>
-            <tr>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #666666;"><strong>Estimated Budget:</strong></td>
-              <td style="padding: 10px 0; border-bottom: 1px solid #eeeeee; color: #111111;">${budget || "Not provided"}</td>
-            </tr>
+            ${row("Home Type", homeType)}
+            ${row("Stage / Timing", timing)}
+            ${row("Interiors Budget", budget)}
+            ${row("First Page This Visit", landingPage)}
+            ${row("Came From", referrer)}
           </table>
 
           <div style="margin-top: 24px; padding: 16px; background-color: #f8f8f8; border-left: 4px solid #121212; border-radius: 4px;">
@@ -84,7 +90,7 @@ exports.submitContactForm = async (req, res) => {
     sendMail({
       to: "akshat99055@gmail.com",
       cc: ["errorr990551@gmail.com"],
-      subject: `New Consultation Request: ${name} (${projectType || "Interior Design"})`,
+      subject: `New Consultation Request: ${name}${homeType ? ` (${homeType}${company ? `, ${company}` : ""})` : ""}`,
       html: emailHtml,
     })
       .then((result) => console.log("Background Email SENT successfully:", result))
