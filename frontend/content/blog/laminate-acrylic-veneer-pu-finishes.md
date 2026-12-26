@@ -105,3 +105,7 @@ It can be, with care. Veneer needs a good protective polish and reacts more than
 ### What is the difference between PU and lacquer?
 
 Both are sprayed coatings that give smooth painted finishes. The terms are sometimes used loosely in quotes, so ask what coating system, how many coats and what sheen level are included, and look at a finished sample.
+
+### Which laminate is good for home interiors?
+
+Choose a laminate from a known brand with a thickness suitable for shutters, and pick the texture for the room. Matte and textured laminates hide fingerprints and scratches, which suits kitchens and wardrobes, while gloss looks sleek but shows marks. Ask for the brand, range and code in writing.

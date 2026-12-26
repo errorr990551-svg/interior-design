@@ -76,7 +76,7 @@ If you are comparing quotes, our guide to [comparing interior design quotes line
 
 **Paying for the top grade everywhere.** A bedroom wardrobe does not need the same board as the sink cabinet. Spending there leaves less money for hardware, which fails more often.
 
-**Using a dry-area board in the bathroom.** Vanity units see water every day. A board that is fine in a bedroom can swell within a season beside a basin.
+**Using a dry-area board in the bathroom.** Vanity units see water every day. A board that is fine in a bedroom can swell within a season beside a basin. Our [bathroom storage ideas](/blog/bathroom-storage-ideas-2bhk/) explain how to plan a vanity that lasts.
 
 **Ignoring the back panel.** Wardrobes on external walls collect damp. A laminated back panel and a small air gap behind the unit help more than upgrading the whole carcass.
 
@@ -99,3 +99,11 @@ Yes, for wardrobes in dry bedrooms MR grade is the usual choice. If the wardrobe
 ### How do I know the plywood on site is the one I paid for?
 
 Ask to see the sheets before they are cut. Branded plywood carries printed markings with the brand and grade. Compare them with the quote and keep photos.
+
+### Which is better: plywood, MDF or HDHMR?
+
+Each has its place. Plywood is strong and holds screws well, so it suits kitchens, wardrobes and anything that carries weight. HDHMR is dense, smooth and handles humidity well, which makes it a good choice for shutters and carcasses in dry or semi-dry areas. MDF is smooth and ideal for painted or routed panels but should be kept away from water.
+
+### How do I make sure interior materials are waterproof and termite-resistant?
+
+Specify a boiling water proof grade for areas that get wet, choose boards that the brand states are treated against termites and borers, and seal every edge. Ask for the grade and brand in writing, check the stamps on site, and make sure pest control is done before carpentry starts.

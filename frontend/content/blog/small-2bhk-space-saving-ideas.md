@@ -127,3 +127,7 @@ Often, yes, because they need no swing clearance. They suit wardrobes and, in so
 ### Should a small flat be open plan?
 
 Open living and dining areas usually feel larger. Use glass, slats or open shelving where you need separation so light and views carry through.
+
+### Which interior design style suits a small 2BHK flat?
+
+Simple, uncluttered styles work well: modern minimalist, Japandi or a light Indian contemporary look. What matters more than the label is a light base colour, closed storage, furniture raised on legs and one or two warm materials repeated through the home, so the rooms feel connected and open.

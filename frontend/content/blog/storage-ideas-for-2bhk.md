@@ -35,7 +35,7 @@ Then note what you use daily, weekly and a few times a year. Daily items need to
 
 Floor area is scarce in a 2BHK; wall height usually is not. Take wardrobes and kitchen tall units up to the ceiling, either with full-height shutters or with a loft above. The top section is perfect for luggage, bedding and rarely used items.
 
-Over doors and corridors, a shallow loft can hold suitcases. In the kitchen, tall pantry units hold far more than a row of wall cabinets. In bathrooms, a tall narrow cabinet beside the basin often works better than a mirror cabinet alone.
+Over doors and corridors, a shallow loft can hold suitcases. In the kitchen, tall pantry units hold far more than a row of wall cabinets. In bathrooms, a tall narrow cabinet beside the basin often works better than a mirror cabinet alone; our [bathroom storage ideas](/blog/bathroom-storage-ideas-2bhk/) cover vanities, niches and the wall above the WC.
 
 Keep a sturdy step stool somewhere sensible, because high storage that nobody can reach does not get used. For layout ideas that free up floor as well as storage, see our [space-saving ideas for a small 2BHK](/blog/small-2bhk-space-saving-ideas/).
 
@@ -98,3 +98,7 @@ Where the ceiling height allows, lofts are a cheap way to add storage for luggag
 ### How do I stop the second bedroom becoming a store room?
 
 Give everything else a proper home first: lofts for luggage, a storage bed for bedding, and a utility cabinet for cleaning supplies. Then plan the second bedroom around its main use, such as guests, a child or work.
+
+### How do I maximise storage in a 2BHK apartment?
+
+Use full-height wardrobes with lofts, storage beds, a window seat with drawers, a TV unit with closed cabinets and shoe storage at the door. Then use dead spaces: above doors, under the stairs or sink, and the wall above the WC. Planning storage on a scaled floor plan shows how much each room can hold before anything is built.

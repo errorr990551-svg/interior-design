@@ -56,7 +56,7 @@ Early clarity lets the designer plan around these preferences from the first lay
 
 ## When vastu and practicality pull in different directions
 
-Sometimes a vastu preference conflicts with a practical layout. The bed's preferred direction might put it under a window, block a wardrobe, or leave no space to walk. The preferred pooja position might be the only wall available for the TV.
+Sometimes a vastu preference conflicts with a practical layout. The bed's preferred direction might put it under a window, block a wardrobe, or leave no space to walk. The preferred pooja position might be the only wall available for the TV. Our guide to [pooja unit design for a 2BHK](/blog/pooja-unit-design-2bhk/) shows compact options that fit in these situations.
 
 In these cases, a designer can show you the options side by side on a floor plan, and you decide what matters more. There is no right answer; it depends on how strongly you hold the belief and how much the trade-off affects daily life. Some families choose a middle path, following the most important preferences and relaxing others. Our guide to [living and dining layouts](/blog/living-and-dining-layout-2bhk/) shows the practical side of these decisions in the hall.
 

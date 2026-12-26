@@ -112,3 +112,7 @@ Usually yes, but changes become more expensive once production or site work star
 ### What documents should come with the 3D views?
 
 A scaled 2D plan, internal elevations for major units, an electrical layout and a material schedule.
+
+### How many revisions can I make to the 3D design?
+
+It depends on the designer, so ask before you sign. With us, mood boards and 2D layouts are revised until you sign them off, and a revision round is included with each room's 3D renders. Changes cost least at these stages, on screen, before anything is built.

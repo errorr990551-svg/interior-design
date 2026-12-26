@@ -99,3 +99,7 @@ Often, yes, but it involves plumbing or gas work, waterproofing and possibly soc
 ### Is an open kitchen a good idea in an Indian home?
 
 It can be, if you plan for smoke and smell. A ducted chimney, good cross-ventilation and a glass partition or sliding door give you the openness without the cooking smell reaching the sofa.
+
+### Which material should I use for modular kitchen cabinets?
+
+Use a boiling water proof board grade for the sink cabinet and base units, and a boiling water resistant grade or a good HDHMR board for wall units. Laminate or acrylic shutters handle daily cleaning well. Stainless steel baskets, soft-close hinges and quality channels matter as much as the board.

@@ -98,3 +98,15 @@ Some do, in person or through scheduled video check-ins. Ask what supervision is
 ### Are modular companies only for kitchens?
 
 No. Most also make wardrobes, TV units, vanities and storage units, and some offer painting and false ceilings. Their strength is factory-made joinery; check how they handle civil and electrical work.
+
+### What is included in a 2BHK interior design package?
+
+It varies by company, so always ask for a written list. With us, the design package covers the stages you book: a mood board, a scaled 2D layout with furniture, storage and electrical points, 3D renders of each room and a material specification. Execution is priced separately by the contractor who builds from these drawings.
+
+### Do interior designers provide turnkey solutions?
+
+Some do; others, like 2BHK Interiors, are design studios. We give you an execution-ready package that any contractor can price and build from, and we also work with execution contractors we trust, so ask about them at your consultation.
+
+### Will the designer handle electrical, plumbing and civil work?
+
+A designer plans them: switch points, lights, plumbing positions and any civil changes appear on the drawings. The contractor carries out the work. Make sure every service point is marked on the plan before work starts, so nothing is decided on site.

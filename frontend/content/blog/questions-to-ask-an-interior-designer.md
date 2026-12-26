@@ -95,3 +95,11 @@ Your floor plan, photos or a video of the flat, a rough list of what you want in
 ### Should I ask for a written proposal before signing?
 
 Yes. A written proposal that lists deliverables, materials, schedule and payment stages gives you something concrete to compare with other designers and becomes the basis of the contract. It also shows how clearly the designer communicates.
+
+### How do I choose an interior designer for my 2BHK?
+
+Look at their past work, including the design drawings, not just finished photos. Ask how fees are worked out, what is included, how many revisions you get and who does the execution. Meet two or three designers, compare written proposals and choose the one whose process and communication you trust.
+
+### Can I see actual completed interior projects before booking?
+
+You should ask any designer for this. Our portfolio shows 3D visualisations, the renders clients approve before execution, and photos of completed homes can be shared privately at the consultation.

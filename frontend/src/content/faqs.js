@@ -30,6 +30,10 @@ export const homeFaqs = [
     a: 'Yes. Consultation, mood boards, 2D layouts and 3D reviews all run over video calls, so you can complete the design remotely. Only site measurement and execution need someone on the ground in Bangalore.',
   },
   {
+    q: 'Can I see completed projects before booking?',
+    a: 'Yes. Photos of completed homes can be shared privately at your first consultation; just ask. Our online portfolio shows 3D visualisations, the same kind of renders you approve for your own home before execution.',
+  },
+  {
     q: 'Can I see my home in 3D before work starts?',
     a: 'Yes. Every room is rendered in photorealistic 3D with your chosen materials and day and evening lighting, and you sign off the renders before any carpentry or civil work begins.',
   },
@@ -125,6 +129,10 @@ export const portfolioFaqs = [
   {
     q: 'Are these photographs or 3D renders?',
     a: "They are 3D visualisations, the renders clients review and approve before execution starts. Showing them is deliberate: this is exactly what you would see for your own home at the 3D stage, with your layout, finishes and lighting.",
+  },
+  {
+    q: 'Can I see completed projects before booking?',
+    a: 'Yes. Photos of completed homes can be shared privately at your consultation; just ask. The portfolio online shows 3D visualisations because they show exactly what you will review for your own home before execution.',
   },
   {
     q: "What's in the downloadable PDF?",

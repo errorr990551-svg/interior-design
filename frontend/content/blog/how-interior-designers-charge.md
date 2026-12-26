@@ -82,3 +82,7 @@ None costs the least in every case. A flat fee is predictable and not tied to sp
 ### Can I hire a designer only for drawings and use my own contractor?
 
 Yes. Many designers, including 2BHK Interiors, offer design-only work: drawings, renders and a specification that your contractor prices and builds from. Make sure the drawings are dimensioned and the specification names materials and brands, so the contractor has no room to guess.
+
+### Do interior designers charge separately for labour and materials?
+
+It depends on how they work. Design-only studios charge a design fee, and the contractor prices labour and materials separately. Turnkey companies often quote one total that includes both. Ask for a breakdown that shows materials, labour, hardware and taxes, so quotes can be compared.

@@ -99,3 +99,11 @@ Often, because of the track system and larger shutters. The difference depends o
 ### Can I put a mirror on a hinged wardrobe?
 
 Yes. A mirror can be fixed to the inside or outside of a hinged shutter. On the outside, it makes the shutter heavier, so use good hinges and ask the designer to check the shutter size.
+
+### How much wardrobe space do I need in a 2BHK?
+
+Plan a wardrobe for each bedroom, sized to the people using it: a couple usually needs a full wall in the main bedroom, split between long hanging, short hanging, shelves and drawers. Add a loft above for suitcases and seasonal clothes. List what each person owns and how they store it, and size the sections to that rather than to a standard catalogue unit.
+
+### Which material is good for wardrobes?
+
+Moisture resistant plywood or a good HDHMR board suits wardrobe carcasses in dry bedrooms. Laminate shutters are durable and easy to clean, while acrylic, PU or veneer give a more premium look. Use soft-close hinges and quality channels, seal every edge and ask for the board grade and brand in writing.

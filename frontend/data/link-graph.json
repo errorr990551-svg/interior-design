@@ -1530,12 +1530,12 @@
       "type": "national-hub",
       "outbound": [
         "/blog/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/2bhk-design-for-elderly-parents/",
         "/blog/accent-wall-ideas-2bhk/",
         "/blog/colour-palettes-for-2bhk/",
-        "/blog/curtains-and-blinds-for-2bhk/",
-        "/blog/dining-area-design-2bhk/",
-        "/blog/foyer-entrance-design-2bhk/",
         "/interior-design/andhra-pradesh/",
         "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/bihar/",
@@ -1665,7 +1665,9 @@
         "/blog/colour-palettes-for-2bhk/",
         "/blog/living-room-design-2bhk/",
         "/blog/prepare-for-interior-design-consultation/",
-        "/blog/2bhk-design-for-elderly-parents/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/dining-area-design-2bhk/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/kids-room-design-2bhk/",
@@ -1676,6 +1678,7 @@
         "/blog/japandi-style-2bhk/",
         "/blog/modern-minimalist-2bhk-interiors/",
         "/blog/rental-2bhk-makeover-ideas/",
+        "/blog/2bhk-design-for-elderly-parents/",
         "/blog/small-2bhk-space-saving-ideas/",
         "/blog/2bhk-kitchen-layouts/",
         "/blog/lighting-plan-for-2bhk/",
@@ -1707,6 +1710,9 @@
       ],
       "inbound": [
         "/interior-design/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/2bhk-design-for-elderly-parents/",
         "/blog/accent-wall-ideas-2bhk/",
         "/blog/colour-palettes-for-2bhk/",
@@ -1748,6 +1754,61 @@
         "/blog/vastu-for-2bhk-interiors/",
         "/blog/what-decides-2bhk-interior-cost/",
         "/blog/work-from-home-setup-2bhk/"
+      ]
+    },
+    "/blog/balcony-design-ideas-2bhk/": {
+      "url": "/blog/balcony-design-ideas-2bhk/",
+      "title": "Balcony Design Ideas for a 2BHK: Seating, Plants and Utility",
+      "type": "post",
+      "category": "Room ideas",
+      "outbound": [
+        "/blog/",
+        "/blog/small-2bhk-space-saving-ideas/",
+        "/blog/plywood-grades-explained/",
+        "/blog/living-room-design-2bhk/",
+        "/blog/storage-ideas-for-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/",
+        "/blog/",
+        "/blog/living-room-design-2bhk/"
+      ]
+    },
+    "/blog/bathroom-storage-ideas-2bhk/": {
+      "url": "/blog/bathroom-storage-ideas-2bhk/",
+      "title": "Bathroom Storage Ideas for a 2BHK: Vanity, Niches and More",
+      "type": "post",
+      "category": "Room ideas",
+      "outbound": [
+        "/blog/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/small-2bhk-space-saving-ideas/",
+        "/blog/plywood-grades-explained/"
+      ],
+      "inbound": [
+        "/interior-design/",
+        "/blog/",
+        "/blog/plywood-grades-explained/",
+        "/blog/storage-ideas-for-2bhk/"
+      ]
+    },
+    "/blog/pooja-unit-design-2bhk/": {
+      "url": "/blog/pooja-unit-design-2bhk/",
+      "title": "Pooja Unit Design for a 2BHK: Placement, Size and Storage",
+      "type": "post",
+      "category": "Room ideas",
+      "outbound": [
+        "/blog/",
+        "/blog/vastu-for-2bhk-interiors/",
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/laminate-acrylic-veneer-pu-finishes/",
+        "/blog/living-room-design-2bhk/",
+        "/blog/foyer-entrance-design-2bhk/"
+      ],
+      "inbound": [
+        "/interior-design/",
+        "/blog/",
+        "/blog/vastu-for-2bhk-interiors/"
       ]
     },
     "/blog/2bhk-design-for-elderly-parents/": {
@@ -1827,7 +1888,6 @@
         "/blog/rental-2bhk-makeover-ideas/"
       ],
       "inbound": [
-        "/interior-design/",
         "/blog/",
         "/blog/rental-2bhk-makeover-ideas/"
       ]
@@ -1844,7 +1904,6 @@
         "/blog/living-and-dining-layout-2bhk/"
       ],
       "inbound": [
-        "/interior-design/",
         "/blog/",
         "/blog/living-and-dining-layout-2bhk/"
       ]
@@ -1862,8 +1921,8 @@
         "/blog/storage-ideas-for-2bhk/"
       ],
       "inbound": [
-        "/interior-design/",
         "/blog/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/indian-contemporary-2bhk-interiors/",
         "/blog/living-room-design-2bhk/",
         "/blog/small-2bhk-space-saving-ideas/"
@@ -1957,6 +2016,7 @@
       "outbound": [
         "/blog/",
         "/blog/work-from-home-setup-2bhk/",
+        "/blog/balcony-design-ideas-2bhk/",
         "/blog/tv-unit-design-ideas/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/false-ceiling-for-2bhk/",
@@ -1966,6 +2026,8 @@
       ],
       "inbound": [
         "/blog/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/tv-unit-design-ideas/"
       ]
@@ -2070,6 +2132,8 @@
       ],
       "inbound": [
         "/blog/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
         "/blog/2bhk-design-for-elderly-parents/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/japandi-style-2bhk/",
@@ -2375,6 +2439,7 @@
         "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/chandrapur/",
         "/blog/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/accent-wall-ideas-2bhk/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/japandi-style-2bhk/",
@@ -2501,6 +2566,7 @@
         "/blog/",
         "/interior-design/maharashtra/mumbai/",
         "/blog/compare-interior-design-quotes/",
+        "/blog/bathroom-storage-ideas-2bhk/",
         "/blog/laminate-acrylic-veneer-pu-finishes/",
         "/blog/modular-vs-carpenter-made-furniture/",
         "/blog/2bhk-kitchen-layouts/"
@@ -2517,6 +2583,8 @@
         "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/maharashtra/chandrapur/",
         "/blog/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
         "/blog/2bhk-kitchen-layouts/",
         "/blog/compare-interior-design-quotes/",
         "/blog/laminate-acrylic-veneer-pu-finishes/",
@@ -2642,6 +2710,7 @@
       "category": "Layout & rooms",
       "outbound": [
         "/blog/",
+        "/blog/bathroom-storage-ideas-2bhk/",
         "/blog/small-2bhk-space-saving-ideas/",
         "/blog/2bhk-kitchen-layouts/",
         "/blog/sliding-vs-hinged-wardrobes/",
@@ -2656,6 +2725,9 @@
         "/interior-design/maharashtra/vasai-virar/",
         "/interior-design/maharashtra/ichalkaranji/",
         "/blog/",
+        "/blog/balcony-design-ideas-2bhk/",
+        "/blog/bathroom-storage-ideas-2bhk/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/foyer-entrance-design-2bhk/",
         "/blog/how-to-review-3d-interior-designs/",
         "/blog/indian-contemporary-2bhk-interiors/",
@@ -2678,10 +2750,12 @@
         "/blog/",
         "/blog/questions-to-ask-an-interior-designer/",
         "/blog/2bhk-kitchen-layouts/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/living-and-dining-layout-2bhk/"
       ],
       "inbound": [
         "/blog/",
+        "/blog/pooja-unit-design-2bhk/",
         "/blog/indian-contemporary-2bhk-interiors/",
         "/blog/master-bedroom-design-2bhk/",
         "/blog/2bhk-kitchen-layouts/",

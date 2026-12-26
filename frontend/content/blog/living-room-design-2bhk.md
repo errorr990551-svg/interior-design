@@ -61,7 +61,7 @@ Seats more people per square foot and feels generous. Needs a corner that is not
 
 **Sofa and chairs**
 
-Most flexible for guests. Chairs can follow you to the balcony or dining table. Needs a little more floor area to feel uncluttered.
+Most flexible for guests. Chairs can follow you to the [balcony](/blog/balcony-design-ideas-2bhk/) or dining table. Needs a little more floor area to feel uncluttered.
 :::
 
 {{img:sofa}}
@@ -131,3 +131,7 @@ No. It helps when you want hidden lighting or need to cover beams and wiring, bu
 ### How do I make a small living room look bigger?
 
 Keep the floor visible with wall-hung units and raised furniture, use light colours on large surfaces, avoid blocking windows, and limit decorative finishes to one wall.
+
+### How do I make my living room look bigger?
+
+Use a light wall colour, low furniture raised on legs, a large rug that sits under the front legs of the sofa and a mirror opposite or beside the window. Keep the walkway clear, use sheer curtains hung close to the ceiling and limit décor to a few larger pieces rather than many small ones.

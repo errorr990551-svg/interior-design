@@ -89,3 +89,15 @@ It can slow site work that needs to dry, such as putty, paint and polish, and it
 ### Is modular furniture faster than carpenter-made furniture?
 
 Usually on site, yes. Modular units are made in a factory while civil work goes on, then installed quickly. Carpenter-made units are built on site, which takes longer and creates more dust, but adapts more easily to uneven walls and unusual spaces. The total time also depends on how quickly the design is approved.
+
+### How many days does it take to complete 2BHK interiors?
+
+It depends on the scope. The design stage, from consultation to signed-off 3D renders, typically takes four to eight weeks with us. Execution time depends on the contractor, the amount of carpentry and civil work, and whether the furniture is made on site or in a factory, so ask your contractor for a written schedule.
+
+### Can I get my 2BHK interiors completed within forty-five days?
+
+For design and execution together, it is tight. The design stage alone usually takes a few weeks, and execution depends on the scope and the contractor. A short deadline is more realistic when the scope is small, the design is signed off early and furniture is factory-made. Agree the timeline in writing before work starts.
+
+### Do I need to vacate my flat during interior work?
+
+For a full home, most families move out or stay elsewhere during carpentry, civil and painting work, because of dust, noise and fumes. For one or two rooms, many people stay and close off the work area. Discuss this with your contractor when you agree the schedule.

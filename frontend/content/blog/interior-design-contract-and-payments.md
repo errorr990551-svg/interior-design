@@ -109,3 +109,7 @@ Treat it as a serious warning sign. Clear written terms protect both sides. A pr
 ### Should brand names be written into the contract?
 
 Yes, for anything where quality varies widely: board, laminate or other finish, hinges, channels, sliding systems, countertop and sink. If a brand is unavailable, the contract should say that any substitute needs your written approval and must be of equal grade.
+
+### Do interior designers provide warranties?
+
+Warranties on carpentry, boards, hardware and installation usually come from the contractor and the product brands, not from a design-only studio. 2BHK Interiors is a design studio and does not build, so ask your contractor for each warranty in writing before you pay.

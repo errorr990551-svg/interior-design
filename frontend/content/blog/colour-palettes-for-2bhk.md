@@ -143,3 +143,7 @@ Yes, in moderation. A dark feature wall behind a bed or TV adds depth. Balance i
 ### How many colours should a home palette have?
 
 Three to five, including wood tones. A light base, one or two secondary colours and one accent is usually enough.
+
+### Which colour combinations make a 2BHK look luxurious?
+
+Rich but restrained pairings tend to look most refined: warm white or greige with walnut and brass, deep green with oak and cream, or charcoal with soft beige and natural stone. Keep the base calm, use the deeper shade on one wall or the furniture, and add metal accents sparingly. Good lighting and well-finished materials matter as much as the colours themselves.

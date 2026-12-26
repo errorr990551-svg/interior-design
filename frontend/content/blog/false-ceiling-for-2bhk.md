@@ -111,3 +111,7 @@ Yes, but it is easier during interiors, before painting and furniture installati
 ### How do I keep a false ceiling from cracking?
 
 Use a proper metal frame and branded boards, leave expansion gaps where the ceiling meets walls, tape and finish the joints correctly, and avoid fixing heavy lights or fans to the board alone. Cracks along joints are usually a sign of poor framing or finishing.
+
+### Which false ceiling design suits a 2BHK?
+
+In most 2BHK flats, a slim peripheral cove around the room or a simple raft over the sofa or dining table works better than a full dropped ceiling. It hides wiring and adds warm indirect light without losing much height. Keep bedrooms plainer, and match the design to where furniture and lights will actually go.

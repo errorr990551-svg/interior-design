@@ -100,3 +100,11 @@ Yes, and many homes do. A common approach is a modular kitchen and wardrobes wit
 ### Which takes longer, modular or carpenter-made?
 
 Overall timelines can be similar, but the time is spent differently. Modular work spends longer in factory production and less time on site. Carpenter-made work spends more time in your home. If site disruption matters, modular usually has the advantage.
+
+### How long do modular kitchens last?
+
+How long a kitchen lasts depends mostly on the board grade, the edge sealing, the hardware and how well the sink area is protected from water. A kitchen built with the right grade and good fittings, and maintained properly, can last many years. Ask the brand and contractor what their warranty covers and for how long, in writing.
+
+### Is it better to hire a local carpenter or an interior design company?
+
+It depends on the scope. A skilled carpenter can be good value for a few pieces when you already know what you want. For a full home, a designer plans the layout, storage, electrical points and materials first, so the carpenter or contractor builds from clear drawings and the result is consistent. You can also combine both: design from a studio, execution by a carpenter you trust.
