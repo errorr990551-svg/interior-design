@@ -92,3 +92,19 @@ Not on its own. A rate per square foot of shutter area or per running foot of ki
 ### What should I never compromise on to save money?
 
 Board grade in wet areas, the quality of hinges and drawer channels, and proper edge-banding on every exposed edge. These are the things that fail first and are expensive to fix after installation.
+
+### How much does a complete 2BHK interior cost?
+
+There is no honest single figure, because the total depends on scope, board grade, finishes, hardware, civil work and your city. The reliable way to find out is to fix the scope on a measured plan with a material specification, then ask two or three contractors to price the same list. Execution is priced by the contractor, separately from our design fee.
+
+### What is the minimum budget for 2BHK interiors, and can it be done under five lakh rupees?
+
+It depends on what you include. A tighter budget usually means focusing on the kitchen and wardrobes first, choosing laminate finishes and good hardware, keeping civil work and false ceilings to a minimum and buying some loose furniture. Share your budget at the consultation and we design to it, so contractor quotes come in close to what you planned.
+
+### How much does a modular kitchen cost?
+
+It depends on the length of the counter, the board grade, the shutter finish, the hardware and accessories such as baskets, tall units and appliances. Ask for an itemised quote that names each of these for every unit, so kitchens can be compared fairly.
+
+### How much does a bedroom interior cost?
+
+It depends mainly on the wardrobe size and finish, whether the bed has storage, and extras such as a dressing unit, study table, wall panelling or a false ceiling. The wardrobe is usually the largest item, so its size and shutter finish matter most.

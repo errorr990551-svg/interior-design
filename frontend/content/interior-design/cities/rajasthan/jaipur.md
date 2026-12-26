@@ -73,7 +73,7 @@ Your interior budget depends on choices, not the address:
 - **Hardware.** Hinges, channels and lift-ups vary by brand in price and lifespan.
 - **Site condition.** Older homes often need civil, electrical or plumbing repairs first.
 
-Pay in stages tied to visible progress, and never most of the total before production starts. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Pay in stages tied to visible progress, and never most of the total before production starts. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines and seasons for work
 

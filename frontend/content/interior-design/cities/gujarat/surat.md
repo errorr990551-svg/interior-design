@@ -73,7 +73,7 @@ Two flats of the same size can get very different quotes. The main reasons are:
 - **Shutter finish.** Laminate and acrylic handle damp better than large veneer panels.
 - **Hardware.** Coated or stainless fittings resist rust in salty, humid air.
 
-Designers also charge in different ways, from a percentage of the project to a flat design fee. Our guide on [how interior designers charge](/blog/how-interior-designers-charge/) explains each model. Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Pay your contractor in stages tied to visible progress.
+Designers also charge in different ways, from a percentage of the project to a flat design fee. Our guide on [how interior designers charge](/blog/how-interior-designers-charge/) explains each model. Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. Pay your contractor in stages tied to visible progress.
 
 ## Timing work around the Surat monsoon
 

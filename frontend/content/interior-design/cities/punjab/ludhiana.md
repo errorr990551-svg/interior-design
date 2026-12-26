@@ -72,7 +72,7 @@ The final figure moves with a few decisions:
 - **Materials and hardware.** Board grade, shutter finish and hinge and channel brand.
 - **Electrical upgrades.** Extra circuits for heaters and air conditioners are often needed and should be quoted separately.
 
-Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For practical ways to keep the build budget in check, see [how to save money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/). Ask contractors to list every unit with its size, board and finish, so you know exactly what is in each price.
+Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For practical ways to keep the build budget in check, see [how to save money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/). Ask contractors to list every unit with its size, board and finish, so you know exactly what is in each price.
 
 ## When to schedule the work
 

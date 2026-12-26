@@ -3,9 +3,10 @@
 // Timelines repeat what the Services page already states; fees are explained, never quoted.
 
 export const FEE_BASIS = [
-  { label: 'Carpet area', text: 'The usable floor area of your home, which sets how much there is to plan and draw.' },
-  { label: 'Number of rooms', text: 'Each room is planned, specified and, at the 3D stage, rendered on its own.' },
   { label: 'Stages you choose', text: 'Mood board, 2D layout and 3D visualisation can be booked together or one at a time.' },
+  { label: 'Number of rooms', text: 'Each room is planned, specified and, at the 3D stage, rendered on its own.' },
+  { label: 'Design complexity', text: 'Detailed panelling, custom furniture and false ceilings take more drawing and rendering time.' },
+  { label: 'Site visits', text: 'Whether we visit in person or design fully online.' },
 ];
 
 export const FEE_NOTE =

@@ -70,7 +70,7 @@ IMD's 1991–2020 normals for the Bhopal (Bairagarh) observatory record 1101.0 m
 - **Hardware.** Hinges and channels are small items with a large effect on daily use.
 - **Repairs.** Waterproofing and electrical work should appear as separate lines.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. To understand how other offers are structured, read [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/). Ask every contractor for a unit-by-unit list with sizes, boards and finishes, so you can check each item when it arrives on site.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. To understand how other offers are structured, read [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/). Ask every contractor for a unit-by-unit list with sizes, boards and finishes, so you can check each item when it arrives on site.
 
 ## Scheduling around Bhopal's seasons
 

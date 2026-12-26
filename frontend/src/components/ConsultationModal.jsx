@@ -219,7 +219,7 @@ export default function ConsultationModal({ isOpen, onClose }) {
               <div>
                 <Select id="consult-budget" label="Rough interiors budget (optional)" value={formData.budget} onChange={set('budget')} options={BUDGETS} />
                 <p className="text-[11px] text-neutral-500 mt-1.5 leading-relaxed">
-                  Your overall budget for furniture, carpentry and finishes, so the design fits it. This is not our design fee: that depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+                  Your overall budget for furniture, carpentry and finishes, so the design fits it. This is separate from our design fee, which is ₹50–70 per sq ft of carpet area, with a written, fixed quote after the first consultation.
                 </p>
               </div>
 

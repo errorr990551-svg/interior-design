@@ -53,7 +53,7 @@ Many people hesitate to share a budget, worried it will simply be spent. In prac
 
 You do not need an exact figure. A range, plus a sense of where you would rather spend and where you would rather save, is enough. Our guide to [what decides the cost of 2BHK interiors](/blog/what-decides-2bhk-interior-cost/) explains which choices move the total most.
 
-On design fees, our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Our explainer on [how interior designers charge](/blog/how-interior-designers-charge/) describes the common fee models you will meet.
+On fees, our design fee is fifty to seventy rupees per square foot of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. Our explainer on [how interior designers charge](/blog/how-interior-designers-charge/) describes the common fee models you will meet.
 
 ## Each person's wish list
 

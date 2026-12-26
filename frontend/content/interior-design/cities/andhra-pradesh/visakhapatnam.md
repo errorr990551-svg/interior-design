@@ -70,7 +70,7 @@ IMD's 1991–2020 normals for the Visakhapatnam observatory record 1113.1 mm of 
 - **Board and finish.** Marine or BWR board and acrylic or laminate shutters each change the price.
 - **Repairs.** Window resealing and waterproofing should be separate lines.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For a clear way to weigh offers, see [how to compare interior design quotes](/blog/compare-interior-design-quotes/). Insist that hardware is named by brand and grade in every quote. A cheaper quote that uses plain steel fittings may cost more within a few monsoons, once hinges start to rust and stiffen.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For a clear way to weigh offers, see [how to compare interior design quotes](/blog/compare-interior-design-quotes/). Insist that hardware is named by brand and grade in every quote. A cheaper quote that uses plain steel fittings may cost more within a few monsoons, once hinges start to rust and stiffen.
 
 ## When to schedule the work
 

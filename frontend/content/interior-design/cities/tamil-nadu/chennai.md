@@ -72,7 +72,7 @@ Two flats of the same size can get very different quotes. The reasons are usuall
 - **Shutter finish.** Laminate, acrylic, PU paint and veneer differ in price and in how they handle damp air.
 - **Hardware.** Coated or stainless fittings cost more and last longer near the sea.
 
-Pay in stages tied to visible progress, and never pay most of the total before production begins. Our guide on [interior contracts and payment stages](/blog/interior-design-contract-and-payments/) explains what each stage should cover. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Pay in stages tied to visible progress, and never pay most of the total before production begins. Our guide on [interior contracts and payment stages](/blog/interior-design-contract-and-payments/) explains what each stage should cover. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines around Chennai's late monsoon
 

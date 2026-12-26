@@ -72,7 +72,7 @@ Interior quotes vary for a handful of reasons, not because of the address:
 - **Shutter finish and hardware.** Coated or stainless fittings resist rust better in damp air.
 - **Site condition.** Older flats often need waterproofing, wall repairs or rewiring before joinery starts.
 
-Our guide on [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) breaks these down further. Pay in stages tied to visible progress, and never most of the total before production begins. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Our guide on [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) breaks these down further. Pay in stages tied to visible progress, and never most of the total before production begins. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines, Durga Puja and the rains
 

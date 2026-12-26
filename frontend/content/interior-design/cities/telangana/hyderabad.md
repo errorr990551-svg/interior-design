@@ -74,7 +74,7 @@ Your interior budget depends on your choices, not on the property price. The mai
 
 Our guide on [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) explains each of these in more detail. Pay in stages tied to work you can verify, such as delivery of materials, installation of carcasses and the final snag list, and avoid paying most of the total before production begins.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines and warranties
 

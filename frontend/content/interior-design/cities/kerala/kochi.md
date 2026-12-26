@@ -70,7 +70,7 @@ The figures below are IMD's 1991–2020 normals for the Kochi airport station{{f
 - **Repairs.** Waterproofing, window resealing and anti-fungal treatment should be priced as separate lines.
 - **Scope.** The number of rooms and items included.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For ideas on where to spend and where to save, read [how to save money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/). Ask every contractor to name board grades and hardware brands in writing.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For ideas on where to spend and where to save, read [how to save money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/). Ask every contractor to name board grades and hardware brands in writing.
 
 ## Planning the schedule in Kochi
 

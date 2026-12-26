@@ -70,7 +70,7 @@ Prices vary with what you include and what you choose:
 - **Board and finish.** BWR plywood for wet zones costs more than standard board but avoids early replacement. Laminate, acrylic and PU finishes each sit at a different price.
 - **Repairs.** Waterproofing and electrical upgrades should be priced as separate lines, so you can see them.
 
-Our explainer on [how interior designers charge](/blog/how-interior-designers-charge/) covers the common fee models. Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Ask any contractor to name the board grade and hardware brand in writing, so you can check them on delivery.
+Our explainer on [how interior designers charge](/blog/how-interior-designers-charge/) covers the common fee models. Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. Ask any contractor to name the board grade and hardware brand in writing, so you can check them on delivery.
 
 ## Timelines and the order of work
 

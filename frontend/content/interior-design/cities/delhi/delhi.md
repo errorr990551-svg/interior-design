@@ -75,7 +75,7 @@ The total on a Delhi quote moves with a handful of choices, not with the city na
 
 Pay in stages tied to work you can see: a booking amount, a payment when materials reach site or the factory, another when the carcasses are installed, and the last after snag fixing. Avoid paying most of the total before production begins. Our guide on [interior contracts and payment stages](/blog/interior-design-contract-and-payments/) lists what each stage should cover.
 
-Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines, seasons and warranties
 

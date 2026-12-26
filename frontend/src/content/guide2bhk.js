@@ -116,7 +116,7 @@ export const GUIDE_2BHK = {
     },
     {
       q: 'How much does 2BHK interior design cost?',
-      a: 'Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by the contractor.',
+      a: 'Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits. For example, a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500 for design. You get a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by the contractor.',
     },
     {
       q: "Can you design my 2BHK if I'm not in Bangalore?",

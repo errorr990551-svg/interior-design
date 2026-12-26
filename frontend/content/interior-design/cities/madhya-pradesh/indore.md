@@ -73,7 +73,7 @@ IMD's 1991–2020 normals for the Indore observatory record 955.1 mm of rain a y
 - **Changes after sign-off.** These add cost and time, so settle the design before production starts.
 - **Site conditions.** Uneven walls, damp patches or old wiring found during measurement add repair lines to the quote.
 
-Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For the build, a quote that lists each unit with its size, board and finish is the only fair basis for comparison.
+Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For the build, a quote that lists each unit with its size, board and finish is the only fair basis for comparison.
 
 ## Scheduling work in Indore
 

@@ -11,7 +11,7 @@ export const homeFaqs = [
   },
   {
     q: 'How much does interior design cost in Bangalore?',
-    a: 'Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by the contractor, using our drawings and material specification.',
+    a: 'Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by the contractor, using our drawings and material specification.',
   },
   {
     q: 'What should I share before the first consultation?',
@@ -81,7 +81,7 @@ export const servicesFaqs = [
   },
   {
     q: 'How is the design fee worked out?',
-    a: 'The fee depends on your home’s carpet area, the number of rooms and which stages you choose. After the first consultation you get a written, fixed quote before any work starts.',
+    a: 'Our design fee is ₹50–70 per sq ft of carpet area. Where your project falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. For example, a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500 for design. After the first consultation you get a written, fixed quote before any work starts.',
   },
   {
     q: 'What does the design fee cover, and what is priced separately?',

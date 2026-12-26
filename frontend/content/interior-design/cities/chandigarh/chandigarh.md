@@ -73,7 +73,7 @@ The final figure on a quote depends mainly on these choices:
 - **Hardware.** Hinge, channel and lift-up brands affect both price and lifespan.
 - **Site condition.** Older houses and floors often need civil and electrical repairs first.
 
-Pay in stages tied to visible progress: a booking amount, a payment when production starts, another at installation and the last after snags are fixed. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Pay in stages tied to visible progress: a booking amount, a payment when production starts, another at installation and the last after snags are fixed. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Timelines and the right months for work
 

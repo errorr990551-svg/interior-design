@@ -74,7 +74,7 @@ Two identical flats can get very different quotes. The usual reasons:
 - **Shutter finish.** Laminate, acrylic, PU paint and veneer differ in price and in how they cope with dry heat.
 - **Hardware.** Hinge, channel and lift-up brands affect price and lifespan.
 
-Our guide on [saving money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/) shows where you can trim without hurting durability. Pay your contractor in stages tied to visible progress, never most of the total before production. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Our guide on [saving money on 2BHK interiors](/blog/save-money-on-2bhk-interiors/) shows where you can trim without hurting durability. Pay your contractor in stages tied to visible progress, never most of the total before production. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Scheduling work around Ahmedabad's weather
 

@@ -65,7 +65,7 @@ Our list of [questions to ask before hiring an interior designer](/blog/question
 
 ## How 2BHK Interiors charges
 
-2BHK Interiors is a design studio. Our design fee depends on your home's carpet area, the number of rooms and which design stages you choose: mood board, scaled floor plan, photorealistic renders, or all of them. You get a written, fixed quote after the first consultation, so the fee is agreed before work begins and is not tied to how much you later spend on furniture or materials.
+2BHK Interiors is a design studio. Our design fee is fifty to seventy rupees per square foot of carpet area. Where a project falls in that range depends on the stages you choose (mood board, scaled floor plan, photorealistic renders, or all of them), the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, so the fee is agreed before work begins and is not tied to how much you later spend on furniture or materials.
 
 The design fee covers the stages you book and the handover package that comes out of them, which a competent contractor can price and build from. Because we work over video calls as well as in person, the same approach applies whether your home is in Bengaluru or another city. You can read more about how the remote process works on our [online interior design](/services/online-interior-design/) page.
 
@@ -86,3 +86,7 @@ Yes. Many designers, including 2BHK Interiors, offer design-only work: drawings,
 ### Do interior designers charge separately for labour and materials?
 
 It depends on how they work. Design-only studios charge a design fee, and the contractor prices labour and materials separately. Turnkey companies often quote one total that includes both. Ask for a breakdown that shows materials, labour, hardware and taxes, so quotes can be compared.
+
+### How much does it cost to design a 2BHK with 2BHK Interiors?
+
+Our design fee is fifty to seventy rupees per square foot of carpet area. Where a project falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, and execution is priced separately by the contractor.

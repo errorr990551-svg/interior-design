@@ -10,7 +10,7 @@ const KEY_FACTS = [
   { term: 'Where we are', text: 'A design studio based in Bangalore (Bengaluru), Karnataka, designing homes across India.' },
   { term: 'Services', text: 'Mood boards, 2D space planning, 3D visualisation and online interior design, booked together or one at a time.' },
   { term: 'Design timeline', text: 'Typically 4–8 weeks for a 2BHK, from first consultation to signed-off 3D renders.' },
-  { term: 'How fees work', text: 'Based on carpet area, number of rooms and the stages you choose, with a written, fixed quote after the first consultation.' },
+  { term: 'How fees work', text: '₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, with a written, fixed quote after the first consultation.' },
   { term: 'Execution', text: 'Priced and built by a contractor from our dimensioned drawings, 3D renders and material specification.' },
   { term: 'Working remotely', text: 'Consultation, mood board, 2D layout and 3D reviews run over video calls; site measurement and building are arranged locally.' },
   { term: 'Handover', text: 'A palette and material board, dimensioned CAD/PDF floor plans, high-resolution renders and a material specification sheet.' },

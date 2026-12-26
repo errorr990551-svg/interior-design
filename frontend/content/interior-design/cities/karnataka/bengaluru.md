@@ -72,7 +72,7 @@ Two flats of the same size can end up with very different interior budgets. The 
 - **Hardware brands.** Hinges, drawer runners and lift-ups are small items with a large effect on both cost and lifespan.
 - **Services outside joinery.** Painting, electrical changes, lighting and curtains are often left off the first quote.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For execution, pay your contractor in stages tied to visible progress, and never most of the total before production starts. Our article on [storage ideas for a 2BHK](/blog/storage-ideas-for-2bhk/) shows where extra storage is worth the cost and where it is not.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For execution, pay your contractor in stages tied to visible progress, and never most of the total before production starts. Our article on [storage ideas for a 2BHK](/blog/storage-ideas-for-2bhk/) shows where extra storage is worth the cost and where it is not.
 
 ## Timelines and the rainy seasons
 

@@ -74,7 +74,7 @@ The total on a quote depends on your choices far more than on the city:
 - **Hardware.** Hinges, channels and lift-ups vary greatly by brand.
 - **Who builds.** A design-only service, a turnkey contractor and a modular company price work differently. Our comparison of [design-only, turnkey and modular routes](/blog/design-only-vs-turnkey-vs-modular/) explains the trade-offs.
 
-Pay in stages tied to visible progress, and never most of the total before production starts. Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation.
+Pay in stages tied to visible progress, and never most of the total before production starts. Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation.
 
 ## Scheduling and warranties
 

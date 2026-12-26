@@ -70,7 +70,7 @@ IMD's 1991–2020 normals for the Coimbatore aerodrome observatory record 37.5 r
 - **Finishes.** Laminate is the most economical, then acrylic, with PU and veneer at the higher end.
 - **Hardware.** Hinges, channels and fittings vary widely in quality and price.
 
-Our design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. To understand how different designers structure their pricing, see [how interior designers charge](/blog/how-interior-designers-charge/). Ask for a unit-by-unit quote with sizes, boards and finishes. Then compare each contractor's lines one against another, rather than only the totals.
+Our design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. To understand how different designers structure their pricing, see [how interior designers charge](/blog/how-interior-designers-charge/). Ask for a unit-by-unit quote with sizes, boards and finishes. Then compare each contractor's lines one against another, rather than only the totals.
 
 ## Scheduling and agreements
 

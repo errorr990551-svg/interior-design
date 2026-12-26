@@ -71,7 +71,7 @@ Quotes for similar homes can differ a lot. The usual causes:
 - **What is included.** A kitchen and wardrobes is one figure; false ceilings, painting, lighting and loose furniture add more.
 - **Materials.** Board grade, shutter finish and hardware brand each move the price.
 
-Our explainer on [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) goes through each driver. To make offers comparable, read [how to compare interior design quotes](/blog/compare-interior-design-quotes/) before you meet anyone. Our own design fee depends on carpet area, number of rooms and the stages you choose, and you get a written, fixed quote after the first consultation. For the build, link each payment to a stage you can inspect, and keep the largest share until installation is done.
+Our explainer on [what decides a 2BHK interior cost](/blog/what-decides-2bhk-interior-cost/) goes through each driver. To make offers comparable, read [how to compare interior design quotes](/blog/compare-interior-design-quotes/) before you meet anyone. Our own design fee is ₹50–70 per sq ft of carpet area, depending on the stages you choose, the number of rooms, design complexity and site visits, and you get a written, fixed quote after the first consultation. For the build, link each payment to a stage you can inspect, and keep the largest share until installation is done.
 
 ## When to schedule work in Kanpur
 

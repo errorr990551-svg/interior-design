@@ -514,7 +514,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
               <span>TRANSPARENT FEES</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-bold font-syne tracking-tight">How Fees Work</h2>
-            <p className="text-sm text-neutral-400 font-light">The design fee is based on three things:</p>
+            <p className="text-sm text-neutral-300 font-light"><strong className="text-white font-semibold text-lg">₹50–70 per sq ft</strong> of carpet area, for design. Where your project falls in that range depends on:</p>
             <ul className="space-y-3">
               {FEE_BASIS.map((f) => (
                 <li key={f.label} className="flex items-start gap-3 text-sm text-neutral-300 font-light">
