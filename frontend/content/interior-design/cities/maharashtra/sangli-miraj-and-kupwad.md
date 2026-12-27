@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Sangli: Humid Mornings and Family Homes"
+title: "2BHK Interior Design in Sangli: Damp Mornings, Family Homes"
 description: "Sangli-Miraj & Kupwad interiors guide: IMD data on humid monsoon mornings, Census home sizes, damp-proof storage ideas and how to compare quotes."
-h1: "Interior Design in Sangli-Miraj & Kupwad: Planning for Damp Mornings"
+h1: "2BHK Interior Design in Sangli-Miraj & Kupwad: Planning for Damp Mornings"
 primary_keyword: "interior design in Sangli"
 secondary_keywords: ["interior designers in Sangli", "interior design Miraj", "2BHK interior Sangli", "modular kitchen Sangli"]
 updated: "2026-11-07"

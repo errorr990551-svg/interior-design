@@ -112,7 +112,7 @@ Keep the colour palette simple. A calm base on walls and large furniture, with c
 
 ## How we plan living rooms
 
-When we design a living room, we start with a scaled layout that shows walkways, furniture sizes and switch positions, then a mood board for materials and colour, and finally 3D views so you can see the room from where you will actually sit. You can see examples on our [portfolio page](/portfolio/), and our [3D visualisation service](/services/3d-visualisation/) explains how those views are produced and revised. If you already own furniture you want to keep, such as a sofa or a carpet, we measure it and design around it. Revisions at the drawing stage cost far less than changes on site, so this is where we encourage you to question everything.
+When we design a living room, we start with a scaled layout that shows walkways, furniture sizes and switch positions, then a mood board for materials and colour, and finally 3D views so you can see the room from where you will actually sit. You can see examples on our [portfolio page](/portfolio/), and our [3D visualisation service](/services/3d-visualisation/) explains how those views are produced and revised. If you already own furniture you want to keep, such as a sofa or a carpet, we measure it and design around it, and our [furniture ideas for every room of a 2BHK](/blog/2bhk-furniture-design-ideas/) help with the pieces you still need to choose. Revisions at the drawing stage cost far less than changes on site, so this is where we encourage you to question everything.
 
 ## Frequently asked questions
 

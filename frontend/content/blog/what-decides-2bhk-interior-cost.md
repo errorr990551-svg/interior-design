@@ -73,7 +73,7 @@ Start from the decisions, not from a number you heard from a friend. Write the u
 
 Keep a contingency for surprises such as uneven walls or a plumbing fix discovered during work. Hold that contingency back rather than letting it be spent on upgrades. And when a quote comes in higher than expected, cut scope before you cut material quality in wet zones. A cheaper board in the sink cabinet is the saving most likely to cost you later.
 
-For a step-by-step view of planning a whole two-bedroom home, see our [complete 2BHK interior planning guide](/2bhk-interior-design/). If you are getting several quotes, our post on [comparing interior design quotes line by line](/blog/compare-interior-design-quotes/) shows how to put them side by side.
+For a step-by-step view of planning a whole two-bedroom home, see our [complete 2BHK interior planning guide](/2bhk-interior-design/). If you are getting several quotes, our post on [comparing interior design quotes line by line](/blog/compare-interior-design-quotes/) shows how to put them side by side. To see what our design fee covers before any of these costs come in, read about our [2BHK design packages](/blog/2bhk-interior-design-packages/).
 
 ## Frequently asked questions
 

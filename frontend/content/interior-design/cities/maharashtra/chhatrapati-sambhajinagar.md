@@ -1,7 +1,7 @@
 ---
-title: "Chhatrapati Sambhajinagar Interiors: Owners and Renters"
+title: "2BHK Interior Design in Chhatrapati Sambhajinagar: Guide"
 description: "Chhatrapati Sambhajinagar interiors guide: Census data on owners and renters, IMD data on its dry April and July rains, and how to compare quotes."
-h1: "Interior Design in Chhatrapati Sambhajinagar: Planning for Owners and Tenants"
+h1: "2BHK Interior Design in Chhatrapati Sambhajinagar: Planning for Owners and Tenants"
 primary_keyword: "interior design in Chhatrapati Sambhajinagar"
 secondary_keywords: ["interior designers in Aurangabad", "interior design Aurangabad", "2BHK interior Chhatrapati Sambhajinagar", "modular kitchen Aurangabad"]
 updated: "2026-11-07"

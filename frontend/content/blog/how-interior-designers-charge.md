@@ -65,9 +65,9 @@ Our list of [questions to ask before hiring an interior designer](/blog/question
 
 ## How 2BHK Interiors charges
 
-2BHK Interiors is a design studio. Our design fee is fifty to seventy rupees per square foot of carpet area. Where a project falls in that range depends on the stages you choose (mood board, scaled floor plan, photorealistic renders, or all of them), the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, so the fee is agreed before work begins and is not tied to how much you later spend on furniture or materials.
+2BHK Interiors is a design studio. Our design fee is ₹50–70 per sq ft of carpet area. Where a project falls in that range depends on the stages you choose (mood board, scaled floor plan, photorealistic renders, or all of them), the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, so the fee is agreed before work begins and is not tied to how much you later spend on furniture or materials.
 
-The design fee covers the stages you book and the handover package that comes out of them, which a competent contractor can price and build from. Because we work over video calls as well as in person, the same approach applies whether your home is in Bengaluru or another city. You can read more about how the remote process works on our [online interior design](/services/online-interior-design/) page.
+The design fee covers the stages you book and the handover package that comes out of them, which a competent contractor can price and build from. Our page on [2BHK interior design packages](/blog/2bhk-interior-design-packages/) lists what each stage delivers. Because we work over video calls as well as in person, the same approach applies whether your home is in Bengaluru or another city. You can read more about how the remote process works on our [online interior design](/services/online-interior-design/) page.
 
 ## Frequently asked questions
 
@@ -89,4 +89,4 @@ It depends on how they work. Design-only studios charge a design fee, and the co
 
 ### How much does it cost to design a 2BHK with 2BHK Interiors?
 
-Our design fee is fifty to seventy rupees per square foot of carpet area. Where a project falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, and execution is priced separately by the contractor.
+Our design fee is ₹50–70 per sq ft of carpet area. Where a project falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation, and execution is priced separately by the contractor.

@@ -53,11 +53,11 @@ export const ROUTES = [
   {
     page: 'home',
     path: '/',
-    title: 'Bangalore Interior Designer for Homes Across India | 2BHK Interiors',
+    title: '2BHK Interior Design in Bangalore | 2BHK Interiors',
     description:
-      'Bangalore interior design studio designing homes across India: mood boards, 2D space planning and 3D visualisation, online or in person. Book a consultation.',
+      '2BHK interior design in Bangalore and homes across India: mood boards, 2D space planning and 3D visualisation, online or in person. Book a consultation.',
     faqs: homeFaqs,
-    lastmod: '2026-12-03',
+    lastmod: '2026-12-27',
     images: ['/images/portfolio/p01-1.jpg', '/images/portfolio/p07-1.jpg', '/images/portfolio/p11-1.jpg'],
   },
   {

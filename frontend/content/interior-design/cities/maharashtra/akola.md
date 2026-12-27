@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Akola: Very Dry Air and Fierce May Heat"
+title: "2BHK Interior Design in Akola: Very Dry Air and May Heat"
 description: "Akola interiors guide: IMD data on its very dry April evenings and fierce May heat, Census home sizes, cooling and storage ideas, and comparing quotes."
-h1: "Interior Design in Akola: Keeping Homes Cool and Furniture Stable"
+h1: "2BHK Interior Design in Akola: Keeping Homes Cool and Furniture Stable"
 primary_keyword: "interior design in Akola"
 secondary_keywords: ["interior designers in Akola", "2BHK interior Akola", "1BHK interior Akola", "modular kitchen Akola"]
 updated: "2026-11-07"

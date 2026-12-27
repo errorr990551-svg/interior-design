@@ -75,6 +75,8 @@ A practical split for many two-bedroom homes looks like this:
 - **Second bedroom.** A carpenter often suits multi-purpose pieces such as a daybed with drawers or a fold-down desk.
 - **Bathroom vanity.** Either, provided the board grade suits a wet area.
 
+For loose pieces such as the sofa, beds and dining set, our [2BHK furniture design ideas](/blog/2bhk-furniture-design-ideas/) go through each room.
+
 Whatever you choose, the drawings should come first. A clear, dimensioned set of plans and elevations lets either method build what you agreed. That is what a [2BHK planning process](/2bhk-interior-design/) is designed to produce.
 
 ## Questions to ask before deciding

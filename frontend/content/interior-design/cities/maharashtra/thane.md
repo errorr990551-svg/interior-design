@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Thane: 1BHK to 2BHK Planning and Costs"
+title: "2BHK Interior Design in Thane: Family Flats, Costs, Monsoon"
 description: "Planning interiors in Thane? Census data on room sizes, what Mumbai's monsoon means for materials, new-tower fit-outs and how to compare designer quotes."
-h1: "Interior Design in Thane: Planning Guide for Family Flats"
+h1: "2BHK Interior Design in Thane: Planning Guide for Family Flats"
 primary_keyword: "interior design in Thane"
 secondary_keywords: ["interior designers in Thane", "2BHK interior Thane", "1BHK interior Thane", "modular kitchen Thane"]
 updated: "2026-11-07"

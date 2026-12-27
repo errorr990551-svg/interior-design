@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Ichalkaranji: Compact Homes and Damp Air"
+title: "2BHK Interior Design in Ichalkaranji: Compact, Damp Homes"
 description: "Ichalkaranji interiors guide: Census data on single-room homes and renters, storage ideas for small spaces, monsoon-ready materials and comparing quotes."
-h1: "Interior Design in Ichalkaranji: Making Small Homes Work Harder"
+h1: "2BHK Interior Design in Ichalkaranji: Making Small Homes Work Harder"
 primary_keyword: "interior design in Ichalkaranji"
 secondary_keywords: ["interior designers in Ichalkaranji", "1BHK interior Ichalkaranji", "small home interior Ichalkaranji", "modular kitchen Ichalkaranji"]
 updated: "2026-11-07"

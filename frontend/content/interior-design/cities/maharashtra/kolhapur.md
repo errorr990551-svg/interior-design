@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Kolhapur: Humid Monsoon and Larger Homes"
+title: "2BHK Interior Design in Kolhapur: Monsoon and Family Homes"
 description: "Kolhapur interiors guide: IMD data on its very humid monsoon, Census home sizes, protecting wood from damp and termites, and comparing designer quotes."
-h1: "Interior Design in Kolhapur: Planning for Damp Months and Family Homes"
+h1: "2BHK Interior Design in Kolhapur: Planning for Damp Months and Family Homes"
 primary_keyword: "interior design in Kolhapur"
 secondary_keywords: ["interior designers in Kolhapur", "3BHK interior Kolhapur", "bungalow interior Kolhapur", "modular kitchen Kolhapur"]
 updated: "2026-11-07"

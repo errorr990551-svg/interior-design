@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Vasai-Virar: First Homes on a Budget"
+title: "2BHK Interior Design in Vasai-Virar: First Homes on a Budget"
 description: "Vasai-Virar interiors guide: Census data on home sizes, a phased plan for a first-home budget, monsoon-ready materials and checks at possession."
-h1: "Interior Design in Vasai-Virar: Planning Your First Home"
+h1: "2BHK Interior Design in Vasai-Virar: Planning Your First Home"
 primary_keyword: "interior design in Vasai Virar"
 secondary_keywords: ["interior designers in Virar", "1BHK interior Vasai", "budget interiors Virar", "modular kitchen Vasai"]
 updated: "2026-11-07"

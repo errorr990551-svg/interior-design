@@ -31,7 +31,7 @@ export default function Hero({ onOpenConsultation, onNavigateToWork }) {
       <div className="relative z-10 max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full my-auto py-12 sm:py-16">
         <div className="max-w-4xl text-left space-y-6">
           <h1 className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm font-medium tracking-widest text-amber-200 uppercase font-syne">
-            Residential Interior Designer in Bangalore
+            2BHK &amp; Home Interior Design in Bangalore
           </h1>
 
           <p className="text-[clamp(1.5rem,8vw,2.25rem)] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-extrabold tracking-tight text-white uppercase font-syne leading-[1.02] drop-shadow-2xl">

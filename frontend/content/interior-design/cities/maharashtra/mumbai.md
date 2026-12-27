@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Mumbai: Small Flats, Monsoon and Costs"
+title: "2BHK Interior Design in Mumbai: Small Flats, Monsoon, Costs"
 description: "Plan interiors in Mumbai using Census room data and IMD monsoon normals: storage for compact flats, moisture-proof materials and how to compare quotes."
-h1: "Interior Design in Mumbai: A Practical Guide for Compact Homes"
+h1: "2BHK Interior Design in Mumbai: A Practical Guide for Compact Homes"
 primary_keyword: "interior design in Mumbai"
 secondary_keywords: ["interior designers in Mumbai", "1BHK interior Mumbai", "small flat interior Mumbai", "modular kitchen Mumbai"]
 updated: "2026-11-07"

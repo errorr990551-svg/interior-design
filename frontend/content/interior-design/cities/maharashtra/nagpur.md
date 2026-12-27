@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Nagpur: Heat, Larger Homes and Costs"
+title: "2BHK Interior Design in Nagpur: Heat, Larger Homes, Costs"
 description: "Nagpur interiors guide: IMD data on summer heat and monsoon, Census home sizes, designing larger homes and independent houses, and how to compare quotes."
-h1: "Interior Design in Nagpur: Planning for Heat, Dust and Rain"
+h1: "2BHK Interior Design in Nagpur: Planning for Heat, Dust and Rain"
 primary_keyword: "interior design in Nagpur"
 secondary_keywords: ["interior designers in Nagpur", "3BHK interior Nagpur", "bungalow interior Nagpur", "modular kitchen Nagpur"]
 updated: "2026-11-07"

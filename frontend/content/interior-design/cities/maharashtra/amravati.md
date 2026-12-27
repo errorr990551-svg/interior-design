@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Amravati: Long-Owned Homes and Hot Mays"
+title: "2BHK Interior Design in Amravati: Long-Owned Homes, Heat"
 description: "Amravati interiors guide: Census data on its high home ownership, IMD figures on May heat and July rain, long-lasting materials and comparing quotes."
-h1: "Interior Design in Amravati: Furnishing Homes for the Long Term"
+h1: "2BHK Interior Design in Amravati: Furnishing Homes for the Long Term"
 primary_keyword: "interior design in Amravati"
 secondary_keywords: ["interior designers in Amravati", "3BHK interior Amravati", "bungalow interior Amravati", "modular kitchen Amravati"]
 updated: "2026-11-07"

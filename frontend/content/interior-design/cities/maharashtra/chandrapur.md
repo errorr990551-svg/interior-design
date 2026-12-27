@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Chandrapur: Heavy Rain and Roomy Homes"
+title: "2BHK Interior Design in Chandrapur: Heavy Rain, Big Rooms"
 description: "Chandrapur interiors guide: IMD data on its heavy monsoon and fierce May heat, Census home sizes, materials that handle both, and how to compare quotes."
-h1: "Interior Design in Chandrapur: Homes Built for Downpours and Heat"
+h1: "2BHK Interior Design in Chandrapur: Homes Built for Downpours and Heat"
 primary_keyword: "interior design in Chandrapur"
 secondary_keywords: ["interior designers in Chandrapur", "3BHK interior Chandrapur", "bungalow interior Chandrapur", "modular kitchen Chandrapur"]
 updated: "2026-11-07"

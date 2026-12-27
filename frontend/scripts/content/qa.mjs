@@ -45,7 +45,9 @@ const MAIN_ROUTES = ['/', '/about/', '/services/', '/portfolio/', '/2bhk-interio
 const STATIC_PREFIXES = ['/interior-design/', '/blog/'];
 const GENERIC_ANCHORS = /^(click here|here|read more|this page|link|more|learn more)$/i;
 // Digits that are not factual claims: BHK labels, the "2D"/"3D" service names, ordinals used as list numbering.
-const EXEMPT_NUMBERS = [/\b[1-5]\s?-?BHKs?\b/gi, /\b[23]D\b/g, /^\s*\d+\.(?=\s|$)/gm];
+// The studio's own published design fee (and its worked example) is a first-party fact, stated on /services/#fees.
+const EXEMPT_NUMBERS = [/\b[1-5]\s?-?BHKs?\b/gi, /\b[23]D\b/g, /^\s*\d+\.(?=\s|$)/gm,
+  /₹50–70 per sq ft/g, /\b650 sq ft\b/g, /₹32,500–45,500/g];
 
 const shingles = (text) => {
   const w = text.toLowerCase().replace(/[^a-z0-9₹% ]+/g, ' ').split(/\s+/).filter(Boolean);

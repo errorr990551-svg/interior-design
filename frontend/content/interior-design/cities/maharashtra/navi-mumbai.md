@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Navi Mumbai: Rentals, Monsoon and Costs"
+title: "2BHK Interior Design in Navi Mumbai: Rentals and Monsoon"
 description: "Navi Mumbai interiors guide: Census data on renters and room sizes, what the new airport means for homeowners, monsoon-ready materials and quote checks."
-h1: "Interior Design in Navi Mumbai: Planning Guide for Owners and Investors"
+h1: "2BHK Interior Design in Navi Mumbai: Planning Guide for Owners and Investors"
 primary_keyword: "interior design in Navi Mumbai"
 secondary_keywords: ["interior designers in Navi Mumbai", "2BHK interior Navi Mumbai", "rental flat interiors Navi Mumbai", "modular kitchen Navi Mumbai"]
 updated: "2026-11-07"

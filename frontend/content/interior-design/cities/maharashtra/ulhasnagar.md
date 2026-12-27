@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Ulhasnagar: Renovating Long-Owned Homes"
+title: "2BHK Interior Design in Ulhasnagar: Renovating Older Homes"
 description: "Ulhasnagar interiors guide: Census data on ownership and room sizes, renovating while you live at home, rewiring and damp checks, and comparing quotes."
-h1: "Interior Design in Ulhasnagar: A Guide to Renovating Your Home"
+h1: "2BHK Interior Design in Ulhasnagar: A Guide to Renovating Your Home"
 primary_keyword: "interior design in Ulhasnagar"
 secondary_keywords: ["interior designers in Ulhasnagar", "home renovation Ulhasnagar", "1BHK interior Ulhasnagar", "modular kitchen Ulhasnagar"]
 updated: "2026-11-07"

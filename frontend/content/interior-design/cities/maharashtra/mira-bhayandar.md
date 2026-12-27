@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Mira-Bhayandar: Compact Homes, Damp Air"
+title: "2BHK Interior Design in Mira-Bhayandar: Compact, Damp Air"
 description: "Mira-Bhayandar interiors: Census data on two-room homes, choosing hardware and finishes for humid creek-side air, layout ideas and how to compare quotes."
-h1: "Interior Design in Mira-Bhayandar: A Guide for Two-Room Homes"
+h1: "2BHK Interior Design in Mira-Bhayandar: A Guide for Two-Room Homes"
 primary_keyword: "interior design in Mira Road"
 secondary_keywords: ["interior designers in Mira Bhayandar", "1BHK interior Mira Road", "2BHK interior Bhayandar", "modular kitchen Mira Road"]
 updated: "2026-11-07"

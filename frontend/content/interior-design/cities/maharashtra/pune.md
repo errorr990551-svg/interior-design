@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Pune: Costs, Climate and Planning Guide"
+title: "2BHK Interior Design in Pune: Costs, Climate and Planning"
 description: "Plan interiors in Pune with IMD climate data, H1 2026 housing trends, what drives costs, monsoon-ready materials and a checklist for hiring a designer."
-h1: "Interior Design in Pune: A Practical Guide for 2026"
+h1: "2BHK Interior Design in Pune: A Practical Guide for 2026"
 primary_keyword: "interior design in Pune"
 secondary_keywords: ["interior designers in Pune", "2BHK interior cost Pune", "modular kitchen Pune", "home interiors Pune"]
 updated: "2026-11-07"

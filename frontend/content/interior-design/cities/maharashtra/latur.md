@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Latur: September Rains and Mixed Homes"
+title: "2BHK Interior Design in Latur: September Rain, Mixed Homes"
 description: "Latur interiors guide: Census home sizes, IMD data from nearby Udgir on September rains and dry spring air, materials, storage and comparing quotes."
-h1: "Interior Design in Latur: Planning Around a Late Monsoon"
+h1: "2BHK Interior Design in Latur: Planning Around a Late Monsoon"
 primary_keyword: "interior design in Latur"
 secondary_keywords: ["interior designers in Latur", "2BHK interior Latur", "3BHK interior Latur", "modular kitchen Latur"]
 updated: "2026-11-07"

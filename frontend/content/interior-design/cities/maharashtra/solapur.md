@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Solapur: Compact Homes and Dry Summers"
+title: "2BHK Interior Design in Solapur: Compact Homes, Dry Summers"
 description: "Solapur interiors guide: Census data on compact homes, IMD figures on its dry heat and late monsoon, space-saving ideas and how to compare quotes."
-h1: "Interior Design in Solapur: Getting More From Compact Homes"
+h1: "2BHK Interior Design in Solapur: Getting More From Compact Homes"
 primary_keyword: "interior design in Solapur"
 secondary_keywords: ["interior designers in Solapur", "1BHK interior Solapur", "2BHK interior Solapur", "modular kitchen Solapur"]
 updated: "2026-11-07"

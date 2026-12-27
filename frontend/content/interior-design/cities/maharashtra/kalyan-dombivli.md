@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Kalyan-Dombivli: 1BHK Space and Budgets"
+title: "2BHK Interior Design in Kalyan-Dombivli: Space and Budget"
 description: "A practical Kalyan-Dombivli interiors guide: Census room data, making a 1BHK work for a family, monsoon-proof materials and sequencing a tight budget."
-h1: "Interior Design in Kalyan-Dombivli: Making Compact Homes Work"
+h1: "2BHK Interior Design in Kalyan-Dombivli: Making Compact Homes Work"
 primary_keyword: "interior design in Kalyan"
 secondary_keywords: ["interior designers in Dombivli", "1BHK interior Kalyan", "2BHK interior Dombivli", "modular kitchen Kalyan"]
 updated: "2026-11-07"

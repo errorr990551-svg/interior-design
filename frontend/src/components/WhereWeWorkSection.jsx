@@ -87,6 +87,14 @@ export default function WhereWeWorkSection({ onOpenConsultation, onNavigate }) {
                 ))}
               </div>
 
+              <a
+                href="/interior-design/karnataka/bengaluru/"
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold uppercase tracking-widest text-amber-300 hover:text-amber-200"
+              >
+                <span>2BHK interior cost in Bangalore</span>
+                <ArrowUpRight className="w-4 h-4 shrink-0" />
+              </a>
+
               <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <span className="text-xs text-neutral-400">Planning a home in another city?</span>
                 <button
