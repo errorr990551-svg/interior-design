@@ -103,7 +103,7 @@ Red flags include lump-sum quotes, large advances before drawings and pressure t
 
 ### How much does a 2BHK interior cost in Chennai?
 
-It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. Many buyers are in the INR 5 million to 10 million range{{f:chennai-kf-tickets}}, and in a humid city it usually pays to spend more on boards and hardware.
+It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. Many buyers are in the INR 5 million to 10 million range{{f:chennai-kf-tickets}}, and in a humid city it usually pays to spend more on boards and hardware. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which months suit interior work in Chennai?
 

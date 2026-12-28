@@ -135,7 +135,7 @@ If you are still weighing options, our guides to [how to compare interior design
 
 ### How much does a 2BHK interior cost in Pune?
 
-It depends mostly on how much fixed furniture you want and what it is made of, not on the city. A kitchen and two wardrobes in laminate is a very different budget from full-home joinery in veneer with a false ceiling in every room. Fix a per-room budget, then ask every designer to quote the same measured plan item by item, with board grades, finishes and hardware named, so the quotes can be compared.
+It depends mostly on how much fixed furniture you want and what it is made of, not on the city. A kitchen and two wardrobes in laminate is a very different budget from full-home joinery in veneer with a false ceiling in every room. Fix a per-room budget, then ask every designer to quote the same measured plan item by item, with board grades, finishes and hardware named, so the quotes can be compared. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Should I avoid interior work during Pune's monsoon?
 

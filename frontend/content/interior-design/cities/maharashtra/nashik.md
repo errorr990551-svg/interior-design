@@ -129,7 +129,7 @@ Two guides on our blog go further: [a realistic 2BHK interior timeline](/blog/2b
 
 ### How much does a 2BHK interior cost in Nashik?
 
-It depends on how much fixed furniture you need, the finishes and whether you add painting, false ceilings or civil work, far more than on the city. Set a per-room budget, decide which of the builder's fittings you will keep, and get itemised quotes drawn on your actual floor plan so they can be compared line by line.
+It depends on how much fixed furniture you need, the finishes and whether you add painting, false ceilings or civil work, far more than on the city. Set a per-room budget, decide which of the builder's fittings you will keep, and get itemised quotes drawn on your actual floor plan so they can be compared line by line. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which months suit interior work in Nashik?
 

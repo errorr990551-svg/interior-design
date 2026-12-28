@@ -190,6 +190,7 @@ footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340
 .feature ul{list-style:none;padding:0;margin:0}.feature .side-list a{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);transition:border-color .2s}.feature .side-list a:hover{border-color:var(--amber)}.feature .side-list img{width:100%;height:100%;min-height:130px;object-fit:cover;display:block}.feature .side-list .n{font:600 17px/1.3 Syne,sans-serif;display:block;padding-right:18px}.feature .side-list .k{display:block;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#b45309}
 .tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}@media(min-width:1000px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:560px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}.tiles a{position:relative;display:block;aspect-ratio:4/5;border-radius:20px;overflow:hidden;color:#fff;text-decoration:none}.tiles img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.tiles a:hover img{transform:scale(1.05)}.tiles span{position:absolute;inset:auto 0 0 0;padding:18px;font:700 18px/1.25 Syne,sans-serif;background:linear-gradient(transparent,rgba(0,0,0,.82))}
 .grid .rt{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none}.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.sec-head p{margin:0 0 24px;color:var(--muted);font-size:15px;max-width:560px}
+.fee{margin-top:56px}.fee ol{padding-left:22px}.fee li{margin:8px 0}.calc{background:#fafafa;border:1px solid #e5e5e5;border-radius:20px;padding:28px;margin:8px 0 40px}.calc label{display:block;font-weight:600;margin:0 0 8px}.calc input{font:inherit;font-size:20px;padding:10px 14px;border:1px solid #d4d4d4;border-radius:12px;width:180px}.calc .presets{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.calc .presets button{font:inherit;font-size:14px;border:1px solid #d4d4d4;background:#fff;border-radius:999px;padding:8px 14px;cursor:pointer}.calc .out{font-size:20px;margin:18px 0 6px}.calc .out b{font-size:28px}.calc .note{color:#525252;font-size:14px;margin:0 0 20px}.wa{position:fixed;right:20px;bottom:20px;z-index:45;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}body.has-mcta .wa{bottom:84px}
 @media (max-width:900px){.hgrid{grid-template-columns:1fr;gap:28px}.mosaic{height:260px}.feature{grid-template-columns:1fr}.feature .big a{min-height:340px}.mid-cta{flex-direction:column;align-items:flex-start}}
 @media (max-width:560px){.feature .side-list a{grid-template-columns:110px 1fr}.studio{flex-direction:column}.callout,.takeaways,.checklist,.palette{padding:20px}.steps li{padding-left:58px}.mosaic{height:200px}}
 @media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta{display:none}article{max-width:none}
@@ -217,7 +218,7 @@ function siteFooter() {
 <div class="cols">
 <div class="brand">${logo()}<p>Residential interior design studio based in Bengaluru, taking on projects in cities across India: mood boards, scaled 2D layouts and photorealistic 3D visualisation.</p>
 <a class="btn" href="${leadUrl()}">Book consultation ${ARROW}</a></div>
-<div><h2>Navigation</h2><ul>${NAV.map((n) => `<li><a href="${n.url}">${n.name}</a></li>`).join('')}<li><a href="mailto:hello@2bhkinteriors.in">hello@2bhkinteriors.in</a></li></ul></div>
+<div><h2>Navigation</h2><ul>${NAV.map((n) => `<li><a href="${n.url}">${n.name}</a></li>`).join('')}<li><a href="${CALC_URL}">Design fee calculator</a></li><li><a href="mailto:hello@2bhkinteriors.in">hello@2bhkinteriors.in</a></li></ul></div>
 ${list.length ? `<div><h2>City guides</h2><ul class="cities">${list.map((c) => `<li><a href="${c.url}">${esc(c.city)}</a></li>`).join('')}</ul></div>` : ''}
 </div>
 <div class="bottom"><span>© ${new Date().getFullYear()} ${esc(config.siteName)}. All rights reserved.</span><span>Exclusively residential design</span></div>
@@ -261,6 +262,7 @@ ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}
 ${body}
 ${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">Book a design consultation ${ARROW}</a>` : ''}
 ${siteFooter()}
+${waLink()}
 <script>try{var pb=document.querySelector('.progress span');if(pb){var u=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')'};addEventListener('scroll',u,{passive:true});u()}}catch(e){}try{if(matchMedia('(max-width:1060px)').matches)document.querySelectorAll('details.toc').forEach(function(d){d.removeAttribute('open')});document.querySelectorAll('.mnav .drawer a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})}catch(e){}</script>
 </body>
 </html>
@@ -302,6 +304,31 @@ const byPopulation = (a, b) => Number(b.population || 0) - Number(a.population |
 
 const author = config.author;
 const authorLine = `${esc(author.name)}${author.role ? `, ${esc(author.role)}` : ''}`;
+
+// --- Design fee (the studio's own published fee) --------------------------------
+// One place for the figure, so the city guides, the calculator and the site agree.
+const FEE = { min: 50, max: 70, ...(config.designFee || {}) };
+const CALC_URL = `${SECTION}/2bhk-interior-cost-calculator/`;
+const inr = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+const feeRange = (sqft) => `${inr(sqft * FEE.min)}–${inr(sqft * FEE.max).slice(1)}`;
+const FEE_EXAMPLES = [550, 650, 800];
+// Shown on every city guide, after the article body: what design costs, and how
+// online design works for a homeowner who is not in Bengaluru.
+function feeBox(c) {
+  const city = esc(c.city);
+  return `<section class="prose fee" aria-labelledby="fee-h"><h2 id="fee-h">What design costs for a 2BHK in ${city}</h2>
+<p>Our design fee is ${inr(FEE.min)}–${FEE.max} per sq ft of carpet area. Where your home falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. The same fee applies in ${city} as anywhere else, and you get a written, fixed quote after the first consultation.</p>
+<div class="table-wrap"><table><thead><tr><th>Carpet area</th><th>Design fee (mood board, 2D, 3D)</th></tr></thead><tbody>${FEE_EXAMPLES.map((a) => `<tr><td>${a} sq ft</td><td>${feeRange(a)}</td></tr>`).join('')}</tbody></table></div>
+<p>Carpentry, civil work and furnishing are priced separately by the contractor who builds from our drawings. Try the <a href="${CALC_URL}">design fee calculator</a> with your own carpet area.</p>
+<h3>How online design works from ${city}</h3>
+<ol><li><b>Video consultation.</b> We talk through your rooms, family and budget, and you share the builder's floor plan and a few photos.</li>
+<li><b>Measurements.</b> You or your contractor take the room sizes using our checklist, so the drawings match the site.</li>
+<li><b>Mood board, 2D layout and 3D renders.</b> You review each stage on screen and ask for changes before the next one starts.</li>
+<li><b>Handover package.</b> Scaled drawings and a material specification that any ${city} carpenter or contractor can quote and build from.</li></ol>
+</section>`;
+}
+const WA = String(config.whatsappNumber || '').replace(/\D/g, '');
+const waLink = () => (WA.length >= 10 ? `<a class="wa" href="https://wa.me/${WA}?text=${encodeURIComponent(config.whatsappMessage || "Hi 2BHK Interiors, I'd like to talk about designing my home.")}" target="_blank" rel="noopener" aria-label="Chat with 2BHK Interiors on WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg></a>` : '');
 
 // --- City pages ---------------------------------------------------------------
 for (const c of built) {
@@ -350,6 +377,7 @@ ${disclosure ? `<p class="byline">${esc(disclosure)}</p>` : ''}
 <div class="prose">
 ${prose}
 </div>
+${feeBox(c)}
 ${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || `Planning interiors in ${c.city}?`)}</h2>
 <p>${esc(m.cta_text || `Tell us about your home and we will get back to you to talk through your floor plan, budget and timeline.`)}</p>
 <a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
@@ -543,10 +571,44 @@ if (posts.length) {
   }));
 }
 
+// --- Design fee calculator -------------------------------------------------------
+// A small static tool: carpet area in, the studio's design fee range out. It only
+// uses the published fee, so it never guesses execution costs.
+{
+  const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Interior Design', url: `${SECTION}/` }, { name: 'Design fee calculator', url: CALC_URL }]);
+  const faqs = [
+    ['How is the design fee worked out?', `It is ${inr(FEE.min)}–${FEE.max} per sq ft of carpet area. Where your home falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. You get a written, fixed quote after the first consultation.`],
+    ['Does the fee include carpentry, furniture or civil work?', 'No. The fee covers the design stages you book (mood board, 2D layout and 3D renders) and the handover drawings. Execution is priced separately by the contractor who builds from them, so you can compare contractor quotes on the same drawings.'],
+    ['Where do I find my carpet area?', "Your builder's sale agreement and the project's RERA registration state the carpet area of the flat. It is the usable floor area inside the walls, so it is smaller than the built-up or super built-up area in most brochures."],
+    ['Can you design my home if I am not in Bengaluru?', 'Yes. Design is done online: a video consultation, room measurements taken with our checklist, then the mood board, 2D layout and 3D renders reviewed on screen. The handover package lets a local carpenter or contractor quote and build.'],
+    ['Can I book only one room or one stage?', 'Yes. Each service can be booked on its own and the fee is worked out room by room. A mood board alone is the quickest way to settle on a style, and you can add 2D and 3D later.'],
+  ];
+  const jsonld = [bc.ld, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
+  const presets = [['1BHK', 450], ['2BHK', 650], ['3BHK', 950]];
+  write(CALC_URL, layout({
+    url: CALC_URL, status: 'published', ogType: 'website', current: `${SECTION}/`, mobileCta: !!leadUrl(),
+    title: `2BHK Interior Design Fee Calculator | ${config.siteName}`,
+    description: `Work out the design fee for your flat from its carpet area: ${inr(FEE.min)}–${FEE.max} per sq ft for mood board, 2D layout and 3D renders, anywhere in India.`,
+    image: photoFor({ a: { photo: 'p07-1' } }),
+    jsonld,
+    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">Calculator</span><h1>Interior design fee calculator</h1><p class="lede">Enter your flat's carpet area to see what 2BHK Interiors charges for design. The fee is the same in every city, because the design work is done online.</p></div></section>
+<div class="in hub"><section class="calc" aria-labelledby="calc-h"><h2 id="calc-h">Your design fee</h2>
+<form id="feecalc" onsubmit="return false"><label for="area">Carpet area (sq ft)</label><input id="area" name="area" type="number" inputmode="numeric" min="100" max="10000" step="10" value="650">
+<div class="presets" role="group" aria-label="Example sizes">${presets.map(([n, a]) => `<button type="button" data-a="${a}">${n} · ${a} sq ft</button>`).join('')}</div>
+<p class="out" aria-live="polite">Design fee: <b id="fee">${feeRange(650)}</b></p>
+<p class="note">Example sizes only. Your exact figure comes in a written, fixed quote after the first consultation. Execution (carpentry, civil work and furnishing) is priced separately by your contractor.</p>
+${leadUrl() ? `<a class="btn" id="calc-cta" href="${leadUrl()}">Get my fixed quote ${ARROW}</a>` : ''}</form></section>
+<section class="prose" aria-labelledby="calc-faq-h"><h2 id="calc-faq-h">Frequently asked questions</h2>${faqs.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}
+<p>Planning in a particular city? Read our <a href="${SECTION}/">city-by-city interior design guides</a>.</p></section></div></main>
+<script>(function(){var f=document.getElementById('feecalc');if(!f)return;var a=document.getElementById('area'),o=document.getElementById('fee'),mn=${FEE.min},mx=${FEE.max};function r(n){return Math.round(n).toLocaleString('en-IN')}function u(){var v=Math.max(0,Number(a.value)||0);o.textContent=v?'₹'+r(v*mn)+'–'+r(v*mx):'enter an area'}a.addEventListener('input',u);f.querySelectorAll('[data-a]').forEach(function(b){b.addEventListener('click',function(){a.value=b.getAttribute('data-a');u()})});var c=document.getElementById('calc-cta');if(c)c.addEventListener('click',function(){try{window.gtag&&gtag('event','calculator_quote_click',{carpet_area:Number(a.value)||0})}catch(e){}});u()})();</script>`,
+  }));
+}
+
 // --- Sitemap + robots -------------------------------------------------------------
 const pages = [
   ...(states.length ? [{ url: `${SECTION}/`, lastmod: today() }] : []),
   ...states.map((s) => ({ url: s.url, lastmod: today() })),
+  { url: CALC_URL, lastmod: today() },
   ...built.map((c) => ({ url: c.url, lastmod: loadCityPage(c).meta.updated || today(), status: c.status })),
   ...(posts.length ? [{ url: `${BLOG}/`, lastmod: posts.map((p) => String(p.meta.updated || p.meta.published)).sort().pop() }] : []),
   ...posts.map((p) => ({ url: p.url, lastmod: String(p.meta.updated || p.meta.published || today()), status: p.status })),
@@ -576,6 +638,7 @@ const allPages = [
   ...built.map((c) => ({ url: c.url, title: loadCityPage(c).meta.title, type: 'city', state: c.state, lat: c.lat, lon: c.lon })),
   ...states.map((s) => ({ url: s.url, title: s.name, type: 'state-hub', state: s.name })),
   ...(states.length ? [{ url: `${SECTION}/`, title: 'National hub', type: 'national-hub' }] : []),
+  { url: CALC_URL, title: 'Design fee calculator', type: 'tool' },
   ...(posts.length ? [{ url: `${BLOG}/`, title: 'Blog index', type: 'blog-index' }] : []),
   ...posts.map((p) => ({ url: p.url, title: p.meta.title, type: 'post', category: p.meta.category })),
 ];

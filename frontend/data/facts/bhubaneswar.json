@@ -1,0 +1,127 @@
+{
+ "city": "Bhubaneswar",
+ "checked": "2026-12-28",
+ "facts": [
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-rain",
+   "claim": "Bhubaneswar averages 1,657.8 mm of rain a year over 73.0 rainy days (1991–2020 normals, airport station).",
+   "quote": "Climate data for Bhubaneswar (Biju Patnaik International Airport) 1991–2020 ... Average rainfall mm ... Year 1,657.8 (65.27) | Average rainy days ... Year 73.0"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-monsoon",
+   "claim": "June to September bring 208.5, 359.7, 374.6 and 281.7 mm, 1,224.5 mm in total, about 74% of the year's rain.",
+   "quote": "Average rainfall mm: Jun 208.5 (8.21) | Jul 359.7 (14.16) | Aug 374.6 (14.75) | Sep 281.7 (11.09) | Year 1,657.8"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-october",
+   "claim": "October still averages 201.2 mm of rain over 7.9 rainy days in Bhubaneswar.",
+   "quote": "Average rainfall mm: Oct 201.2 (7.92) | Average rainy days: Oct 7.9"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-wettest",
+   "claim": "August is Bhubaneswar's wettest month, with 374.6 mm of rain over 15.6 rainy days.",
+   "quote": "Average rainfall mm: Aug 374.6 (14.75) | Average rainy days: Aug 15.6"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-heat",
+   "claim": "April and May both average a daily maximum of 37.7 °C in Bhubaneswar.",
+   "quote": "Mean daily maximum °C: Apr 37.7 (99.9) | May 37.7 (99.9)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-humidity",
+   "claim": "Evening relative humidity averages 86% in August and does not fall below 52% in any month.",
+   "quote": "Average relative humidity (%) (at 17:30 IST): Jan 55 | Feb 52 | Mar 58 ... Aug 86 ... Dec 60"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "bhubaneswar-planned",
+   "claim": "The modern city of Bhubaneswar was designed by the German architect Otto Königsberger in 1946.",
+   "quote": "The modern city was designed by the German architect, Otto Königsberger, in 1946."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "bhubaneswar-cyclone",
+   "claim": "The 1999 Odisha cyclone caused major damage to the city's buildings, and UNDP reports a very high damage risk from winds and cyclones.",
+   "quote": "The 1999 Odisha cyclone caused major damage to buildings ... The United Nations Development Programme reports that there is \"very high damage risk\" from winds and cyclones."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "bhubaneswar-localities",
+   "claim": "Saheed Nagar, Nayapalli, Jayadev Vihar and Chandrasekharpur are among the localities the article names in the planned city and its added areas.",
+   "quote": "Saheed Nagar, Satya Nagar, Nayapalli, Jayadev Vihar, Chandrasekharpur, Sailashree Vihar, and Niladri Vihar"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "bhubaneswar-census",
+   "claim": "The city of Bhubaneswar had 840,834 residents in the 2011 Census.",
+   "quote": "(i) Bhubaneswar M.Corp. ... 2011 ... 840834"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Bhubaneswar",
+   "source_title": "Bhubaneswar: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "bhubaneswar-imd-dry",
+   "claim": "From November to March Bhubaneswar averages 90.0 mm of rain in total (30.3, 4.9, 13.1, 21.1 and 20.6 mm).",
+   "quote": "Average rainfall mm: Nov 30.3 (1.19) | Dec 4.9 (0.19) | Jan 13.1 (0.52) | Feb 21.1 (0.83) | Mar 20.6 (0.81)"
+  }
+ ]
+}

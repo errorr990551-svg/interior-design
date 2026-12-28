@@ -105,7 +105,7 @@ Watch out for lump-sum quotes, large advances before drawings and same-day disco
 
 ### How much does a 2BHK interior cost in Ahmedabad?
 
-It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. Most new homes are in the INR 5 million to 10 million range{{f:ahmedabad-kf-tickets}}, and many owners in that bracket choose durable mid-range finishes.
+It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. Most new homes are in the INR 5 million to 10 million range{{f:ahmedabad-kf-tickets}}, and many owners in that bracket choose durable mid-range finishes. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which wood finishes suit Ahmedabad's dry heat?
 

@@ -104,7 +104,7 @@ Our comparison of [modular and carpenter-made furniture](/blog/modular-vs-carpen
 
 ### How much does a 2BHK interior cost in Chandigarh?
 
-It depends on scope, board grade, shutter finish, hardware and the condition of your home. An itemised quote drawn on a measured plan is the only fair way to compare. Older houses usually need more repair work, which adds to the total.
+It depends on scope, board grade, shutter finish, hardware and the condition of your home. An itemised quote drawn on a measured plan is the only fair way to compare. Older houses usually need more repair work, which adds to the total. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### How cold does Chandigarh get in winter?
 

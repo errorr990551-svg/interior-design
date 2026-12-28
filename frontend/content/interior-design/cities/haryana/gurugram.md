@@ -105,7 +105,7 @@ Walk away from quotes that give only a lump sum per room, ask for most of the mo
 
 ### How much does a 2BHK interior cost in Gurugram?
 
-It depends on scope, board grade, shutter finish and hardware far more than on the city. The only reliable figure is an itemised quote drawn on your measured flat. Gurugram's property prices have been rising{{f:gurugram-kf-price}}, but your interior budget is set by the choices you make.
+It depends on scope, board grade, shutter finish and hardware far more than on the city. The only reliable figure is an itemised quote drawn on your measured flat. Gurugram's property prices have been rising{{f:gurugram-kf-price}}, but your interior budget is set by the choices you make. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Should I wait for the monsoon to pass before starting work?
 

@@ -103,7 +103,7 @@ Walk away from a lump-sum price with no breakdown, a request for most of the mon
 
 ### How much does a 2BHK interior cost in Bhopal?
 
-It depends on scope, board grade, finishes, hardware and any repairs. Compare itemised quotes on the same measured plan.
+It depends on scope, board grade, finishes, hardware and any repairs. Compare itemised quotes on the same measured plan. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which plywood is right for Bhopal's monsoon?
 

@@ -105,7 +105,7 @@ Be wary of lump-sum quotes, large advances before drawings and same-day discount
 
 ### How much does a 2BHK interior cost in Hyderabad?
 
-It depends on scope, board grade, shutter finish and hardware, so ask for an itemised quote on your measured plan. With a large share of buyers in the INR 10 million to 20 million range{{f:hyderabad-kf-tickets}}, many choose mid-range finishes that last.
+It depends on scope, board grade, shutter finish and hardware, so ask for an itemised quote on your measured plan. With a large share of buyers in the INR 10 million to 20 million range{{f:hyderabad-kf-tickets}}, many choose mid-range finishes that last. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### When should I schedule interior work in Hyderabad?
 

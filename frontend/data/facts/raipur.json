@@ -1,0 +1,116 @@
+{
+ "city": "Raipur",
+ "checked": "2026-12-28",
+ "facts": [
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-rain",
+   "claim": "Raipur averages 1,290.3 mm of rain a year over 58.6 rainy days (1991–2020 normals).",
+   "quote": "Average rainfall mm ... Year 1,290.3 (50.80) | Average rainy days ... Year 58.6"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-monsoon",
+   "claim": "June to September bring 197.8, 377.4, 334.2 and 235.5 mm, 1,144.9 mm in total, about 89% of the year's rain.",
+   "quote": "Average rainfall mm: Jun 197.8 (7.79) | Jul 377.4 (14.86) | Aug 334.2 (13.16) | Sep 235.5 (9.27) | Year 1,290.3"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-wettest",
+   "claim": "July is Raipur's wettest month, with 377.4 mm of rain over 14.4 rainy days.",
+   "quote": "Average rainfall mm: Jul 377.4 (14.86) | Average rainy days: Jul 14.4"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-heat",
+   "claim": "May is Raipur's hottest month, with an average daily maximum of 41.8 °C.",
+   "quote": "Mean daily maximum °C: May 41.8 (107.4)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-dry",
+   "claim": "From November to May Raipur averages 98.5 mm of rain in total over seven months (8.2, 6.9, 14.4, 16.3, 13.2, 15.7 and 23.8 mm).",
+   "quote": "Average rainfall mm: Nov 8.2 | Dec 6.9 | Jan 14.4 | Feb 16.3 | Mar 13.2 | Apr 15.7 | May 23.8"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-humidity",
+   "claim": "Evening relative humidity averages 24% in April and 79% in August.",
+   "quote": "Average relative humidity (%) (at 17:30 IST): Apr 24 | Aug 79"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "raipur-imd-winter",
+   "claim": "December nights in Raipur average 13.8 °C.",
+   "quote": "Mean daily minimum °C: Dec 13.8 (56.8)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "raipur-capital",
+   "claim": "Raipur is the capital of Chhattisgarh, which was formed out of Madhya Pradesh on 1 November 2000.",
+   "quote": "is the capital city of the Indian state of Chhattisgarh ... It was a part of Madhya Pradesh before the state of Chhattisgarh was formed on 1 November 2000."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Raipur",
+   "source_title": "Raipur (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "raipur-naya-raipur",
+   "claim": "The article refers to Naya Raipur as Chhattisgarh's new capital city.",
+   "quote": "Chhattisgarh's new capital city Naya Raipur"
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "raipur-census",
+   "claim": "The city of Raipur had 1,010,433 residents in the 2011 Census.",
+   "quote": "(i) Raipur $# ... 2011 ... 1010433"
+  }
+ ]
+}

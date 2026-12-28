@@ -103,7 +103,7 @@ Red flags are lump-sum quotes per room, large advances before drawings and a dis
 
 ### How much does a 2BHK interior cost in Bengaluru?
 
-It depends on scope, board grade, shutter finish, hardware and how much loose furniture you add. An itemised quote on your measured plan is the only fair basis. With many launches in the INR 10 million to 20 million range{{f:bengaluru-kf-tickets}}, buyers tend to expect durable mid-range finishes rather than the lowest-grade board.
+It depends on scope, board grade, shutter finish, hardware and how much loose furniture you add. An itemised quote on your measured plan is the only fair basis. With many launches in the INR 10 million to 20 million range{{f:bengaluru-kf-tickets}}, buyers tend to expect durable mid-range finishes rather than the lowest-grade board. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which months suit interior work in Bengaluru?
 
