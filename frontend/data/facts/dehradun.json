@@ -1,0 +1,127 @@
+{
+ "city": "Dehradun",
+ "checked": "2026-12-28",
+ "facts": [
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-rain",
+   "claim": "Dehradun averages 2,161.5 mm of rain a year over 84.1 rainy days (1991–2020 normals).",
+   "quote": "Average rainfall mm ... Year 2,161.5 (85.10) | Average rainy days ... Year 84.1"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-monsoon",
+   "claim": "June to September bring 231.1, 621.6, 714.9 and 305.9 mm, 1,873.5 mm in total, about 87% of the year's rain.",
+   "quote": "Average rainfall mm: Jun 231.1 (9.10) | Jul 621.6 (24.47) | Aug 714.9 (28.15) | Sep 305.9 (12.04) | Year 2,161.5"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-wettest",
+   "claim": "August is Dehradun's wettest month, with 714.9 mm of rain over 21.6 rainy days; July has 621.6 mm over 20.5 days.",
+   "quote": "Average rainfall mm: Jul 621.6 | Aug 714.9 | Average rainy days: Jul 20.5 | Aug 21.6"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-winter-rain",
+   "claim": "January and February bring 43.5 mm and 57.9 mm of rain in Dehradun, 101.4 mm between them.",
+   "quote": "Average rainfall mm: Jan 43.5 (1.71) | Feb 57.9 (2.28)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-winter",
+   "claim": "January nights in Dehradun average 6.6 °C.",
+   "quote": "Mean daily minimum °C: Jan 6.6 (43.9)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-heat",
+   "claim": "May is Dehradun's hottest month, with an average daily maximum of 35.3 °C.",
+   "quote": "Mean daily maximum °C: May 35.3 (95.5)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "dehradun-imd-humidity",
+   "claim": "Evening relative humidity averages 83% in August and 35% in April.",
+   "quote": "Average relative humidity (%) (at 17:30 IST): Apr 35 | Aug 83"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "dehradun-valley",
+   "claim": "Dehradun lies in the Doon Valley in the Himalayan foothills, with its centre at about 435–450 m above sea level.",
+   "quote": "Dehradun is located in the Doon Valley, a valley in the foothills of the Himalayas in northern Uttarakhand. ... The central part of Dehradun lies at an elevation of approximately 435–450 metres above sea level."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "dehradun-capital",
+   "claim": "Dehradun is the capital and most populous city of Uttarakhand.",
+   "quote": "Dehradun is the capital and most populous city of the Indian state of Uttarakhand."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Dehradun",
+   "source_title": "Dehradun (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "dehradun-roads",
+   "claim": "Rajpur Road, Chakrata Road, Saharanpur Road and Haridwar Road are named as the city's major roads.",
+   "quote": "Major roads within the city include Rajpur Road, Chakrata Road, Saharanpur Road and Haridwar Road."
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "dehradun-census",
+   "claim": "The city of Dehradun had 569,578 residents in the 2011 Census.",
+   "quote": "(i) Dehradun $ ... 2011 ... 569578"
+  }
+ ]
+}

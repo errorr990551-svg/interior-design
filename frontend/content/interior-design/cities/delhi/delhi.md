@@ -106,7 +106,7 @@ Red flags include a large advance before drawings, a quote with only room totals
 
 ### How much does a 2BHK interior cost in Delhi?
 
-It depends on scope, board grade, shutter finish, hardware and the condition of the flat, so a fair number only comes from an itemised quote on a measured plan. Prices in Delhi have been rising{{f:delhi-kf-price}}, and many homes now sit in a higher price bracket{{f:delhi-kf-segment}}, which tends to raise expectations for finishes as well.
+It depends on scope, board grade, shutter finish, hardware and the condition of the flat, so a fair number only comes from an itemised quote on a measured plan. Prices in Delhi have been rising{{f:delhi-kf-price}}, and many homes now sit in a higher price bracket{{f:delhi-kf-segment}}, which tends to raise expectations for finishes as well. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which season suits interior work in Delhi?
 

@@ -12,5 +12,13 @@
   "reviewer": null,
   "disclosure": "",
   "_readme_ga4Id": "Google Analytics 4 measurement ID (G-XXXXXXXXXX) from analytics.google.com > Admin > Data streams. null = no analytics loaded on any page.",
-  "ga4Id": null
+  "ga4Id": null,
+  "_readme_whatsapp": "WhatsApp number for the chat button on every page: country code + number, digits only (e.g. 919876543210). Empty = no button.",
+  "whatsappNumber": "",
+  "whatsappMessage": "Hi 2BHK Interiors, I'd like to talk about designing my home.",
+  "_readme_designFee": "The studio's published design fee per sq ft of carpet area. Used by the city guides' fee section and the fee calculator.",
+  "designFee": {
+    "min": 50,
+    "max": 70
+  }
 }

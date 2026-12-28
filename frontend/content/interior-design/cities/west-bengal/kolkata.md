@@ -103,7 +103,7 @@ Our list of [questions to ask an interior designer](/blog/questions-to-ask-an-in
 
 ### How much does a 2BHK interior cost in Kolkata?
 
-It depends on scope, board grade, shutter finish, hardware and the condition of the flat. An itemised quote on your measured plan is the only fair basis. Many buyers are in the INR 5 million to 10 million bracket{{f:kolkata-kf-tickets}}, where durable mid-range finishes are the usual choice.
+It depends on scope, board grade, shutter finish, hardware and the condition of the flat. An itemised quote on your measured plan is the only fair basis. Many buyers are in the INR 5 million to 10 million bracket{{f:kolkata-kf-tickets}}, where durable mid-range finishes are the usual choice. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which materials suit Kolkata's humidity?
 

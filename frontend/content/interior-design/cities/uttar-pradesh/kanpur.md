@@ -102,7 +102,7 @@ Walk away from a quote that skips the repair stage in an older home, asks for mo
 
 ### How much does a 2BHK interior cost in Kanpur?
 
-It depends on the scope, the materials and, in older homes, the repairs needed first. Get an itemised quote on a measured plan, with repairs priced as separate lines.
+It depends on the scope, the materials and, in older homes, the repairs needed first. Get an itemised quote on a measured plan, with repairs priced as separate lines. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Should I repair an old Kanpur flat before interiors?
 

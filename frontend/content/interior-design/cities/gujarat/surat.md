@@ -104,7 +104,7 @@ Red flags include lump-sum quotes, large advances before drawings and verbal pro
 
 ### How much does a 2BHK interior cost in Surat?
 
-It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. In a humid city, spending more on boards and fittings usually saves money on repairs later.
+It depends on scope, board grade, shutter finish and hardware, so get an itemised quote on your measured plan. In a humid city, spending more on boards and fittings usually saves money on repairs later. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### When should I schedule interior work in Surat?
 

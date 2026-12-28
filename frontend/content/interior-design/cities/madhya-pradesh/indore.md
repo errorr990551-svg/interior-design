@@ -102,7 +102,7 @@ Treat a lump-sum quote, a large advance before any drawing, or a one-day-only di
 
 ### How much does a 2BHK interior cost in Indore?
 
-It depends on scope, board grade, finish and hardware. Ask for an itemised quote on a measured plan to compare offers fairly.
+It depends on scope, board grade, finish and hardware. Ask for an itemised quote on a measured plan to compare offers fairly. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Is solid wood a good choice in Indore?
 

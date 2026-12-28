@@ -6,6 +6,7 @@ import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
 import PortfolioPage from './pages/PortfolioPage';
 import ConsultationModal from './components/ConsultationModal';
+import WhatsAppButton from './components/WhatsAppButton';
 import { track } from './lib/tracking';
 import ProjectModal from './components/ProjectModal';
 import NotFoundPage from './pages/NotFoundPage';
@@ -199,6 +200,7 @@ export default function App({ initialPath }) {
       </main>
 
       {/* 3. Global Footer */}
+      <WhatsAppButton />
       <Footer
         onNavigate={handleNavigate}
         onOpenConsultation={handleOpenConsultation}

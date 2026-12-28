@@ -103,7 +103,7 @@ Be careful with quotes that do not name board grades, very low prices that rely 
 
 ### How much does a 2BHK interior cost in Kochi?
 
-It depends on scope, board grade, finishes, hardware and any waterproofing. Compare itemised quotes on the same measured plan.
+It depends on scope, board grade, finishes, hardware and any waterproofing. Compare itemised quotes on the same measured plan. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which plywood suits a Kochi home?
 

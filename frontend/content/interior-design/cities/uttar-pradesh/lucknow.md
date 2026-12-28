@@ -104,7 +104,7 @@ Be wary of lump-sum quotes, large advances before drawings and same-day discount
 
 ### How much does a 2BHK interior cost in Lucknow?
 
-It depends on scope, board grade, shutter finish, hardware and the condition of the home. An itemised quote on a measured plan is the only fair basis for comparison.
+It depends on scope, board grade, shutter finish, hardware and the condition of the home. An itemised quote on a measured plan is the only fair basis for comparison. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Which months suit interior work in Lucknow?
 

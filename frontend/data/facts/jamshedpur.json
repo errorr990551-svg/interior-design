@@ -1,0 +1,127 @@
+{
+ "city": "Jamshedpur",
+ "checked": "2026-12-28",
+ "facts": [
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-rain",
+   "claim": "Jamshedpur averages 1,210.5 mm of rain a year over 61.1 rainy days (1991–2020 normals).",
+   "quote": "Average rainfall mm ... Year 1,210.5 (47.66) | Average rainy days ... Year 61.1"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-monsoon",
+   "claim": "June to September bring 191.1, 283.3, 271.8 and 203.8 mm, 950.0 mm in total, about 79% of the year's rain.",
+   "quote": "Average rainfall mm: Jun 191.1 (7.52) | Jul 283.3 (11.15) | Aug 271.8 (10.70) | Sep 203.8 (8.02) | Year 1,210.5"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-wettest",
+   "claim": "July is Jamshedpur's wettest month, with 283.3 mm of rain over 13.5 rainy days.",
+   "quote": "Average rainfall mm: Jul 283.3 (11.15) | Average rainy days: Jul 13.5"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-heat",
+   "claim": "April is Jamshedpur's hottest month, with an average daily maximum of 39.2 °C, and May averages 38.6 °C.",
+   "quote": "Mean daily maximum °C: Apr 39.2 (102.6) | May 38.6 (101.5)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-winter",
+   "claim": "January nights in Jamshedpur average 10.5 °C.",
+   "quote": "Mean daily minimum °C: Jan 10.5 (50.9)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-humidity",
+   "claim": "Evening relative humidity averages 80% in August and 32% in March and April.",
+   "quote": "Average relative humidity (%) (at 17:30 IST): Mar 32 | Apr 32 | Aug 80"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur: Climate (Wikipedia article; climate table sourced to the India Meteorological Department, 1991–2020 normals)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "IMD climate normals via Wikipedia",
+   "id": "jamshedpur-imd-dry",
+   "claim": "From November to February Jamshedpur averages 43.2 mm of rain in total (13.1, 6.2, 11.5 and 12.4 mm).",
+   "quote": "Average rainfall mm: Nov 13.1 (0.52) | Dec 6.2 (0.24) | Jan 11.5 (0.45) | Feb 12.4 (0.49)"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "jamshedpur-planned",
+   "claim": "Jamshedpur is described as India's first planned industrial city.",
+   "quote": "India's first planned industrial city, Jamshedpur was envisioned by an Indian, planned by an American"
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "jamshedpur-company",
+   "claim": "Jamshedpur's basic civic facilities are run by a private company.",
+   "quote": "Jamshedpur is the only city in the country whose basic facilities are taken care of by a private company."
+  },
+  {
+   "source_url": "https://en.wikipedia.org/wiki/Jamshedpur",
+   "source_title": "Jamshedpur (Wikipedia article)",
+   "publisher": "Wikipedia",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Wikipedia",
+   "id": "jamshedpur-localities",
+   "claim": "Birsanagar, Kadma and Bagbera are named as residential and commercial hubs.",
+   "quote": "Birsanagar, Kadma and Bagbera consists of residential and commercial hubs."
+  },
+  {
+   "source_url": "https://censusindia.gov.in/nada/index.php/catalog/42876/download/46544/CLASS_I.xlsx",
+   "source_title": "Census 2011 Table A-4: Towns and Urban Agglomerations by population size class",
+   "publisher": "Census of India",
+   "date_accessed": "2026-12-28",
+   "city_specific": true,
+   "source_type": "Census of India",
+   "id": "jamshedpur-census",
+   "claim": "The city of Jamshedpur had 631,364 residents in the 2011 Census.",
+   "quote": "(i) Jamshedpur ... 2011 ... 631364"
+  }
+ ]
+}

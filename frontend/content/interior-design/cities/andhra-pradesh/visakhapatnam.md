@@ -103,7 +103,7 @@ Be wary of quotes that do not name hardware, large advances before drawings, and
 
 ### How much does a 2BHK interior cost in Visakhapatnam?
 
-It depends on scope, board, finishes and hardware. Corrosion-resistant fittings add to the cost but last longer by the sea. Compare itemised quotes on a measured plan.
+It depends on scope, board, finishes and hardware. Corrosion-resistant fittings add to the cost but last longer by the sea. Compare itemised quotes on a measured plan. Design is a separate, smaller line: our fee is ₹50–70 per sq ft of carpet area, so a 2BHK with 650 sq ft of carpet area works out to roughly ₹32,500–45,500.
 
 ### Why does hardware rust in coastal homes?
 
