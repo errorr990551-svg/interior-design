@@ -3,6 +3,7 @@ import FAQSection from '../components/FAQSection';
 import CTASection from '../components/CTASection';
 import PageLink from '../components/PageLink';
 import { SERVICE_PAGES, FEE_BASIS, FEE_NOTE } from '../content/services';
+import Img from '../components/Img';
 
 export default function ServiceDetailPage({ service, onOpenConsultation, onNavigate }) {
   const others = SERVICE_PAGES.filter((s) => s.slug !== service.slug);
@@ -36,7 +37,7 @@ export default function ServiceDetailPage({ service, onOpenConsultation, onNavig
             </button>
           </div>
           <figure className="lg:col-span-5 rounded-3xl overflow-hidden border border-white/15 bg-[#141414] p-3">
-            <img
+            <Img
               fetchpriority="high"
               src={service.image.src}
               width={service.image.width}

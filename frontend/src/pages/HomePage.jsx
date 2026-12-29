@@ -11,6 +11,7 @@ import WhereWeWorkSection from '../components/WhereWeWorkSection';
 import FollowAlongSection from '../components/FollowAlongSection';
 import CTASection from '../components/CTASection';
 import CompactHomeSection from '../components/CompactHomeSection';
+import GuidesSection from '../components/GuidesSection';
 import { homeFaqs } from '../content/faqs';
 
 export default function HomePage({
@@ -54,6 +55,9 @@ export default function HomePage({
 
       {/* Planning advice for compact apartments */}
       <CompactHomeSection />
+
+      {/* Links into the planning guides */}
+      <GuidesSection />
 
       {/* 6. Client Testimonials */}
       <Testimonials />

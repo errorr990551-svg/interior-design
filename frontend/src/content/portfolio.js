@@ -1,4 +1,4 @@
-// Rooms from the studio's portfolio deck (public/pptt.pdf). Every image is a 3D visualisation
+// Rooms from the studio's portfolio deck (public/2bhk-interiors-portfolio.pdf). Every image is a 3D visualisation
 // extracted from that deck, and every description only states what can be seen in the renders.
 const img = (file, w, h, alt) => ({ src: `/images/portfolio/${file}`, width: w, height: h, alt });
 

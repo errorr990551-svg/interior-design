@@ -243,6 +243,11 @@ export default function ConsultationModal({ isOpen, onClose }) {
                 <input id="consult-website" name="website" type="text" tabIndex={-1} autoComplete="off" value={formData.website} onChange={(e) => set('website')(e.target.value)} />
               </div>
 
+              <p className="text-xs text-neutral-500">
+                We use your details only to reply about your home. See our{' '}
+                <a href="/privacy/" target="_blank" rel="noopener" className="underline hover:text-neutral-300">privacy policy</a>.
+              </p>
+
               <div className="pt-2 flex items-center justify-end gap-4">
                 <button
                   type="button"

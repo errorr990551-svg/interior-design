@@ -206,9 +206,9 @@ export const SERVICE_PAGES = [
     path: '/services/online-interior-design/',
     name: 'Online Interior Design',
     serviceName: 'Online Interior Design',
-    title: 'Online Interior Design for Homes Across India | 2BHK Interiors',
+    title: 'Online Interior Design Across India | 2BHK Interiors',
     description:
-      'Design your home with our Bangalore studio from any city: consultation, mood board, 2D layout and 3D renders over video calls, then a package for your local contractor.',
+      'Design your home with our Bangalore studio from any city: mood board, 2D layout and 3D renders over video calls, then handover drawings for your contractor.',
     schemaDescription: 'Consultation, mood boards, 2D layouts and 3D renders delivered over video calls, with an execution-ready package for a local contractor.',
     eyebrow: 'From anywhere in India',
     h1: 'Online Interior Design, Anywhere in India',

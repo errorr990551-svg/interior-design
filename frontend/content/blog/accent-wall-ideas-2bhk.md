@@ -92,7 +92,7 @@ Herringbone, slats, stone-look panels, textured paint. Prioritise durability and
 
 **Dining area**
 
-Mirrors, moulding, wallpaper, a gallery wall. Prioritise reflection and personality.
+Mirrors, moulding, wallpaper, a gallery wall. Prioritise reflection and personality. More in our [dining area design guide](/blog/dining-area-design-2bhk/).
 :::
 
 ## Lighting and wiring

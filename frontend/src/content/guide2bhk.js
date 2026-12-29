@@ -6,9 +6,9 @@ export const GUIDE_2BHK = {
   page: 'guide-2bhk',
   path: '/2bhk-interior-design/',
   name: '2BHK Interior Design Guide',
-  title: '2BHK Interior Design: A Room-by-Room Planning Guide | 2BHK Interiors',
+  title: '2BHK Interior Design: Room-by-Room Guide | 2BHK Interiors',
   description:
-    'How to plan a 2BHK flat before carpentry starts: carpet area, what each room must do, storage, switch points, kitchen clearances and the order of design decisions.',
+    'How to plan a 2BHK flat before carpentry starts: carpet area, what each room must do, storage, switch points, kitchen clearances and the order of decisions.',
   published: '2026-12-03',
   modified: '2026-12-04',
   h1: '2BHK Interior Design: A Planning Guide',

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { TESTIMONIALS } from '../site';
+import Img from './Img';
 
 export default function Testimonials() {
   const [activeTestimonial, setActiveTestimonial] = useState(0);
@@ -22,7 +23,7 @@ export default function Testimonials() {
     <section className="relative bg-neutral-950 text-white py-28 lg:py-36 overflow-hidden border-t border-white/10">
       {/* Dark warm wood texture background overlay */}
       <div className="absolute inset-0 z-0">
-        <img
+        <Img
           src="/images/process-desk.jpg"
           alt=""
           loading="lazy"

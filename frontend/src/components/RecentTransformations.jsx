@@ -1,5 +1,6 @@
 import { ArrowUpRight, Download, FileText, Eye, Sparkles } from 'lucide-react';
 import { PORTFOLIO_ROOMS } from '../content/portfolio';
+import Img from './Img';
 
 export default function RecentTransformations({ onSelectProject, onViewAll }) {
   const portfolioPdfItem = {
@@ -11,7 +12,7 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
     image: '/images/portfolio/p15-2.jpg',
     pdfUrl: '/2bhk-interiors-portfolio.pdf',
     isPdf: true,
-    fileSize: '2.6 MB',
+    fileSize: '2.5 MB',
   };
 
   const FEATURED_FOCUS = {
@@ -66,7 +67,7 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
               <div className="flex items-center gap-3">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs font-mono font-semibold">
                   <FileText className="w-3.5 h-3.5" />
-                  PDF PORTFOLIO DECK (2.6 MB)
+                  PDF PORTFOLIO DECK (2.5 MB)
                 </span>
                 <span className="text-xs font-mono text-neutral-400">2bhk-interiors-portfolio.pdf</span>
               </div>
@@ -111,7 +112,7 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
             >
               {/* Project Image */}
               <div className="lg:col-span-6 overflow-hidden rounded-sm bg-neutral-200 aspect-16/10 relative">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src={project.image}

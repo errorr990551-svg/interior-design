@@ -1,0 +1,428 @@
+{
+ "/images/about_banner.jpg": {
+  "w": 1376,
+  "h": 768,
+  "widths": [
+   480,
+   768,
+   1376
+  ]
+ },
+ "/images/about_founder.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/about_story.jpg": {
+  "w": 1200,
+  "h": 896,
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/banner.jpg": {
+  "w": 564,
+  "h": 705,
+  "widths": [
+   480,
+   564
+  ]
+ },
+ "/images/home_hero_bg.jpg": {
+  "w": 1376,
+  "h": 768,
+  "widths": [
+   480,
+   768,
+   1376
+  ]
+ },
+ "/images/home_studio_desk.jpg": {
+  "w": 1200,
+  "h": 896,
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/material_brass.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/material_stone.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/material_textile.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/material_wood.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/portfolio/p01-1.jpg": {
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   960
+  ]
+ },
+ "/images/portfolio/p01-2.jpg": {
+  "w": 859,
+  "h": 616,
+  "widths": [
+   480,
+   768,
+   859
+  ]
+ },
+ "/images/portfolio/p02-1.jpg": {
+  "w": 815,
+  "h": 673,
+  "widths": [
+   480,
+   768,
+   815
+  ]
+ },
+ "/images/portfolio/p02-2.jpg": {
+  "w": 1028,
+  "h": 612,
+  "widths": [
+   480,
+   768,
+   1028
+  ]
+ },
+ "/images/portfolio/p03-1.jpg": {
+  "w": 853,
+  "h": 651,
+  "widths": [
+   480,
+   768,
+   853
+  ]
+ },
+ "/images/portfolio/p03-2.jpg": {
+  "w": 881,
+  "h": 639,
+  "widths": [
+   480,
+   768,
+   881
+  ]
+ },
+ "/images/portfolio/p04-2.jpg": {
+  "w": 1030,
+  "h": 689,
+  "widths": [
+   480,
+   768,
+   1030
+  ]
+ },
+ "/images/portfolio/p05-1.jpg": {
+  "w": 1002,
+  "h": 635,
+  "widths": [
+   480,
+   768,
+   1002
+  ]
+ },
+ "/images/portfolio/p05-2.jpg": {
+  "w": 914,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   914
+  ]
+ },
+ "/images/portfolio/p06-1.jpg": {
+  "w": 1008,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1008
+  ]
+ },
+ "/images/portfolio/p06-2.jpg": {
+  "w": 701,
+  "h": 648,
+  "widths": [
+   480,
+   701
+  ]
+ },
+ "/images/portfolio/p07-1.jpg": {
+  "w": 1094,
+  "h": 630,
+  "widths": [
+   480,
+   768,
+   1094
+  ]
+ },
+ "/images/portfolio/p07-2.jpg": {
+  "w": 932,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   932
+  ]
+ },
+ "/images/portfolio/p08-1.jpg": {
+  "w": 915,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   915
+  ]
+ },
+ "/images/portfolio/p09-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p09-2.jpg": {
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   960
+  ]
+ },
+ "/images/portfolio/p10-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p10-2.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p11-1.jpg": {
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   960
+  ]
+ },
+ "/images/portfolio/p11-2.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p12-1.jpg": {
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   960
+  ]
+ },
+ "/images/portfolio/p12-2.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p13-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p13-2.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p14-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p15-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p15-2.jpg": {
+  "w": 1344,
+  "h": 756,
+  "widths": [
+   480,
+   768,
+   1344
+  ]
+ },
+ "/images/portfolio/p16-1.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/portfolio/p16-2.jpg": {
+  "w": 960,
+  "h": 540,
+  "widths": [
+   480,
+   768,
+   960
+  ]
+ },
+ "/images/portfolio/p17-2.jpg": {
+  "w": 1152,
+  "h": 648,
+  "widths": [
+   480,
+   768,
+   1152
+  ]
+ },
+ "/images/process-01.jpg": {
+  "w": 735,
+  "h": 931,
+  "widths": [
+   480,
+   735
+  ]
+ },
+ "/images/process-02.jpg": {
+  "w": 576,
+  "h": 1024,
+  "widths": [
+   480,
+   576
+  ]
+ },
+ "/images/process-03.jpg": {
+  "w": 682,
+  "h": 1024,
+  "widths": [
+   480,
+   682
+  ]
+ },
+ "/images/process-04.jpg": {
+  "w": 682,
+  "h": 1024,
+  "widths": [
+   480,
+   682
+  ]
+ },
+ "/images/process-desk.jpg": {
+  "w": 1024,
+  "h": 1024,
+  "widths": [
+   480,
+   768,
+   1024
+  ]
+ },
+ "/images/service_2d_plan.jpg": {
+  "w": 1200,
+  "h": 896,
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/service_3d_render.jpg": {
+  "w": 1376,
+  "h": 768,
+  "widths": [
+   480,
+   768,
+   1376
+  ]
+ },
+ "/images/service_moodboard.jpg": {
+  "w": 1200,
+  "h": 896,
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ }
+}

@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* The body carries Tailwind's font-sans class, so the brand font has to be the theme's sans font. */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
 @layer base {
   body {
     font-family: 'Plus Jakarta Sans', sans-serif;

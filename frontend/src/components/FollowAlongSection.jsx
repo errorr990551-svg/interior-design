@@ -1,5 +1,6 @@
 import { Instagram, ArrowUpRight } from 'lucide-react';
 import { BUSINESS } from '../site';
+import Img from './Img';
 
 export default function FollowAlongSection() {
   const posts = [
@@ -50,7 +51,7 @@ export default function FollowAlongSection() {
               key={idx}
               className="group aspect-square relative rounded-2xl overflow-hidden bg-neutral-900 border border-white/10 cursor-pointer"
             >
-              <img
+              <Img
                 src={post.image}
                 alt={post.tag}
                 loading="lazy"

@@ -1,5 +1,6 @@
 import { ArrowUpRight, Phone, Mail, MapPin } from 'lucide-react';
 import { BUSINESS } from '../site';
+import Img from './Img';
 
 export default function CTASection({
   headline = "Ready to Design Your Home?",
@@ -11,7 +12,7 @@ export default function CTASection({
     <section className="relative bg-[#090909] text-white py-24 sm:py-32 border-t border-white/10 overflow-hidden">
       {/* Background vignette & dark overlay */}
       <div className="absolute inset-0 z-0">
-        <img
+        <Img
           src="/images/about_banner.jpg"
           alt=""
           loading="lazy"

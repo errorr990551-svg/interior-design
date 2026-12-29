@@ -4,6 +4,7 @@ import FAQSection from '../components/FAQSection';
 import WhereWeWorkSection from '../components/WhereWeWorkSection';
 import CTASection from '../components/CTASection';
 import { aboutFaqs } from '../content/faqs';
+import Img from '../components/Img';
 
 const KEY_FACTS = [
   { term: 'What we do', text: 'Residential interior design only: apartments, villas and independent houses. No offices, restaurants or retail.' },
@@ -46,7 +47,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
       {/* 1. Page Intro Banner */}
       <section className="relative min-h-[70vh] flex flex-col justify-center py-20 bg-[#0e0e0e] overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 z-0">
-          <img
+          <Img
             fetchpriority="high"
             src="/images/about_banner.jpg"
             alt="2BHK Interiors Studio Interior"
@@ -95,7 +96,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
 
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl group">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src="/images/about_story.jpg"
@@ -216,7 +217,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5">
               <div className="aspect-square relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src="/images/portfolio/p15-2.jpg"

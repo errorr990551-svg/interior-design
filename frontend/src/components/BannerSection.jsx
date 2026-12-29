@@ -1,4 +1,5 @@
 import { Sparkles, Maximize2 } from 'lucide-react';
+import Img from './Img';
 
 export default function BannerSection({ onExpandBanner }) {
   return (
@@ -7,7 +8,7 @@ export default function BannerSection({ onExpandBanner }) {
         <div className="relative rounded-sm overflow-hidden border border-neutral-300 group shadow-xl">
           {/* Main Full-width Banner Image using light Image 2 */}
           <div className="relative aspect-4/3 sm:aspect-video md:aspect-21/10 w-full overflow-hidden bg-neutral-100">
-            <img
+            <Img
               loading="lazy"
               decoding="async"
               src="/images/banner.jpg"

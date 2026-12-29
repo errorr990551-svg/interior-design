@@ -45,7 +45,7 @@ Every stage produces something you can review, sign off and keep:
 
 **2D layout.** Furniture, storage, switch points and plumbing points drawn to scale for every room, revised until you sign off.
 
-**3D renders.** Each room rendered with your chosen materials, with one revision round per room.
+**3D renders.** Each room rendered with your chosen materials, with one revision round per room. Our guide on [how to review 3D interior designs](/blog/how-to-review-3d-interior-designs/) lists what to check before you use that round.
 
 **Handover drawings and specification.** Dimensioned drawings and a material list a contractor can price and build from.
 :::

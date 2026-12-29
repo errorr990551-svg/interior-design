@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, ArrowLeft, ArrowRight, Quote } from 'lucide-react';
 import { pathForPage } from '../site';
+import Img from './Img';
 
 export default function BehindRenova({ onLearnMore, onSelectService }) {
   const [activeCard, setActiveCard] = useState(0);
@@ -59,7 +60,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
               STUDIO INTRODUCTION
             </span>
             <div className="overflow-hidden rounded-2xl shadow-2xl bg-neutral-900 aspect-4/3 relative group border border-white/15">
-              <img
+              <Img
                 loading="lazy"
                 decoding="async"
                 src="/images/home_studio_desk.jpg"
@@ -168,7 +169,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
               >
                 {/* Image Container */}
                 <div className="relative aspect-4/3 w-full overflow-hidden bg-neutral-900">
-                  <img
+                  <Img
                     loading="lazy"
                     decoding="async"
                     src={item.image}

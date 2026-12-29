@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "mode": "production",
   "pages": {
     "/interior-design/maharashtra/mumbai/": {
@@ -1770,6 +1770,7 @@
         "/blog/",
         "/blog/small-2bhk-space-saving-ideas/",
         "/blog/sliding-vs-hinged-wardrobes/",
+        "/blog/dining-area-design-2bhk/",
         "/blog/modular-vs-carpenter-made-furniture/",
         "/blog/living-room-design-2bhk/"
       ],
@@ -1788,6 +1789,7 @@
       "outbound": [
         "/blog/",
         "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/how-to-review-3d-interior-designs/",
         "/blog/what-decides-2bhk-interior-cost/",
         "/blog/questions-to-ask-an-interior-designer/",
         "/blog/how-interior-designers-charge/"
@@ -1881,6 +1883,7 @@
         "/blog/tv-unit-design-ideas/",
         "/blog/laminate-acrylic-veneer-pu-finishes/",
         "/blog/rental-2bhk-makeover-ideas/",
+        "/blog/dining-area-design-2bhk/",
         "/blog/lighting-plan-for-2bhk/",
         "/blog/colour-palettes-for-2bhk/",
         "/blog/master-bedroom-design-2bhk/"
@@ -1930,6 +1933,8 @@
       ],
       "inbound": [
         "/blog/",
+        "/blog/living-room-design-2bhk/",
+        "/blog/master-bedroom-design-2bhk/",
         "/blog/rental-2bhk-makeover-ideas/"
       ]
     },
@@ -1946,6 +1951,8 @@
       ],
       "inbound": [
         "/blog/",
+        "/blog/2bhk-furniture-design-ideas/",
+        "/blog/accent-wall-ideas-2bhk/",
         "/blog/living-and-dining-layout-2bhk/"
       ]
     },
@@ -1984,6 +1991,7 @@
       ],
       "inbound": [
         "/blog/",
+        "/blog/2bhk-interior-design-packages/",
         "/blog/how-online-interior-design-works/"
       ]
     },
@@ -2063,6 +2071,7 @@
         "/blog/false-ceiling-for-2bhk/",
         "/blog/choosing-colours-for-2bhk/",
         "/blog/2bhk-furniture-design-ideas/",
+        "/blog/curtains-and-blinds-for-2bhk/",
         "/blog/living-and-dining-layout-2bhk/",
         "/blog/lighting-plan-for-2bhk/"
       ],
@@ -2085,6 +2094,7 @@
         "/blog/vastu-for-2bhk-interiors/",
         "/blog/sliding-vs-hinged-wardrobes/",
         "/blog/lighting-plan-for-2bhk/",
+        "/blog/curtains-and-blinds-for-2bhk/",
         "/blog/japandi-style-2bhk/",
         "/blog/modern-minimalist-2bhk-interiors/",
         "/blog/tv-unit-design-ideas/",

@@ -3,6 +3,7 @@ import FAQSection from '../components/FAQSection';
 import CTASection from '../components/CTASection';
 import PageLink from '../components/PageLink';
 import { TESTIMONIALS } from '../site';
+import Img from '../components/Img';
 
 const formatDate = (iso) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -91,7 +92,7 @@ export default function TwoBhkGuidePage({ guide, onOpenConsultation, onNavigate 
 
               {s.image && (
                 <figure className="space-y-2">
-                  <img
+                  <Img
                     loading="lazy"
                     decoding="async"
                     src={s.image.src}

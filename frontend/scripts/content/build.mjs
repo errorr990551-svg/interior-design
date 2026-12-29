@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse } from 'node-html-parser';
+import matter from 'gray-matter';
 import { analyticsHead } from '../../src/lib/tracking.js';
 import {
   ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadPosts, BLOG,
@@ -28,12 +29,35 @@ const blogFacts = loadFacts('blog').facts;
 const states = [...new Map(built.map((c) => [c.state_slug, c.state])).entries()]
   .map(([slug, name]) => ({ slug, name, url: `${SECTION}/${slug}/`, cities: built.filter((c) => c.state_slug === slug) }))
   .sort((a, b) => a.name.localeCompare(b.name));
-const robots = (status) => (MODE === 'preview' || status !== 'published' ? 'noindex, nofollow' : 'index, follow, max-image-preview:large');
+const robots = (status, indexable = true) => (MODE === 'preview' || status !== 'published' ? 'noindex, nofollow' : indexable ? 'index, follow, max-image-preview:large' : 'noindex, follow');
+
+// State hubs: a hand-written, sourced intro lives in content/interior-design/states/{slug}.md.
+// A hub with one city and no intro would only repeat its city card, so it stays out of the index
+// (noindex, follow; not in the sitemap) until the state has more guides.
+const latest = (dates) => dates.filter(Boolean).map(String).sort().pop() || today();
+for (const s of states) {
+  const file = path.join(ROOT, 'content', 'interior-design', 'states', `${s.slug}.md`);
+  s.page = fs.existsSync(file) ? matter(fs.readFileSync(file, 'utf8')) : null;
+  s.indexable = !!s.page || s.cities.length > 1;
+  s.lastmod = latest([s.page?.data.updated, ...s.cities.map((c) => loadCityPage(c).meta.updated)]);
+}
+
+// Offer WebP copies (scripts/optimize-images.py) of the studio's JPEGs via <picture>/srcset.
+const VARIANTS = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'content', 'image-variants.json'), 'utf8'));
+function withWebp(html) {
+  return html.replace(/<img src="(\/images\/[^"]+\.jpg)"([^>]*)>/g, (tag, src) => {
+    const v = VARIANTS[src];
+    if (!v) return tag;
+    const base = src.slice(0, -4);
+    const srcset = v.widths.map((w) => `${base}${w === v.w ? '' : `-${w}`}.webp ${w}w`).join(', ');
+    return `<picture><source type="image/webp" srcset="${srcset}" sizes="(min-width: 900px) 760px, 100vw">${tag}</picture>`;
+  });
+}
 
 function write(url, html) {
   const file = path.join(OUT, url, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
-  fs.writeFileSync(file, html);
+  fs.writeFileSync(file, withWebp(html));
 }
 
 // Post-process rendered Markdown: rel on outbound links, scrollable tables.
@@ -99,11 +123,12 @@ function extractFaqs(body) {
 }
 
 // Shared look with the main React site: same fonts, near-black + amber palette, same header/footer structure.
-const FONTS = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap';
+// Self-hosted fonts (same @font-face rules as the React app), inlined so there is no extra CSS request.
+const FONT_CSS = fs.readFileSync(path.join(ROOT, 'src', 'fonts.css'), 'utf8').replace(/\/\*[\s\S]*?\*\/\s*/g, '').replace(/\n/g, '');
 const CSS = `
 :root{--dark:#0e0e0e;--dark2:#141414;--foot:#080808;--amber:#fbbf24;--amber3:#fcd34d;--amber2:#fde68a;--paper:#f9f9f8;--ink:#111;--text:#2a2a2a;--muted:#6b6b6b;--line:#e6e4df;--card:#fff;--link:#92400e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--text);font:17px/1.8 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-img{max-width:100%}a{color:var(--link);text-decoration-color:rgba(180,83,9,.35);text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
+picture{display:contents}img{max-width:100%}a{color:var(--link);text-decoration-color:rgba(180,83,9,.35);text-underline-offset:3px}a:hover{text-decoration-color:currentColor}
 .syne,h1,h2,h3{font-family:Syne,"Plus Jakarta Sans",sans-serif}
 .in{max-width:1240px;margin:0 auto;padding:0 24px}
 .eyebrow{display:inline-block;font:600 12px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--amber3)}
@@ -151,7 +176,7 @@ aside.side{position:sticky;top:96px;display:flex;flex-direction:column;gap:20px}
 .side-cta{background:var(--dark);color:#e5e5e5;border-radius:20px;padding:26px 24px}.side-cta p{margin:12px 0 20px;font-size:15px;line-height:1.6;color:#d4d4d4}.side-cta .t{font:700 20px/1.25 Syne,sans-serif;color:#fff;margin:12px 0 8px}.side-cta .btn{width:100%;justify-content:center}
 .mcta{display:none}
 /* hubs */
-.hub{padding-top:56px;padding-bottom:88px}.hub h2{font-weight:700;font-size:clamp(24px,3vw,32px);color:var(--ink);margin:0 0 24px;letter-spacing:-.015em}.hub h2 a{color:inherit;text-decoration:none}.hub section+section{margin-top:64px}
+.hub{padding-top:56px;padding-bottom:88px}.hub h2{font-weight:700;font-size:clamp(24px,3vw,32px);color:var(--ink);margin:0 0 24px;letter-spacing:-.015em}.hub h2 a{color:inherit;text-decoration:none}.hub section+section{margin-top:64px}.legal{max-width:780px;margin:48px 0 80px}.legal .updated{color:var(--muted);font-size:14px;margin-top:40px}.hub-intro{margin-top:64px;max-width:780px}.hub-intro+.sources{max-width:780px}
 .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
 .grid a{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--text);transition:border-color .2s,transform .25s,box-shadow .25s}.grid a:hover{border-color:var(--amber);transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
 .grid img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;background:#e7e5e4}.grid .b{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -168,7 +193,7 @@ footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340
 /* hero with image */
 .hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center}.hgrid h1{font-size:clamp(30px,4.2vw,54px)}
 .hero-fig{margin:0}.hero-fig img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px;background:#1c1c1c;box-shadow:0 40px 80px -40px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}.hero-fig figcaption{color:#8a8a8a;font-size:12px;margin-top:10px}
-.mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:380px}.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;background:#1c1c1c}.mosaic img:first-child{grid-row:1/3}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:380px}.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block;background:#1c1c1c}.mosaic>:first-child img,.mosaic>img:first-child{grid-row:1/3}
 /* reading progress */
 .progress{position:fixed;left:0;right:0;top:0;height:3px;z-index:60;pointer-events:none}.progress span{display:block;height:100%;background:var(--amber);transform-origin:0 50%;transform:scaleX(0)}
 /* visual blocks */
@@ -220,11 +245,11 @@ function siteFooter() {
 <div><h2>Navigation</h2><ul>${NAV.map((n) => `<li><a href="${n.url}">${n.name}</a></li>`).join('')}<li><a href="mailto:hello@2bhkinteriors.in">hello@2bhkinteriors.in</a></li></ul></div>
 ${list.length ? `<div><h2>City guides</h2><ul class="cities">${list.map((c) => `<li><a href="${c.url}">${esc(c.city)}</a></li>`).join('')}</ul></div>` : ''}
 </div>
-<div class="bottom"><span>© ${new Date().getFullYear()} ${esc(config.siteName)}. All rights reserved.</span><span>Exclusively residential design</span></div>
+<div class="bottom"><span>© ${new Date().getFullYear()} ${esc(config.siteName)}. All rights reserved.</span><span><a href="/privacy/">Privacy policy</a> · Exclusively residential design</span></div>
 </div></footer>`;
 }
 
-function layout({ url, title, description, status, jsonld, body, image, ogType = 'article', mobileCta = false, current = `${SECTION}/`, articleMeta = null }) {
+function layout({ url, title, description, status, jsonld, body, image, ogType = 'article', mobileCta = false, current = `${SECTION}/`, articleMeta = null, indexable = true }) {
   const canonical = SITE + url;
   return `<!doctype html>
 <html lang="en-IN">
@@ -234,7 +259,7 @@ function layout({ url, title, description, status, jsonld, body, image, ogType =
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
-<meta name="robots" content="${robots(status)}">
+<meta name="robots" content="${robots(status, indexable)}">
 <meta name="theme-color" content="#0e0e0e">
 <meta property="og:type" content="${ogType}">
 <meta property="og:title" content="${esc(title)}">
@@ -244,11 +269,12 @@ function layout({ url, title, description, status, jsonld, body, image, ogType =
 ${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta property="og:image:width" content="${image.width}">\n<meta property="og:image:height" content="${image.height}">\n<meta property="og:image:alt" content="${esc(image.alt)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
 ${articleMeta ? `<meta property="article:published_time" content="${articleMeta.published}">\n<meta property="article:modified_time" content="${articleMeta.modified}">${articleMeta.section ? `\n<meta property="article:section" content="${esc(articleMeta.section)}">` : ''}` : ''}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="${FONTS}">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/syne-latin.woff2" as="font" type="font/woff2" crossorigin>
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
-<style>${CSS}</style>
+<style>${FONT_CSS}${CSS}</style>
 ${analyticsHead(config.ga4Id)}
 </head>
 <body${mobileCta ? ' class="has-mcta"' : ''}>
@@ -373,15 +399,31 @@ ${lead ? `<div class="side-cta"><span class="eyebrow">Free to ask</span><p class
 const hubCta = () => (leadUrl() ? `<section class="cta" aria-labelledby="hub-cta-h"><span class="eyebrow">Design consultation</span><h2 id="hub-cta-h">Planning interiors for your home?</h2><p>2BHK Interiors takes on projects in cities across India. Share your floor plan and budget, and we will suggest layouts, storage and materials that fit.</p><a class="btn" href="${leadUrl()}">Book a design consultation ${ARROW}</a></section>` : '');
 for (const s of states) {
   const bc = crumbs([{ name: 'Home', url: '/' }, { name: 'Interior Design', url: `${SECTION}/` }, { name: s.name, url: s.url }]);
-  const list = [...s.cities].sort(byPopulation).map(hubCard).join('');
+  const sorted = [...s.cities].sort(byPopulation);
+  const list = sorted.map(hubCard).join('');
+  const fm = s.page?.data || {};
+  let intro = '';
+  if (s.page) {
+    const facts = sorted.flatMap((c) => loadFacts(c.slug).facts);
+    const { html, sources } = renderBody(s.page.content, facts);
+    intro = `<article class="prose hub-intro">${finishHtml(html)}</article>
+<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><p>Every figure above comes from the city guides' own sources, checked on the dates shown.</p><ol>${sources.map((x, i) => `<li id="source-${i + 1}">${esc(x.publisher)}: <a href="${x.url}" rel="noopener">${esc(x.title)}</a> (accessed ${esc(x.accessed)})</li>`).join('')}</ol></section>`;
+  }
+  const title = fm.title || `${s.name} 2BHK Interior Design Guides | ${config.siteName}`;
+  const description = fm.description || `Researched 2BHK interior design guides for ${s.name}: local homes, climate-led material choices, budgets and how to choose a designer.`;
+  const collection = {
+    '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': `${SITE}${s.url}#page`, url: SITE + s.url, name: title.split(' | ')[0], description,
+    inLanguage: 'en-IN', isPartOf: { '@id': `${SITE}/#website` }, dateModified: s.lastmod,
+    mainEntity: { '@type': 'ItemList', itemListElement: sorted.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + c.url, name: loadCityPage(c).meta.h1 })) },
+  };
   write(s.url, layout({
-    url: s.url, status: s.cities.some((c) => c.status === 'published') ? 'published' : 'drafted', ogType: 'website',
-    title: `Interior Design City Guides for ${s.name} | ${config.siteName}`,
-    description: `Researched interior design guides for cities in ${s.name}: local homes, climate-led material choices, budgets and how to choose a designer.`,
-    image: photoFor(loadCityPage([...s.cities].sort(byPopulation)[0]).meta.images),
-    jsonld: [bc.ld],
-    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">City guides · ${esc(s.name)}</span><h1>Interior design guides for ${esc(s.name)}</h1><p class="lede">Each guide covers the homes, climate and practical planning questions specific to that city, with a source for every figure.</p><div class="stat"><span>${s.cities.length} city guides</span><span>Census, IMD and state economic data</span><span>Written by ${esc(author.name)}</span></div></div></section>
+    url: s.url, status: s.cities.some((c) => c.status === 'published') ? 'published' : 'drafted', ogType: 'website', indexable: s.indexable,
+    title, description,
+    image: photoFor(loadCityPage(sorted[0]).meta.images),
+    jsonld: [bc.ld, ...(s.indexable ? [collection] : [])],
+    body: `<main><section class="hero"><div class="in">${bc.html}<span class="eyebrow pill">City guides · ${esc(s.name)}</span><h1>${esc(fm.h1 || `Interior design guides for ${s.name}`)}</h1><p class="lede">${esc(fm.lede || 'Each guide covers the homes, climate and practical planning questions specific to that city, with a source for every figure.')}</p><div class="stat"><span>${s.cities.length} city ${s.cities.length === 1 ? 'guide' : 'guides'}</span><span>Census, IMD and state economic data</span><span>Written by ${esc(author.name)}</span></div></div></section>
 <div class="in hub"><section aria-label="Cities in ${esc(s.name)}"><ul class="grid">${list}</ul></section>
+${intro}
 <section><p><a href="${SECTION}/">See guides for other states</a></p>${hubCta()}</section></div></main>`,
   }));
 }
@@ -410,7 +452,7 @@ const authorLd = () => ({
   ...(author.url ? { url: author.url } : {}), jobTitle: 'Founder',
   worksFor: { '@id': SITE + '/#organization' },
 });
-const publisherLd = () => ({ '@type': 'Organization', '@id': SITE + '/#organization', name: config.siteName, url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/favicon.svg' } });
+const publisherLd = () => ({ '@type': 'Organization', '@id': SITE + '/#organization', name: config.siteName, url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/logo-512.png', width: 512, height: 512 } });
 const readMins = (words) => Math.max(1, Math.round(words / 220));
 const heroFor = (m) => {
   const h = m.hero;
@@ -543,13 +585,35 @@ if (posts.length) {
   }));
 }
 
+// --- Legal pages (content/pages/*.md) ----------------------------------------------
+// <!--if-analytics-->...<!--end-if-analytics--> shows only when a GA4 ID is configured, and
+// <!--if-no-analytics-->... only when none is, so the policy always matches what the site loads.
+const legalPages = [];
+for (const file of fs.existsSync(path.join(ROOT, 'content', 'pages')) ? fs.readdirSync(path.join(ROOT, 'content', 'pages')).filter((f) => f.endsWith('.md')) : []) {
+  const { data: m, content } = matter(fs.readFileSync(path.join(ROOT, 'content', 'pages', file), 'utf8'));
+  const on = Boolean(config.ga4Id);
+  const md = content
+    .replace(/<!--if-analytics-->([\s\S]*?)<!--end-if-analytics-->/g, (_, t) => (on ? t : ''))
+    .replace(/<!--if-no-analytics-->([\s\S]*?)<!--end-if-no-analytics-->/g, (_, t) => (on ? '' : t));
+  const url = `/${file.replace(/\.md$/, '')}/`;
+  const bc = crumbs([{ name: 'Home', url: '/' }, { name: m.h1, url }]);
+  write(url, layout({
+    url, status: 'published', ogType: 'website', current: url, title: m.title, description: m.description,
+    jsonld: [{ '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${SITE}${url}#page`, url: SITE + url, name: m.h1, description: m.description, dateModified: String(m.updated), isPartOf: { '@id': SITE + '/#website' }, publisher: { '@id': SITE + '/#organization' } }, bc.ld],
+    body: `<main><section class="hero"><div class="in">${bc.html}<h1>${esc(m.h1)}</h1><p class="lede">${esc(m.lede)}</p></div></section>
+<div class="in"><article class="prose legal">${finishHtml(renderBody(md, []).html)}<p class="updated">Last updated ${fmtDate(m.updated)}</p></article></div></main>`,
+  }));
+  legalPages.push({ url, lastmod: String(m.updated) });
+}
+
 // --- Sitemap + robots -------------------------------------------------------------
 const pages = [
-  ...(states.length ? [{ url: `${SECTION}/`, lastmod: today() }] : []),
-  ...states.map((s) => ({ url: s.url, lastmod: today() })),
+  ...(states.length ? [{ url: `${SECTION}/`, lastmod: latest(states.map((s) => s.lastmod)) }] : []),
+  ...states.filter((s) => s.indexable).map((s) => ({ url: s.url, lastmod: s.lastmod })),
   ...built.map((c) => ({ url: c.url, lastmod: loadCityPage(c).meta.updated || today(), status: c.status })),
   ...(posts.length ? [{ url: `${BLOG}/`, lastmod: posts.map((p) => String(p.meta.updated || p.meta.published)).sort().pop() }] : []),
   ...posts.map((p) => ({ url: p.url, lastmod: String(p.meta.updated || p.meta.published || today()), status: p.status })),
+  ...legalPages,
 ].filter((p) => MODE === 'preview' || !p.status || p.status === 'published');
 fs.mkdirSync(OUT, { recursive: true });
 const urlTags = pages.map((p) => `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n  </url>`).join('\n');

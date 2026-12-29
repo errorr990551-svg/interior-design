@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Plus, Minus, Layers } from 'lucide-react';
+import Img from './Img';
 
 export default function DesignProcess() {
   const [activeStep, setActiveStep] = useState(0);
@@ -57,7 +58,7 @@ export default function DesignProcess() {
                     isActive ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 pointer-events-none z-0'
                   }`}
                 >
-                  <img
+                  <Img
                     loading="lazy"
                     decoding="async"
                     src={step.image}

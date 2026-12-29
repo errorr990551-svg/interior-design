@@ -1,4 +1,5 @@
 import { Layers } from 'lucide-react';
+import Img from './Img';
 
 export default function MaterialsSection() {
   const materials = [
@@ -64,7 +65,7 @@ export default function MaterialsSection() {
               className="group bg-[#141414] border border-white/10 rounded-2xl overflow-hidden hover:border-amber-400/40 transition-all duration-300"
             >
               <div className="aspect-square relative overflow-hidden bg-neutral-900">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src={mat.image}

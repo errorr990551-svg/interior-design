@@ -59,7 +59,7 @@ Wardrobes take the largest share of the bedroom budget. Full-height units with a
 
 Few 2BHK flats have a separate dining room, so the table usually sits between the kitchen and the living area. A round or oval table is easier to walk around in a tight space and has no corners to bump into. An extendable table seats four on most days and six when family visits.
 
-A bench along one side of a rectangular table saves space, because it slides fully under the table when not in use, and children can share it. For very compact homes, a wall-mounted fold-down table or a counter with stools along the kitchen opening can replace a full dining set. Add a slim sideboard nearby for crockery and table linen, so the dining area does not depend on kitchen storage.
+A bench along one side of a rectangular table saves space, because it slides fully under the table when not in use, and children can share it. For very compact homes, a wall-mounted fold-down table or a counter with stools along the kitchen opening can replace a full dining set. Add a slim sideboard nearby for crockery and table linen, so the dining area does not depend on kitchen storage. Our guide to [dining area design for a 2BHK](/blog/dining-area-design-2bhk/) covers table shapes and lighting in more detail.
 
 ## The second bedroom and study corner
 

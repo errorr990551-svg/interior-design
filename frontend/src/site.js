@@ -75,7 +75,7 @@ export const ROUTES = [
     page: 'services',
     path: '/services/',
     name: 'Services',
-    title: 'Interior Design Services: Mood Boards, 2D and 3D | 2BHK Interiors',
+    title: 'Interior Design Services: Mood Boards to 3D | 2BHK Interiors',
     description:
       'Mood boards, scaled 2D floor plans and photorealistic 3D renders for homes in Bangalore and across India. Timelines, deliverables and how fees work.',
     faqs: servicesFaqs,
@@ -86,7 +86,7 @@ export const ROUTES = [
     page: 'portfolio',
     path: '/portfolio/',
     name: 'Portfolio',
-    title: 'Interior Design Portfolio: Homes by 2BHK Interiors, Bangalore',
+    title: 'Interior Design Portfolio: 3D Home Designs | 2BHK Interiors',
     description:
       'Eight rooms from the 2BHK Interiors portfolio in 3D: bedrooms, living rooms, a dining room and a study, with the design decisions behind each one.',
     faqs: portfolioFaqs,
@@ -194,10 +194,10 @@ function organization() {
     '@id': `${SITE_URL}/#organization`,
     name: SITE_NAME,
     url: `${SITE_URL}/`,
-    logo: `${SITE_URL}/favicon.svg`,
+    logo: { '@type': 'ImageObject', url: `${SITE_URL}/logo-512.png`, width: 512, height: 512 },
     image: `${SITE_URL}${OG_IMAGE.url}`,
     description: ROUTES[0].description,
-    priceRange: '₹₹₹',
+    priceRange: 'Design fee ₹50–70 per sq ft of carpet area',
     knowsAbout: [
       'Residential interior design',
       '2BHK interior design',

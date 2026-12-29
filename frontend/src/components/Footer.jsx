@@ -96,6 +96,9 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
               </form>
             )}
             {error && <p className="text-xs text-red-300 mt-3" role="alert">{error}</p>}
+            <p className="text-xs text-neutral-500 mt-3">
+              See our <a href="/privacy/" className="underline hover:text-neutral-300">privacy policy</a> for how we use your email.
+            </p>
           </div>
         </div>
 
@@ -242,11 +245,11 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
               </li>
               <li>
                 <a
-                  href="/pptt.pdf"
-                  download="2BHK_Interiors_Portfolio_Presentation.pdf"
+                  href="/2bhk-interiors-portfolio.pdf"
+                  download="2bhk-interiors-portfolio.pdf"
                   className="text-xs text-amber-300 font-semibold hover:text-amber-200 transition-colors inline-flex items-center gap-1"
                 >
-                  <span>Download Portfolio PDF</span>
+                  <span>Download our portfolio (PDF)</span>
                 </a>
               </li>
               <li>
@@ -288,7 +291,10 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
 
         {/* Bottom Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
-          <p>© 2026 2BHK Interiors. All rights reserved. Exclusively residential design.</p>
+          <p>
+            © 2026 2BHK Interiors. All rights reserved. Exclusively residential design. ·{' '}
+            <a href="/privacy/" className="hover:text-neutral-300 underline-offset-2 hover:underline">Privacy policy</a>
+          </p>
 
           <button
             onClick={scrollToTop}

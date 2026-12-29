@@ -134,4 +134,4 @@ Keep the floor visible with wall-hung units and raised furniture, use light colo
 
 ### How do I make my living room look bigger?
 
-Use a light wall colour, low furniture raised on legs, a large rug that sits under the front legs of the sofa and a mirror opposite or beside the window. Keep the walkway clear, use sheer curtains hung close to the ceiling and limit décor to a few larger pieces rather than many small ones.
+Use a light wall colour, low furniture raised on legs, a large rug that sits under the front legs of the sofa and a mirror opposite or beside the window. Keep the walkway clear, use [sheer curtains](/blog/curtains-and-blinds-for-2bhk/) hung close to the ceiling and limit décor to a few larger pieces rather than many small ones.

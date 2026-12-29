@@ -77,7 +77,7 @@ Bedrooms need three kinds of light: general light for cleaning and dressing, sof
 The most useful upgrade is control. Put the main light and ambient lighting on switches you can reach from the bed, or use two-way switching at the door and bedside. Our [lighting plan for a 2BHK](/blog/lighting-plan-for-2bhk/) shows how to draw this into the electrical layout early.
 
 :::tip
-Choose blackout or dim-out curtains for the bedroom window, even if the rest of the home uses sheers. Street lights and early morning sun are common reasons a bedroom feels less restful than it should.
+Choose [blackout or dim-out curtains](/blog/curtains-and-blinds-for-2bhk/) for the bedroom window, even if the rest of the home uses sheers. Street lights and early morning sun are common reasons a bedroom feels less restful than it should.
 :::
 
 ## Finishes and colours that stay restful

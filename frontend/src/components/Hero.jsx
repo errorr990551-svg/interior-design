@@ -1,4 +1,5 @@
 import { ArrowUpRight, ChevronDown } from 'lucide-react';
+import Img from './Img';
 
 export default function Hero({ onOpenConsultation, onNavigateToWork }) {
   const scrollToExplore = () => {
@@ -14,7 +15,7 @@ export default function Hero({ onOpenConsultation, onNavigateToWork }) {
     <section className="relative min-h-screen flex flex-col justify-between pt-28 pb-12 overflow-hidden bg-[#0e0e0e]">
       {/* Background image */}
       <div className="absolute inset-0 z-0">
-        <img
+        <Img
           src="/images/home_hero_bg.jpg"
           alt="Dark-toned living room with panelled walls and sheer curtains, designed by 2BHK Interiors"
           width="1376"

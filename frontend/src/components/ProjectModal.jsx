@@ -1,10 +1,11 @@
 import { X, Calendar, Tag, Sparkles, Download, ExternalLink, FileText } from 'lucide-react';
+import Img from './Img';
 
 export default function ProjectModal({ project, imageUrl, onClose, onBookConsultation }) {
   if (!project && !imageUrl) return null;
 
   const isPdf = project?.isPdf || project?.pdfUrl;
-  const pdfPath = project?.pdfUrl || '/pptt.pdf';
+  const pdfPath = project?.pdfUrl || '/2bhk-interiors-portfolio.pdf';
   const displayImage = project ? project.image : imageUrl;
   const displayTitle = project ? project.title : 'Portfolio room';
   const displayType = project ? project.type : '3D visualisation';
@@ -51,11 +52,11 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
 
                   <a
                     href={pdfPath}
-                    download="2BHK_Interiors_Portfolio_Presentation.pdf"
+                    download="2bhk-interiors-portfolio.pdf"
                     className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider bg-amber-400 hover:bg-amber-300 text-black px-5 py-2.5 rounded-full transition-all shadow-md"
                   >
                     <Download className="w-4 h-4" />
-                    <span>Download PDF (2.6 MB)</span>
+                    <span>Download PDF (2.5 MB)</span>
                   </a>
                 </div>
               </div>
@@ -72,10 +73,10 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
                 <span>Trouble viewing the document inline?</span>
                 <a
                   href={pdfPath}
-                  download="2BHK_Interiors_Portfolio_Presentation.pdf"
+                  download="2bhk-interiors-portfolio.pdf"
                   className="text-amber-300 hover:underline font-semibold"
                 >
-                  Click here to download pptt.pdf directly
+                  Download the portfolio PDF instead
                 </a>
               </div>
             </div>
@@ -83,7 +84,7 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
         ) : (
           /* Standard Image Preview Mode */
           <div className="relative aspect-16/10 w-full bg-neutral-900 overflow-hidden">
-            <img
+            <Img
               loading="lazy"
               decoding="async"
               src={displayImage}

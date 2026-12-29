@@ -136,7 +136,7 @@ export const portfolioFaqs = [
   },
   {
     q: "What's in the downloadable PDF?",
-    a: 'The 17-page deck collects the same 3D renders shown on this page, room by room, in presentation form. It is 2.6 MB, so it is easy to download or share with family on your phone.',
+    a: 'The 17-page deck collects the same 3D renders shown on this page, room by room, in presentation form. It is 2.5 MB, so it is easy to download or share with family on your phone.',
   },
   {
     q: 'Can my home look like one of these rooms?',

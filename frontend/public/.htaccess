@@ -11,11 +11,19 @@ ErrorDocument 404 /404.html
   RewriteBase /
 
   # One canonical host: www -> bare domain (HTTP -> HTTPS is already enforced by Hostinger's CDN)
+  # www + folder without trailing slash -> final URL in one hop (the host condition comes last so %1 is the host)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^(.+[^/])$ https://%1/$1/ [R=301,L]
+
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
   # The city guides used to have their own sitemap; everything is in sitemap.xml now
   RewriteRule ^sitemap-interior-design\.xml$ /sitemap.xml [R=301,L]
+
+  # The portfolio deck used to be served twice; keep one file
+  RewriteRule ^pptt\.pdf$ https://2bhkinteriors.in/2bhk-interiors-portfolio.pdf [R=301,L]
 
   # /index.html -> / (and /about/index.html -> /about/) so each page has a single URL
   RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
@@ -31,6 +39,8 @@ ErrorDocument 404 /404.html
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  # Browsers only honour this over HTTPS; no includeSubDomains/preload so mail and other subdomains are unaffected
+  Header always set Strict-Transport-Security "max-age=31536000"
 
   # Vite's hashed bundles never change content under the same name
   <FilesMatch "^index-[\w-]+\.(js|css)$">
@@ -49,6 +59,7 @@ ErrorDocument 404 /404.html
   ExpiresByType image/webp "access plus 30 days"
   ExpiresByType image/svg+xml "access plus 30 days"
   ExpiresByType application/pdf "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType text/css "access plus 1 year"
   ExpiresByType application/javascript "access plus 1 year"
   ExpiresByType text/html "access plus 5 minutes"

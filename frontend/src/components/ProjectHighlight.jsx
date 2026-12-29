@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { ArrowLeft, ArrowRight, Expand } from 'lucide-react';
+import Img from './Img';
 
 export default function ProjectHighlight({ onOpenGallery }) {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -40,7 +41,7 @@ export default function ProjectHighlight({ onOpenGallery }) {
     <section className="relative bg-[#0e0e0e] text-white py-24 lg:py-32 overflow-hidden border-t border-white/10">
       {/* Background Dimmed Image Container */}
       <div className="absolute inset-0 z-0">
-        <img
+        <Img
           loading="lazy"
           decoding="async"
           src={slides[currentSlide].image}
@@ -116,7 +117,7 @@ export default function ProjectHighlight({ onOpenGallery }) {
           {/* Center Showcase Floating Frame */}
           <div className="lg:col-span-8">
             <div className="relative group overflow-hidden rounded-sm border border-white/15 shadow-2xl bg-neutral-900 aspect-16/10">
-              <img
+              <Img
                 loading="lazy"
                 decoding="async"
                 src={slides[currentSlide].image}

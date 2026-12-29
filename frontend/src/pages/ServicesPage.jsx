@@ -5,6 +5,7 @@ import { FEE_BASIS, FEE_NOTE } from '../content/services';
 import FAQSection from '../components/FAQSection';
 import CTASection from '../components/CTASection';
 import { servicesFaqs } from '../content/faqs';
+import Img from '../components/Img';
 
 export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNavigate }) {
   const [lightingMode, setLightingMode] = useState('day'); // 'day' | 'evening'
@@ -14,7 +15,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
       {/* 1. Page Intro Banner */}
       <section className="relative min-h-[60vh] flex flex-col justify-center py-20 bg-[#0e0e0e] overflow-hidden border-b border-white/10">
         <div className="absolute inset-0 z-0">
-          <img
+          <Img
             fetchpriority="high"
             src="/images/service_3d_render.jpg"
             alt="Photorealistic 3D interior design visualisation by 2BHK Interiors"
@@ -99,7 +100,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
 
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-[#141414] p-4">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src="/images/service_moodboard.jpg"
@@ -173,7 +174,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
 
             <div className="lg:col-span-6">
               <div className="rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-[#0e0e0e] p-4">
-                <img
+                <Img
                   loading="lazy"
                   decoding="async"
                   src="/images/service_2d_plan.jpg"
@@ -195,7 +196,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="rounded-3xl overflow-hidden border border-white/15 shadow-2xl bg-[#141414] p-4 space-y-4">
                 <div className="relative aspect-video rounded-2xl overflow-hidden">
-                  <img
+                  <Img
                     loading="lazy"
                     decoding="async"
                     src="/images/service_3d_render.jpg"
