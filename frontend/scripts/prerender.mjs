@@ -19,7 +19,7 @@ const siteConfig = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'site.conf
 const { analyticsHead } = await import(pathToFileURL(path.join(ROOT, 'src', 'lib', 'tracking.js')).href);
 const template = fs
   .readFileSync(path.join(DIST, 'index.html'), 'utf8')
-  .replace('</head>', `${analyticsHead(siteConfig.ga4Id)}\n  </head>`);
+  .replace('</head>', `${analyticsHead(siteConfig.GA4_MEASUREMENT_ID)}\n  </head>`);
 const HEAD_BLOCK = /<!--head:start-->[\s\S]*?<!--head:end-->/;
 if (!HEAD_BLOCK.test(template) || !template.includes('<!--app-html-->')) {
   throw new Error('dist/index.html is missing the <!--head:start/end--> or <!--app-html--> markers');
@@ -37,6 +37,19 @@ for (const route of ROUTES) {
 fs.writeFileSync(path.join(DIST, '404.html'), page(NOT_FOUND_ROUTE));
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemapXml());
 fs.writeFileSync(path.join(DIST, 'robots.txt'), robotsTxt());
+
+// Settings for the enquiry handler (public/api/enquiry.php). A .php file so the server never sends
+// its contents; the browser only gets the numbers in the reply to a saved enquiry.
+const HANDLER_KEYS = ['CONTACT_PHONE', 'WHATSAPP_NUMBER', 'ENQUIRY_RECIPIENT_EMAIL'];
+const phpString = (value) => `'${String(value ?? '').trim().replace(/[\\']/g, '\\$&')}'`;
+fs.writeFileSync(
+  path.join(DIST, 'api', 'config.php'),
+  `<?php\nreturn [\n${HANDLER_KEYS.map((key) => `    '${key}' => ${phpString(siteConfig[key])},\n`).join('')}];\n`,
+);
+for (const key of [...HANDLER_KEYS, 'GA4_MEASUREMENT_ID']) {
+  if (!siteConfig[key]) console.warn(`[prerender] ${key} is blank in data/site.config.json`);
+}
+
 fs.rmSync(SSR_DIR, { recursive: true, force: true });
 
 console.log(`[prerender] ${ROUTES.length} pages + 404.html, sitemap.xml, robots.txt -> dist`);

@@ -11,6 +11,10 @@
   },
   "reviewer": null,
   "disclosure": "",
-  "_readme_ga4Id": "Google Analytics 4 measurement ID (G-XXXXXXXXXX) from analytics.google.com > Admin > Data streams. null = no analytics loaded on any page.",
-  "ga4Id": null
+  "_readme_contact": "To be confirmed by the studio before launch; leave blank until then. CONTACT_PHONE and WHATSAPP_NUMBER (both with country code, digits, spaces and + only) are shown only after an enquiry has been saved; a blank one is not shown. ENQUIRY_RECIPIENT_EMAIL gets a copy of each enquiry; while blank, enquiries are saved on the server but nobody is notified. Do not put a private number or address here if this repository is public.",
+  "CONTACT_PHONE": "",
+  "WHATSAPP_NUMBER": "",
+  "ENQUIRY_RECIPIENT_EMAIL": "",
+  "_readme_ga4": "Google Analytics 4 measurement ID (G-XXXXXXXXXX) from analytics.google.com > Admin > Data streams. Blank = no analytics loaded on any page.",
+  "GA4_MEASUREMENT_ID": ""
 }

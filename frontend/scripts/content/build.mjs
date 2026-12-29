@@ -10,6 +10,7 @@ import {
   ROOT, DATA, SECTION, MODE_STATUSES, loadConfig, loadCities, loadCityPage, loadFacts, loadPosts, BLOG,
   renderBody, plainText, km, escapeHtml as esc, h2Sections, isFaqHeading, today,
 } from './lib.mjs';
+import { ctaButtons, scrollTables } from './pages.mjs';
 
 const arg = (name, dflt) => (process.argv.find((a) => a.startsWith(`--${name}=`)) || '').split('=')[1] || dflt;
 const MODE = arg('mode', 'production');
@@ -38,10 +39,19 @@ function write(url, html) {
 
 // Post-process rendered Markdown: rel on outbound links, scrollable tables.
 function finishHtml(html) {
-  return html
-    .replace(/<a href="(https?:\/\/[^"]+)"/g, (m, href) => `<a href="${href}" rel="noopener"`)
-    .replace(/<table>/g, '<div class="table-wrap"><table>')
-    .replace(/<\/table>/g, '</table></div>');
+  return scrollTables(html.replace(/<a href="(https?:\/\/[^"]+)"/g, (m, href) => `<a href="${href}" rel="noopener"`));
+}
+
+// Pages with `approved_copy: true` in the front matter show the Markdown body and nothing written by
+// the template: no lede, extra prompts, author note, nearby cards or source list. Their last H2
+// section becomes the closing call-to-action box.
+function approvedParts(html) {
+  const at = html.lastIndexOf('<h2>');
+  const styled = (part) => ctaButtons(part, ` ${ARROW}`);
+  return {
+    prose: styled(html.slice(0, at)).replace(/<ol>[\s\S]*?<\/ol>/g, '<div class="steps">$&</div>'),
+    closing: `<section class="cta" aria-labelledby="cta-h">${styled(html.slice(at)).replace('<h2>', '<h2 id="cta-h">')}</section>`,
+  };
 }
 
 // {{img:key}} on its own line in the Markdown -> a <figure> from the page's front-matter `images`.
@@ -69,13 +79,14 @@ function insertPalettes(html, palettes = {}, file = '') {
 }
 
 // One mid-article prompt, placed before the fourth H2 of longer pieces.
-const midCta = (lead, text) => `<div class="mid-cta"><p><b>Planning a 2BHK of your own?</b> ${esc(text)}</p><a class="btn" href="${lead}">Book a consultation ${ARROW}</a></div>`;
+const midCta = (lead, text) => `<div class="mid-cta"><p><b>Planning a 2BHK of your own?</b> ${esc(text)}</p><a class="btn" href="${lead}">${CTA_LABEL} ${ARROW}</a></div>`;
 function insertMidCta(html, lead, text) {
   if (!lead) return html;
   let n = 0;
   return html.replace(/<h2 id=/g, (m) => (++n === 4 && (html.match(/<h2 id=/g) || []).length >= 5 ? midCta(lead, text) + m : m));
 }
 
+const CTA_LABEL = 'Book a design consultation';
 const leadUrl = () => (config.leadUrl ? config.leadUrl + (config.leadUrlParams || '') : '');
 
 function nearbyFor(c, alreadyLinked) {
@@ -149,7 +160,9 @@ aside.side{position:sticky;top:96px;display:flex;flex-direction:column;gap:20px}
 .toc ol{list-style:none;padding:0 0 14px;margin:0;counter-reset:t}.toc li{counter-increment:t;margin:0;border-top:1px solid #f0eee9}.toc li:first-child{border-top:0}
 .toc a{display:flex;gap:10px;padding:9px 0;font-size:14px;line-height:1.45;color:#3f3f3f;text-decoration:none}.toc a:before{content:counter(t,decimal-leading-zero);font:600 11px/2 Syne,sans-serif;color:#b45309}.toc a:hover{color:var(--ink)}
 .side-cta{background:var(--dark);color:#e5e5e5;border-radius:20px;padding:26px 24px}.side-cta p{margin:12px 0 20px;font-size:15px;line-height:1.6;color:#d4d4d4}.side-cta .t{font:700 20px/1.25 Syne,sans-serif;color:#fff;margin:12px 0 8px}.side-cta .btn{width:100%;justify-content:center}
-.mcta{display:none}
+.mcta{display:none}.side .btn{justify-content:center;letter-spacing:.08em;padding:15px 14px}
+.approved .cta-line{margin:28px 0}.approved table:has(th:nth-child(5)){min-width:720px}.approved .cta .cta-line{margin-bottom:0}
+@media (max-width:560px){.approved table{min-width:0;font-size:13px}.approved th,.approved td{padding:11px 10px}.approved table:has(th:nth-child(4)){min-width:560px}.cta .btn{padding-inline:20px;letter-spacing:.07em;white-space:nowrap}}
 /* hubs */
 .hub{padding-top:56px;padding-bottom:88px}.hub h2{font-weight:700;font-size:clamp(24px,3vw,32px);color:var(--ink);margin:0 0 24px;letter-spacing:-.015em}.hub h2 a{color:inherit;text-decoration:none}.hub section+section{margin-top:64px}
 .grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
@@ -192,7 +205,7 @@ footer.site .cities{columns:3;column-gap:24px}footer.site .brand p{max-width:340
 .grid .rt{font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none}.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}.sec-head p{margin:0 0 24px;color:var(--muted);font-size:15px;max-width:560px}
 @media (max-width:900px){.hgrid{grid-template-columns:1fr;gap:28px}.mosaic{height:260px}.feature{grid-template-columns:1fr}.feature .big a{min-height:340px}.mid-cta{flex-direction:column;align-items:flex-start}}
 @media (max-width:560px){.feature .side-list a{grid-template-columns:110px 1fr}.studio{flex-direction:column}.callout,.takeaways,.checklist,.palette{padding:20px}.steps li{padding-left:58px}.mosaic{height:200px}}
-@media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta{display:none}article{max-width:none}
+@media (max-width:1060px){.layout{grid-template-columns:1fr;gap:0;padding-top:28px}aside.side{position:static;order:-1;margin-bottom:8px}.side-cta,.side-btn{display:none!important}article{max-width:none}
  .mcta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}body.has-mcta{padding-bottom:76px}}
 @media (max-width:900px){header.site nav.main,header.site .btn-o{display:none}.mnav{display:block}footer.site .cols{grid-template-columns:1fr 1fr}footer.site .brand{grid-column:1/-1}footer.site .cities{columns:2}}
 @media (max-width:560px){.in{padding-left:16px;padding-right:16px}.hero{padding:28px 0 44px}.cta{padding:32px 24px;border-radius:20px}footer.site .cols{grid-template-columns:1fr}.logo b{font-size:21px}.logo span{font-size:14px}}`;
@@ -205,6 +218,11 @@ const NAV = [
 ];
 const logo = (tag = '') => `<a class="logo" href="/" aria-label="${esc(config.siteName)} home"${tag}><b>2BHK</b><span>INTERIORS</span></a>`;
 const navLinks = (current) => NAV.map((n) => `<a href="${n.url}"${n.url === current ? ' aria-current="page"' : ''}>${n.name}</a>`).join('');
+// The consultation popup, built by Vite from src/consultation/static.js. Without it the buttons still
+// work: they lead to /#consultation on the home page.
+const consultationFile = fs.existsSync(path.join(OUT, 'assets')) && fs.readdirSync(path.join(OUT, 'assets')).find((f) => /^consultation-[\w-]+\.js$/.test(f));
+if (MODE === 'production' && !consultationFile) throw new Error('dist/assets/consultation-*.js missing: run the Vite build first');
+const consultationScript = consultationFile ? `<script type="module" src="/assets/${consultationFile}"></script>` : '';
 const photoFor = (images = {}) => {
   const first = Object.values(images)[0];
   return first ? (first.photo ? { ...PHOTOS[first.photo], ...first } : first) : null;
@@ -216,7 +234,7 @@ function siteFooter() {
   return `<footer class="site"><div class="in">
 <div class="cols">
 <div class="brand">${logo()}<p>Residential interior design studio based in Bengaluru, taking on projects in cities across India: mood boards, scaled 2D layouts and photorealistic 3D visualisation.</p>
-<a class="btn" href="${leadUrl()}">Book consultation ${ARROW}</a></div>
+<a class="btn" href="${leadUrl()}">${CTA_LABEL} ${ARROW}</a></div>
 <div><h2>Navigation</h2><ul>${NAV.map((n) => `<li><a href="${n.url}">${n.name}</a></li>`).join('')}<li><a href="mailto:hello@2bhkinteriors.in">hello@2bhkinteriors.in</a></li></ul></div>
 ${list.length ? `<div><h2>City guides</h2><ul class="cities">${list.map((c) => `<li><a href="${c.url}">${esc(c.city)}</a></li>`).join('')}</ul></div>` : ''}
 </div>
@@ -241,7 +259,9 @@ function layout({ url, title, description, status, jsonld, body, image, ogType =
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${canonical}">
 <meta property="og:site_name" content="${esc(config.siteName)}">
-${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta property="og:image:width" content="${image.width}">\n<meta property="og:image:height" content="${image.height}">\n<meta property="og:image:alt" content="${esc(image.alt)}">\n<meta name="twitter:card" content="summary_large_image">` : ''}
+${image ? `<meta property="og:image" content="${SITE}${esc(image.src)}">\n<meta property="og:image:width" content="${image.width}">\n<meta property="og:image:height" content="${image.height}">\n<meta property="og:image:alt" content="${esc(image.alt)}">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="${SITE}${esc(image.src)}">` : ''}
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
 ${articleMeta ? `<meta property="article:published_time" content="${articleMeta.published}">\n<meta property="article:modified_time" content="${articleMeta.modified}">${articleMeta.section ? `\n<meta property="article:section" content="${esc(articleMeta.section)}">` : ''}` : ''}
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -249,19 +269,20 @@ ${articleMeta ? `<meta property="article:published_time" content="${articleMeta.
 <link rel="stylesheet" href="${FONTS}">
 ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('\n')}
 <style>${CSS}</style>
-${analyticsHead(config.ga4Id)}
+${analyticsHead(config.GA4_MEASUREMENT_ID)}
 </head>
 <body${mobileCta ? ' class="has-mcta"' : ''}>
 ${MODE === 'preview' ? `<div class="draft">Preview build: status "${esc(status)}", not for publishing (noindex)</div>` : ''}
 <header class="site"><div class="in">${logo()}
 <nav class="main" aria-label="Main">${navLinks(current)}</nav>
-<a class="btn-o" href="${leadUrl()}">Book consultation ${ARROW}</a>
-<details class="mnav"><summary aria-label="Open menu">${MENU}</summary><nav class="drawer" aria-label="Mobile">${navLinks(current)}<a class="btn" href="${leadUrl()}">Book consultation ${ARROW}</a></nav></details>
+<a class="btn-o" href="${leadUrl()}">${CTA_LABEL} ${ARROW}</a>
+<details class="mnav"><summary aria-label="Open menu">${MENU}</summary><nav class="drawer" aria-label="Mobile">${navLinks(current)}<a class="btn" href="${leadUrl()}">${CTA_LABEL} ${ARROW}</a></nav></details>
 </div></header>
 ${body}
-${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">Book a design consultation ${ARROW}</a>` : ''}
+${mobileCta ? `<a class="btn mcta" href="${leadUrl()}">${CTA_LABEL} ${ARROW}</a>` : ''}
 ${siteFooter()}
 <script>try{var pb=document.querySelector('.progress span');if(pb){var u=function(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pb.style.transform='scaleX('+(m>0?Math.min(1,h.scrollTop/m):0)+')'};addEventListener('scroll',u,{passive:true});u()}}catch(e){}try{if(matchMedia('(max-width:1060px)').matches)document.querySelectorAll('details.toc').forEach(function(d){d.removeAttribute('open')});document.querySelectorAll('.mnav .drawer a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})}catch(e){}</script>
+${consultationScript}
 </body>
 </html>
 `;
@@ -300,6 +321,8 @@ const hubCard = (c, i) => {
 };
 const byPopulation = (a, b) => Number(b.population || 0) - Number(a.population || 0);
 
+const sideButton = (lead) => `<a class="btn side-btn" href="${lead}">${CTA_LABEL} ${ARROW}</a>`;
+
 const author = config.author;
 const authorLine = `${esc(author.name)}${author.role ? `, ${esc(author.role)}` : ''}`;
 
@@ -335,7 +358,8 @@ for (const c of built) {
     }] : []),
   ];
   const sourceTypes = [...new Set(facts.filter((f) => sources.some((s) => s.url === f.source_url)).map((f) => f.source_type).filter(Boolean))];
-  const { html: prose, toc } = addHeadingIds(content);
+  const approved = m.approved_copy ? approvedParts(content) : null;
+  const { html: prose, toc } = addHeadingIds(approved ? approved.prose : content);
   const fmt = (d) => new Date(d).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
   const body = `<main>
 <section class="hero"><div class="in">
@@ -346,23 +370,23 @@ ${bc.html}
 ${disclosure ? `<p class="byline">${esc(disclosure)}</p>` : ''}
 </div></section>
 <div class="in layout">
-<article>
+<article${approved ? ' class="approved"' : ''}>
 <div class="prose">
 ${prose}
 </div>
-${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || `Planning interiors in ${c.city}?`)}</h2>
+${approved ? approved.closing : `${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || `Planning interiors in ${c.city}?`)}</h2>
 <p>${esc(m.cta_text || `Tell us about your home and we will get back to you to talk through your floor plan, budget and timeline.`)}</p>
-<a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
+<a class="btn" href="${lead}">${CTA_LABEL} ${ARROW}</a></section>` : ''}
 ${nearby.length ? `<section class="nearby" aria-labelledby="nearby-h"><h2 id="nearby-h">${nearby.some((x) => x.d > 300 && !x.same) ? 'More city guides' : 'Nearby city guides'}</h2><ul class="cards">${nearby
     .map(({ o, d }) => `<li><a href="${o.url}"><span class="t">Interior design in ${esc(o.city)}</span><small>${Math.round(d)} km away</small><span class="go">Read guide →</span></a></li>`).join('')}</ul></section>` : ''}
 <section class="sources" aria-labelledby="src-h"><h2 id="src-h">How we researched this page</h2>
 <p>We checked every figure on this page against the sources below on the dates shown${sourceTypes.length ? ` (${sourceTypes.map(esc).join(', ')})` : ''}. If you spot something out of date, tell us and we will correct it.</p>
 <ol>${sources.map((s, i) => `<li id="source-${i + 1}">${esc(s.publisher)}: <a href="${s.url}" rel="noopener">${esc(s.title)}</a> (accessed ${esc(s.accessed)})</li>`).join('')}</ol>
-</section>
+</section>`}
 </article>
 <aside class="side" aria-label="On this page">
 ${toc.length ? `<details class="toc" open><summary class="eyebrow">On this page</summary><ol>${toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join('')}</ol></details>` : ''}
-${lead ? `<div class="side-cta"><span class="eyebrow">Free to ask</span><p class="t">Planning a home in ${esc(c.city)}?</p><p>Share your floor plan and budget. We will suggest layouts and materials that suit your home.</p><a class="btn" href="${lead}">Book consultation ${ARROW}</a></div>` : ''}
+${approved ? sideButton(lead) : lead ? `<div class="side-cta"><span class="eyebrow">Design consultation</span><p class="t">Planning a home in ${esc(c.city)}?</p><p>Share your floor plan and budget. We will suggest layouts and materials that suit your home.</p><a class="btn" href="${lead}">${CTA_LABEL} ${ARROW}</a></div>` : ''}
 </aside>
 </div>
 </main>`;
@@ -437,9 +461,10 @@ for (const p of posts) {
   const m = p.meta;
   const { html, sources } = renderBody(p.body, blogFacts);
   const content = insertPalettes(insertImages(finishHtml(html), m.images, p.file), m.palettes, p.file);
-  const { html: withIds, toc } = addHeadingIds(content);
+  const approved = m.approved_copy ? approvedParts(content) : null;
+  const { html: withIds, toc } = addHeadingIds(approved ? approved.prose : content);
   const lead = leadUrl();
-  const prose = insertMidCta(withIds, lead, m.mid_cta || 'Send us your floor plan. We will suggest a layout and a storage plan before you spend on anything.');
+  const prose = approved ? withIds : insertMidCta(withIds, lead, m.mid_cta || 'Send us your floor plan. We will suggest a layout and a storage plan before you spend on anything.');
   const faqs = extractFaqs(p.body);
   const hero = heroFor(m);
   const image = hero || photoFor(m.images);
@@ -473,25 +498,25 @@ ${bc.html}
 <div${hero ? ' class="hgrid"' : ''}><div>
 <span class="eyebrow pill">${esc(m.category || 'Planning')}</span>
 <h1>${esc(m.h1)}</h1>
-<p class="lede">${esc(m.description)}</p>
+${approved ? '' : `<p class="lede">${esc(m.description)}</p>`}
 <div class="post-meta"><p class="byline">Written by <b>${authorLine}</b></p><p class="byline">Published <time datetime="${published}">${fmtDate(published)}</time>${updated !== published ? ` · Updated <time datetime="${updated}">${fmtDate(updated)}</time>` : ''}</p><p class="byline">${readMins(words)} min read</p></div>
 </div>${hero ? `<figure class="hero-fig"><img src="${esc(hero.src)}" width="${hero.width}" height="${hero.height}" alt="${esc(hero.alt)}" fetchpriority="high" decoding="async"><figcaption>${esc(hero.caption || 'A 2BHK Interiors design (3D visualisation)')}</figcaption></figure>` : ''}</div>
 </div></section>
 <div class="in layout">
-<article>
+<article${approved ? ' class="approved"' : ''}>
 <div class="prose">
 ${prose}
 </div>
-${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || 'Want a second opinion on your 2BHK plan?')}</h2>
+${approved ? approved.closing : `${lead ? `<section class="cta" aria-labelledby="cta-h"><span class="eyebrow">Design consultation</span><h2 id="cta-h">${esc(m.cta_heading || 'Want a second opinion on your 2BHK plan?')}</h2>
 <p>${esc(m.cta_text || 'Share your floor plan and budget. We will talk you through layouts, storage and materials before you commit to anything.')}</p>
-<a class="btn" href="${lead}">Talk to 2BHK Interiors ${ARROW}</a></section>` : ''}
-<section class="studio" aria-label="About the author"><span class="mono" aria-hidden="true">${esc(author.name.slice(0, 2).toUpperCase())}</span><div><p><b>Written by ${authorLine}.</b> ${esc(config.siteName)} is a residential interior design studio based in Bengaluru that plans two-bedroom homes for clients in cities across India, from mood boards to scaled 2D layouts and 3D visualisation.</p><p class="links"><a href="/about/">About the studio</a><a href="/portfolio/">See our portfolio</a><a href="/services/">How we work</a></p></div></section>
+<a class="btn" href="${lead}">${CTA_LABEL} ${ARROW}</a></section>` : ''}
+<section class="studio" aria-label="About the author"><span class="mono" aria-hidden="true">${esc(author.name.slice(0, 2).toUpperCase())}</span><div><p><b>Written by ${authorLine}.</b> ${esc(config.siteName)} is a residential interior design studio based in Bengaluru that plans two-bedroom homes for clients in cities across India, from mood boards to scaled 2D layouts and 3D visualisation.</p><p class="links"><a href="/about/">About the studio</a><a href="/portfolio/">See our portfolio</a><a href="/services/">How we work</a></p></div></section>`}
 ${related.length ? `<section class="related" aria-labelledby="related-h"><h2 id="related-h">Keep reading</h2><ul class="grid">${related.map((o) => postCard(o, 9)).join('')}</ul></section>` : ''}
 ${sources.length ? `<section class="sources" aria-labelledby="src-h"><h2 id="src-h">Sources</h2><ol>${sources.map((s, i) => `<li id="source-${i + 1}">${esc(s.publisher)}: <a href="${s.url}" rel="noopener">${esc(s.title)}</a> (accessed ${esc(s.accessed)})</li>`).join('')}</ol></section>` : ''}
 </article>
 <aside class="side" aria-label="On this page">
 ${toc.length ? `<details class="toc" open><summary class="eyebrow">On this page</summary><ol>${toc.map((t) => `<li><a href="#${t.id}">${t.text}</a></li>`).join('')}</ol></details>` : ''}
-${lead ? `<div class="side-cta"><span class="eyebrow">Free to ask</span><p class="t">Planning a 2BHK?</p><p>Share your floor plan and budget. We will suggest layouts and materials that suit your home.</p><a class="btn" href="${lead}">Book consultation ${ARROW}</a></div>` : ''}
+${approved ? sideButton(lead) : lead ? `<div class="side-cta"><span class="eyebrow">Design consultation</span><p class="t">Planning a 2BHK?</p><p>Share your floor plan and budget. We will suggest layouts and materials that suit your home.</p><a class="btn" href="${lead}">${CTA_LABEL} ${ARROW}</a></div>` : ''}
 </aside>
 </div>
 </main>`;

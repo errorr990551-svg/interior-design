@@ -5,11 +5,11 @@ import HomePage from './pages/HomePage';
 import AboutPage from './pages/AboutPage';
 import ServicesPage from './pages/ServicesPage';
 import PortfolioPage from './pages/PortfolioPage';
-import ConsultationModal from './components/ConsultationModal';
-import { track } from './lib/tracking';
-import ProjectModal from './components/ProjectModal';
+import ImageModal from './components/ImageModal';
+import { installConsultationTriggers, openConsultation, SEEN_KEY } from './consultation/popup';
 import NotFoundPage from './pages/NotFoundPage';
 import ServiceDetailPage from './pages/ServiceDetailPage';
+import ServiceCopyPage from './pages/ServiceCopyPage';
 import TwoBhkGuidePage from './pages/TwoBhkGuidePage';
 import { routeForPath, routeForPage, applyHead } from './site';
 
@@ -18,9 +18,7 @@ const currentPath = () => (typeof window === 'undefined' ? '/' : window.location
 export default function App({ initialPath }) {
   // A page id from ROUTES in site.js (or 'notfound'), derived from the URL
   const [currentPage, setCurrentPage] = useState(() => routeForPath(initialPath ?? currentPath()).page);
-  const [isConsultationOpen, setIsConsultationOpen] = useState(false);
-  const [selectedProject, setSelectedProject] = useState(null);
-  const [modalImageUrl, setModalImageUrl] = useState(null);
+  const [enlargedImage, setEnlargedImage] = useState(null);
 
   // Consultation popup for first-time visitors, shown only once they've engaged with the page
   // (scrolled 40% of it or stayed 30 seconds), not as an interstitial on arrival.
@@ -29,18 +27,17 @@ export default function App({ initialPath }) {
     try {
       const searchParams = new URLSearchParams(window.location.search);
       const forcePopup = searchParams.get('popup') === 'true' || searchParams.get('test') === 'true';
-      if (localStorage.getItem('twobhk_seen_consultation_popup') && !forcePopup) return;
+      if (localStorage.getItem(SEEN_KEY) && !forcePopup) return;
 
       let done = false;
       const open = () => {
         if (done) return;
         done = true;
-        setIsConsultationOpen(true);
-        track('consultation_open', { method: 'auto_popup' });
-        try {
-          localStorage.setItem('twobhk_seen_consultation_popup', 'true');
-        } catch (_) {}
         cleanup();
+        // Already opened and closed by hand on this visit: don't show it again
+        if (localStorage.getItem(SEEN_KEY) && !forcePopup) return;
+        openConsultation('auto_popup');
+        localStorage.setItem(SEEN_KEY, 'true');
       };
       const onScroll = () => {
         const scrollable = document.documentElement.scrollHeight - window.innerHeight;
@@ -58,18 +55,8 @@ export default function App({ initialPath }) {
     }
   }, []);
 
-  // /#consultation (used by the city guide pages) opens the consultation form directly
-  useEffect(() => {
-    const openFromHash = () => {
-      if (window.location.hash === '#consultation') {
-        setIsConsultationOpen(true);
-        track('consultation_open', { method: 'link' });
-      }
-    };
-    openFromHash();
-    window.addEventListener('hashchange', openFromHash);
-    return () => window.removeEventListener('hashchange', openFromHash);
-  }, []);
+  // Consultation links and the #consultation hash open the popup on every page
+  useEffect(() => installConsultationTriggers(), []);
 
   // Back/forward buttons
   useEffect(() => {
@@ -97,126 +84,30 @@ export default function App({ initialPath }) {
     }
   };
 
-  const handleOpenConsultation = () => {
-    setIsConsultationOpen(true);
-    track('consultation_open', { method: 'button' });
-  };
-  const handleCloseConsultation = () => {
-    setIsConsultationOpen(false);
-    if (window.location.hash === '#consultation') {
-      window.history.replaceState({}, '', window.location.pathname + window.location.search);
-    }
-    try {
-      localStorage.setItem('twobhk_seen_consultation_popup', 'true');
-    } catch (_) {}
-  };
-
-  const handleSelectProject = (project) => {
-    if (project?.isPdf) {
-      handleNavigate('portfolio');
-      return;
-    }
-    setSelectedProject(project);
-    setModalImageUrl(null);
-  };
-
-  const handleOpenGallery = (imageUrl) => {
-    setModalImageUrl(imageUrl);
-    setSelectedProject(null);
-  };
-
-  const handleCloseModal = () => {
-    setSelectedProject(null);
-    setModalImageUrl(null);
-  };
-
   const activeRoute = currentPage === 'notfound' ? null : routeForPage(currentPage);
+  const ServicePage = activeRoute?.service && (activeRoute.service.copy ? ServiceCopyPage : ServiceDetailPage);
 
   return (
     <div className="min-h-screen bg-[#0e0e0e] text-[#f5f5f5] selection:bg-amber-400 selection:text-black">
       {/* 1. Global Navigation Bar */}
-      <Navbar
-        currentPage={currentPage}
-        onNavigate={handleNavigate}
-        onOpenConsultation={handleOpenConsultation}
-      />
+      <Navbar currentPage={currentPage} onNavigate={handleNavigate} />
 
       {/* 2. Active Page Renderer */}
       <main>
-        {currentPage === 'home' && (
-          <HomePage
-            onOpenConsultation={handleOpenConsultation}
-            onSelectProject={handleSelectProject}
-            onOpenGallery={handleOpenGallery}
-            onNavigateToAbout={() => handleNavigate('about')}
-            onNavigateToServices={() => handleNavigate('services')}
-            onNavigateToPortfolio={() => handleNavigate('portfolio')}
-            onNavigate={handleNavigate}
-          />
-        )}
-
-        {currentPage === 'about' && (
-          <AboutPage
-            onOpenConsultation={handleOpenConsultation}
-            onNavigateHome={() => handleNavigate('home')}
-          />
-        )}
-
-        {currentPage === 'services' && (
-          <ServicesPage
-            onOpenConsultation={handleOpenConsultation}
-            onNavigateHome={() => handleNavigate('home')}
-            onNavigate={handleNavigate}
-          />
-        )}
-
-        {activeRoute?.service && (
-          <ServiceDetailPage
-            key={activeRoute.page}
-            service={activeRoute.service}
-            onOpenConsultation={handleOpenConsultation}
-            onNavigate={handleNavigate}
-          />
-        )}
-
-        {activeRoute?.guide && (
-          <TwoBhkGuidePage
-            guide={activeRoute.guide}
-            onOpenConsultation={handleOpenConsultation}
-            onNavigate={handleNavigate}
-          />
-        )}
-
-        {currentPage === 'portfolio' && (
-          <PortfolioPage
-            onOpenConsultation={handleOpenConsultation}
-            onNavigateHome={() => handleNavigate('home')}
-            onSelectProject={handleSelectProject}
-          />
-        )}
-
+        {currentPage === 'home' && <HomePage onNavigate={handleNavigate} />}
+        {currentPage === 'about' && <AboutPage onNavigateHome={() => handleNavigate('home')} />}
+        {currentPage === 'services' && <ServicesPage onNavigate={handleNavigate} />}
+        {currentPage === 'portfolio' && <PortfolioPage onNavigate={handleNavigate} onOpenImage={setEnlargedImage} />}
+        {currentPage === 'guide-2bhk' && <TwoBhkGuidePage onNavigate={handleNavigate} />}
+        {ServicePage && <ServicePage key={activeRoute.page} service={activeRoute.service} onNavigate={handleNavigate} />}
         {currentPage === 'notfound' && <NotFoundPage onNavigate={handleNavigate} />}
       </main>
 
       {/* 3. Global Footer */}
-      <Footer
-        onNavigate={handleNavigate}
-        onOpenConsultation={handleOpenConsultation}
-      />
+      <Footer onNavigate={handleNavigate} />
 
-      {/* Interactive Booking Modal */}
-      <ConsultationModal
-        isOpen={isConsultationOpen}
-        onClose={handleCloseConsultation}
-      />
-
-      {/* Interactive Project / Gallery Modal */}
-      <ProjectModal
-        project={selectedProject}
-        imageUrl={modalImageUrl}
-        onClose={handleCloseModal}
-        onBookConsultation={handleOpenConsultation}
-      />
+      {/* Enlarged portfolio render */}
+      <ImageModal image={enlargedImage} onClose={() => setEnlargedImage(null)} />
     </div>
   );
 }

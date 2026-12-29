@@ -12,6 +12,7 @@ import {
   ROOT, REPORTS, loadConfig, loadCities, saveCities, loadCityPage, loadFacts, loadPosts,
   factIdsIn, plainText, h2Sections, isFaqHeading, FACT_TOKEN, today,
 } from './lib.mjs';
+import { LEAD_HREF } from './pages.mjs';
 
 const argv = process.argv.slice(2);
 const opt = (n) => (argv.find((a) => a.startsWith(`--${n}=`)) || '').split('=')[1];
@@ -68,7 +69,9 @@ for (const c of targets) {
   const { facts = [] } = loadFacts(c.slug);
   const byId = new Map(facts.map((f) => [f.id, f]));
   const gates = {};
-  const fail = (g, msg) => (gates[g] ||= []).push(msg);
+  // Approved copy is published word for word, so the writing gates (facts, depth) don't apply to it.
+  const approved = page.meta.approved_copy === true;
+  const fail = (g, msg) => { if (!(approved && g <= 3)) (gates[g] ||= []).push(msg); };
 
   // Gate 1: facts — every marker resolves, every numeric sentence carries a marker.
   const ids = factIdsIn(page.body);
@@ -124,7 +127,7 @@ for (const c of targets) {
   for (const a of article.querySelectorAll('a')) {
     const href = a.getAttribute('href') || '';
     const text = a.textContent.trim();
-    if (href.startsWith('#')) continue;
+    if (href.startsWith('#') || href === LEAD_HREF) continue;
     if (GENERIC_ANCHORS.test(text)) fail(5, `generic anchor text "${text}" -> ${href}`);
     if (href.startsWith('/')) {
       const file = path.join(PREVIEW, href.split('#')[0], href.endsWith('/') ? 'index.html' : '');
@@ -145,22 +148,22 @@ for (const c of targets) {
   const cityLinks = new Set([...targetsSeen.keys()].filter((h) => builtCities.some((o) => o.url === h && o.slug !== c.slug)));
   const contextualCity = contentLinks.filter((a) => builtCities.some((o) => o.url === a.getAttribute('href') && o.slug !== c.slug));
   const needCities = Math.min(3, builtCities.length - 1);
-  if (cityLinks.size < needCities) fail(5, `${cityLinks.size} nearby-city links (need ${needCities})`);
-  if (builtCities.length > 1 && !contextualCity.length) fail(5, 'no contextual in-text link to another city guide');
+  if (!approved && cityLinks.size < needCities) fail(5, `${cityLinks.size} nearby-city links (need ${needCities})`);
+  if (!approved && builtCities.length > 1 && !contextualCity.length) fail(5, 'no contextual in-text link to another city guide');
   const guideLinks = contentLinks.filter((a) => (a.getAttribute('href') || '').startsWith('/blog/'));
   const needGuides = Math.min(2, guideCount);
   if (guideLinks.length < needGuides) fail(5, `${guideLinks.length} blog-post links (need ${needGuides})`);
   const crumbHrefs = root.querySelectorAll('nav.crumbs a').map((a) => a.getAttribute('href'));
   if (!crumbHrefs.includes(`/interior-design/${c.state_slug}/`) || !crumbHrefs.includes('/interior-design/')) fail(5, 'breadcrumbs missing state or national hub link');
   if (!(graph[c.url]?.inbound.length)) fail(5, 'orphan page: no inbound internal links');
-  if (!nearbySec && builtCities.length > 2) fail(5, 'no "Nearby city guides" block');
-  if (!sourcesSec) fail(5, 'no sources section');
+  if (!approved && !nearbySec && builtCities.length > 2) fail(5, 'no "Nearby city guides" block');
+  if (!approved && !sourcesSec) fail(5, 'no sources section');
 
   // Gate 6: technical.
   const title = root.querySelector('title')?.textContent || '';
   const desc = root.querySelector('meta[name="description"]')?.getAttribute('content') || '';
-  if (title.length < 50 || title.length > 60) fail(6, `title is ${title.length} chars (50-60): "${title}"`);
-  if (desc.length < 140 || desc.length > 155) fail(6, `meta description is ${desc.length} chars (140-155)`);
+  if (title.length > 60 || (!approved && title.length < 50)) fail(6, `title is ${title.length} chars (50-60): "${title}"`);
+  if (desc.length > 160 || (!approved && (desc.length < 140 || desc.length > 155))) fail(6, `meta description is ${desc.length} chars (140-155)`);
   const h1s = root.querySelectorAll('h1');
   if (h1s.length !== 1) fail(6, `${h1s.length} H1 tags (need exactly 1)`);
   const canonical = root.querySelector('link[rel="canonical"]')?.getAttribute('href');
@@ -197,7 +200,7 @@ for (const c of targets) {
   if (!article.querySelectorAll('img').length) blockers.push('no images (add the studio\'s own or licensed images)');
   if (/livspace/i.test(page.body + JSON.stringify(page.meta))) blockers.push('page mentions Livspace (2BHK Interiors is not associated with Livspace)');
 
-  results.push({ c, gates, blockers, words: totalWords, facts: usedSpecific.length, overlap: worst });
+  results.push({ c, approved, gates, blockers, words: totalWords, facts: usedSpecific.length, overlap: worst });
 }
 
 
@@ -209,7 +212,8 @@ const postShingles = new Map(allPosts.map((p) => [p.slug, shingles(plainText(p.b
 const postResults = [];
 for (const p of postTargets) {
   const gates = {};
-  const fail = (g, msg) => (gates[g] ||= []).push(msg);
+  const approved = p.meta.approved_copy === true;
+  const fail = (g, msg) => { if (!(approved && g <= 3)) (gates[g] ||= []).push(msg); };
   for (const id of new Set(factIdsIn(p.body))) if (!blogFacts.has(id)) fail(1, `marker {{f:${id}}} has no entry in data/facts/blog.json`);
   const prose = p.body.replace(/^\s*#{1,6} .*$/gm, '').replace(/\]\([^)]*\)/g, ']');
   for (const u of prose.split(/\n+|(?<=[.!?])\s+(?=[A-Z₹"(])/).map((x) => x.trim()).filter(Boolean)) {
@@ -245,7 +249,7 @@ for (const p of postTargets) {
   for (const a of prosePart.querySelectorAll('a')) {
     const href = a.getAttribute('href') || '';
     const text = a.textContent.trim();
-    if (href.startsWith('#')) continue;
+    if (href.startsWith('#') || href === LEAD_HREF) continue;
     if (GENERIC_ANCHORS.test(text)) fail(5, `generic anchor text "${text}" -> ${href}`);
     if (/livspace\.com/i.test(href)) fail(5, `link to livspace.com: ${href}`);
     if (!href.startsWith('/')) continue;
@@ -266,8 +270,8 @@ for (const p of postTargets) {
 
   const title = root.querySelector('title')?.textContent || '';
   const desc = root.querySelector('meta[name="description"]')?.getAttribute('content') || '';
-  if (title.length < 45 || title.length > 60) fail(6, `title is ${title.length} chars (45-60): "${title}"`);
-  if (desc.length < 140 || desc.length > 155) fail(6, `meta description is ${desc.length} chars (140-155)`);
+  if (title.length > 60 || (!approved && title.length < 45)) fail(6, `title is ${title.length} chars (45-60): "${title}"`);
+  if (desc.length > 160 || (!approved && (desc.length < 140 || desc.length > 155))) fail(6, `meta description is ${desc.length} chars (140-155)`);
   if (root.querySelectorAll('h1').length !== 1) fail(6, 'need exactly one H1');
   if (root.querySelector('link[rel="canonical"]')?.getAttribute('href') !== SITE + p.url) fail(6, 'wrong canonical');
   if (!/^[a-z0-9-]+$/.test(p.slug)) fail(6, `slug not lowercase-hyphenated: ${p.slug}`);
@@ -294,18 +298,20 @@ for (const p of postTargets) {
   for (const img of imgs) if (!img.getAttribute('alt') || !img.getAttribute('width') || !img.getAttribute('height')) fail(6, `image without alt/width/height: ${img.getAttribute('src')}`);
   if (!sitemap.includes(SITE + p.url)) fail(6, 'missing from sitemap');
   for (const k of ['title', 'description', 'h1', 'category', 'published', 'primary_keyword']) if (!p.meta[k]) fail(6, `front matter missing ${k}`);
-  postResults.push({ p, gates, words, overlap: worst });
+  postResults.push({ p, approved, gates, words, overlap: worst });
 }
 
 // Site-wide link checks across every built page.
 const orphans = Object.values(graph).filter((p) => p.type === 'city' && !p.inbound.length).map((p) => p.url);
 const heavy = Object.values(graph).filter((p) => p.outbound.length > 100).map((p) => p.url);
 
+// The writing gates are skipped, not passed, on approved copy.
+const cell = (r, g) => (r.approved && g <= 3 ? 'n/a' : r.gates[g] ? `FAIL (${r.gates[g].length})` : 'pass');
 const GATE_NAMES = { 1: 'Facts', 2: 'Uniqueness', 3: 'Depth', 4: 'Phrasing', 5: 'Links', 6: 'Technical' };
 let md = `# Content QA — ${today()}\n\nPreview build: \`.content-preview/\`. Gate 7 (skeptical-homeowner self-review) is manual.\n\n`;
 md += `| City | Words | City facts | Max overlap | ${Object.values(GATE_NAMES).join(' | ')} | Publish blockers |\n|---|---|---|---|${Object.keys(GATE_NAMES).map(() => '---').join('|')}|---|\n`;
 for (const r of results) {
-  md += `| ${r.c.city} | ${r.words} | ${r.facts} | ${(r.overlap.score * 100).toFixed(1)}%${r.overlap.slug ? ` (${r.overlap.slug})` : ''} | ${Object.keys(GATE_NAMES).map((g) => (r.gates[g] ? `FAIL (${r.gates[g].length})` : 'pass')).join(' | ')} | ${r.blockers.length} |\n`;
+  md += `| ${r.c.city} | ${r.words} | ${r.facts} | ${(r.overlap.score * 100).toFixed(1)}%${r.overlap.slug ? ` (${r.overlap.slug})` : ''} | ${Object.keys(GATE_NAMES).map((g) => cell(r, g)).join(' | ')} | ${r.blockers.length} |\n`;
 }
 for (const r of results) {
   md += `\n## ${r.c.city} (${r.c.url})\n`;
@@ -315,7 +321,7 @@ for (const r of results) {
 }
 if (postResults.length) {
   md += `\n## Blog posts\n\n| Post | Words | Max overlap | ${Object.values(GATE_NAMES).join(' | ')} |\n|---|---|---|${Object.keys(GATE_NAMES).map(() => '---').join('|')}|\n`;
-  for (const r of postResults) md += `| ${r.p.slug} | ${r.words} | ${(r.overlap.score * 100).toFixed(1)}%${r.overlap.slug ? ` (${r.overlap.slug})` : ''} | ${Object.keys(GATE_NAMES).map((g) => (r.gates[g] ? `FAIL (${r.gates[g].length})` : 'pass')).join(' | ')} |\n`;
+  for (const r of postResults) md += `| ${r.p.slug} | ${r.words} | ${(r.overlap.score * 100).toFixed(1)}%${r.overlap.slug ? ` (${r.overlap.slug})` : ''} | ${Object.keys(GATE_NAMES).map((g) => cell(r, g)).join(' | ')} |\n`;
   for (const r of postResults.filter((x) => Object.keys(x.gates).length)) {
     md += `\n### ${r.p.slug}\n`;
     for (const g of Object.keys(GATE_NAMES)) if (r.gates[g]) md += `\n**Gate ${g} — ${GATE_NAMES[g]}**\n${r.gates[g].map((m) => `- ${m}`).join('\n')}\n`;

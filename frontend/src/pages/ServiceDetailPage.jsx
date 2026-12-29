@@ -1,10 +1,11 @@
-import { CheckCircle2, Clock, IndianRupee, ArrowUpRight, Ruler } from 'lucide-react';
+import { CheckCircle2, Clock, IndianRupee, ArrowUpRight } from 'lucide-react';
 import FAQSection from '../components/FAQSection';
 import CTASection from '../components/CTASection';
 import PageLink from '../components/PageLink';
+import ConsultationLink from '../components/ConsultationLink';
 import { SERVICE_PAGES, FEE_BASIS, FEE_NOTE } from '../content/services';
 
-export default function ServiceDetailPage({ service, onOpenConsultation, onNavigate }) {
+export default function ServiceDetailPage({ service, onNavigate }) {
   const others = SERVICE_PAGES.filter((s) => s.slug !== service.slug);
 
   return (
@@ -27,13 +28,7 @@ export default function ServiceDetailPage({ service, onOpenConsultation, onNavig
             {service.intro.map((p) => (
               <p key={p.slice(0, 24)} className="text-base sm:text-lg text-neutral-300 font-light leading-relaxed">{p}</p>
             ))}
-            <button
-              onClick={onOpenConsultation}
-              className="group inline-flex items-center gap-3 bg-amber-400 hover:bg-amber-300 text-black px-7 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest transition-all cursor-pointer"
-            >
-              <span>Book a Design Consultation</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </button>
+            <ConsultationLink className="bg-amber-400 hover:bg-amber-300 text-black px-7 py-3.5" />
           </div>
           <figure className="lg:col-span-5 rounded-3xl overflow-hidden border border-white/15 bg-[#141414] p-3">
             <img
@@ -86,16 +81,6 @@ export default function ServiceDetailPage({ service, onOpenConsultation, onNavig
               </li>
             ))}
           </ol>
-
-          {service.clearances && (
-            <div className="p-6 sm:p-8 rounded-2xl bg-[#141414] border border-white/10 space-y-3">
-              <div className="flex items-center gap-2 text-amber-300 text-xs font-bold uppercase tracking-wider font-syne">
-                <Ruler className="w-4 h-4" />
-                <span>{service.clearances.heading}</span>
-              </div>
-              <p className="text-sm sm:text-base text-neutral-300 font-light leading-relaxed">{service.clearances.text}</p>
-            </div>
-          )}
         </div>
       </section>
 
@@ -164,8 +149,6 @@ export default function ServiceDetailPage({ service, onOpenConsultation, onNavig
       <CTASection
         headline="Ready to Start Designing?"
         subtext="Tell us about your space and which service you're interested in, and we'll get back to you to schedule a consultation."
-        buttonText="Book a Design Consultation"
-        onOpenConsultation={onOpenConsultation}
       />
     </div>
   );

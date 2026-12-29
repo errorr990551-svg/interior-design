@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import PageLink from './PageLink';
+import ConsultationLink from './ConsultationLink';
 
-export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsultation }) {
+export default function Navbar({ currentPage = 'home', onNavigate }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -91,13 +92,7 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
 
         {/* Action CTA */}
         <div className="hidden xl:flex items-center space-x-4">
-          <button
-            onClick={onOpenConsultation}
-            className="group flex items-center gap-2 whitespace-nowrap text-xs font-semibold tracking-widest uppercase border border-amber-400/40 text-amber-200 px-5 py-2.5 rounded-full hover:bg-amber-400 hover:text-black transition-all duration-300 shadow-md cursor-pointer"
-          >
-            <span>Book Consultation</span>
-            <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </button>
+          <ConsultationLink className="whitespace-nowrap border border-amber-400/40 text-amber-200 px-5 py-2.5 hover:bg-amber-400 hover:text-black" />
         </div>
 
         {/* Mobile Menu Button */}
@@ -134,17 +129,8 @@ export default function Navbar({ currentPage = 'home', onNavigate, onOpenConsult
             <a href="/blog/" className="text-left text-lg font-medium transition-colors text-neutral-200 hover:text-white">
               Blog
             </a>
-            <div className="pt-4 border-t border-white/10">
-              <button
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  onOpenConsultation();
-                }}
-                className="w-full flex items-center justify-center gap-2 text-xs font-bold tracking-widest uppercase bg-amber-400 text-black py-3 rounded-full hover:bg-amber-300 transition-colors"
-              >
-                <span>Book Consultation</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </button>
+            <div className="pt-4 border-t border-white/10" onClick={() => setMobileMenuOpen(false)}>
+              <ConsultationLink className="w-full bg-amber-400 text-black px-4 py-3.5 hover:bg-amber-300" />
             </div>
           </div>
         </div>

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-29",
   "mode": "production",
   "pages": {
     "/interior-design/maharashtra/mumbai/": {
       "url": "/interior-design/maharashtra/mumbai/",
-      "title": "2BHK Interior Design in Mumbai: Small Flats, Monsoon, Costs",
+      "title": "Interior Design for 2BHK Flat in Mumbai | Remote Design",
       "type": "city",
       "state": "Maharashtra",
       "lat": 19.076,
@@ -12,14 +12,8 @@
       "outbound": [
         "/interior-design/",
         "/interior-design/maharashtra/",
-        "/interior-design/maharashtra/thane/",
-        "/blog/what-decides-2bhk-interior-cost/",
-        "/blog/save-money-on-2bhk-interiors/",
-        "/interior-design/maharashtra/navi-mumbai/",
-        "/interior-design/maharashtra/mira-bhayandar/",
-        "/interior-design/maharashtra/panvel/",
-        "/interior-design/maharashtra/kalyan-dombivli/",
-        "/interior-design/maharashtra/ulhasnagar/"
+        "/blog/storage-ideas-for-2bhk/",
+        "/blog/what-decides-2bhk-interior-cost/"
       ],
       "inbound": [
         "/interior-design/maharashtra/navi-mumbai/",
@@ -55,7 +49,6 @@
         "/interior-design/maharashtra/mira-bhayandar/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/pune/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
@@ -88,7 +81,6 @@
         "/interior-design/maharashtra/vasai-virar/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/nashik/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
@@ -131,8 +123,7 @@
         "/interior-design/maharashtra/latur/",
         "/interior-design/maharashtra/ahilyanagar/",
         "/interior-design/maharashtra/",
-        "/interior-design/",
-        "/blog/2bhk-interior-timeline/"
+        "/interior-design/"
       ]
     },
     "/interior-design/maharashtra/nashik/": {
@@ -286,7 +277,7 @@
     },
     "/interior-design/karnataka/bengaluru/": {
       "url": "/interior-design/karnataka/bengaluru/",
-      "title": "2BHK Interior Cost in Bangalore (Bengaluru): Planning Guide",
+      "title": "2BHK Interior Cost in Bangalore: Design Fee and Build Quote",
       "type": "city",
       "state": "Karnataka",
       "lat": 12.9716,
@@ -294,15 +285,11 @@
       "outbound": [
         "/interior-design/",
         "/interior-design/karnataka/",
-        "/blog/sliding-vs-hinged-wardrobes/",
-        "/blog/storage-ideas-for-2bhk/",
         "/blog/what-decides-2bhk-interior-cost/",
-        "/blog/how-online-interior-design-works/",
-        "/interior-design/tamil-nadu/chennai/",
-        "/interior-design/telangana/hyderabad/",
-        "/interior-design/tamil-nadu/coimbatore/",
-        "/interior-design/kerala/kochi/",
-        "/interior-design/maharashtra/ichalkaranji/"
+        "/blog/save-money-on-2bhk-interiors/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/interior-design-contract-and-payments/",
+        "/blog/2bhk-interior-timeline/"
       ],
       "inbound": [
         "/interior-design/tamil-nadu/coimbatore/",
@@ -334,7 +321,6 @@
         "/interior-design/maharashtra/kolhapur/"
       ],
       "inbound": [
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/kerala/kochi/",
         "/interior-design/tamil-nadu/chennai/",
         "/interior-design/tamil-nadu/",
@@ -361,7 +347,6 @@
         "/interior-design/maharashtra/kolhapur/"
       ],
       "inbound": [
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/coimbatore/",
         "/interior-design/tamil-nadu/chennai/",
         "/interior-design/kerala/",
@@ -388,7 +373,6 @@
         "/interior-design/andhra-pradesh/visakhapatnam/"
       ],
       "inbound": [
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/coimbatore/",
         "/interior-design/kerala/kochi/",
         "/interior-design/andhra-pradesh/visakhapatnam/",
@@ -416,7 +400,6 @@
         "/interior-design/maharashtra/chandrapur/"
       ],
       "inbound": [
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/chennai/",
         "/interior-design/andhra-pradesh/visakhapatnam/",
         "/interior-design/telangana/",
@@ -921,7 +904,6 @@
         "/interior-design/maharashtra/mumbai/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/pune/",
@@ -956,7 +938,6 @@
         "/interior-design/maharashtra/mumbai/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/pune/",
@@ -992,7 +973,6 @@
         "/interior-design/maharashtra/navi-mumbai/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/thane/",
         "/interior-design/maharashtra/nashik/",
@@ -1085,7 +1065,6 @@
         "/interior-design/maharashtra/mira-bhayandar/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
         "/interior-design/maharashtra/pune/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
@@ -1118,7 +1097,6 @@
         "/interior-design/maharashtra/solapur/",
         "/interior-design/maharashtra/sangli-miraj-and-kupwad/",
         "/interior-design/maharashtra/kolhapur/",
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/coimbatore/",
         "/interior-design/kerala/kochi/",
         "/interior-design/maharashtra/",
@@ -2207,13 +2185,11 @@
     },
     "/blog/2bhk-interior-timeline/": {
       "url": "/blog/2bhk-interior-timeline/",
-      "title": "How Long Do 2BHK Interiors Take? A Stage-by-Stage Timeline",
+      "title": "How Long Does a 2BHK Interior Take? Design to Handover",
       "type": "post",
       "category": "Process",
       "outbound": [
         "/blog/",
-        "/blog/how-to-measure-your-flat/",
-        "/interior-design/maharashtra/pune/",
         "/blog/modular-vs-carpenter-made-furniture/",
         "/blog/interior-design-contract-and-payments/",
         "/blog/new-flat-possession-checklist/",
@@ -2222,6 +2198,7 @@
       "inbound": [
         "/interior-design/maharashtra/nashik/",
         "/interior-design/maharashtra/chhatrapati-sambhajinagar/",
+        "/interior-design/karnataka/bengaluru/",
         "/interior-design/telangana/hyderabad/",
         "/interior-design/maharashtra/ulhasnagar/",
         "/blog/",
@@ -2300,6 +2277,7 @@
       ],
       "inbound": [
         "/interior-design/maharashtra/pune/",
+        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/coimbatore/",
         "/interior-design/delhi/delhi/",
         "/interior-design/uttar-pradesh/kanpur/",
@@ -2385,6 +2363,7 @@
         "/blog/2bhk-interior-design-packages/",
         "/blog/prepare-for-interior-design-consultation/",
         "/blog/design-only-vs-turnkey-vs-modular/",
+        "/blog/interior-design-contract-and-payments/",
         "/blog/questions-to-ask-an-interior-designer/"
       ]
     },
@@ -2404,7 +2383,6 @@
       ],
       "inbound": [
         "/interior-design/maharashtra/kolhapur/",
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/maharashtra/pimpri-chinchwad/",
         "/blog/",
         "/blog/how-to-review-3d-interior-designs/",
@@ -2430,7 +2408,6 @@
         "/blog/",
         "/blog/prepare-for-interior-design-consultation/",
         "/blog/small-2bhk-space-saving-ideas/",
-        "/blog/2bhk-interior-timeline/",
         "/blog/2bhk-kitchen-layouts/",
         "/blog/false-ceiling-for-2bhk/",
         "/blog/how-online-interior-design-works/",
@@ -2441,18 +2418,20 @@
     },
     "/blog/interior-design-contract-and-payments/": {
       "url": "/blog/interior-design-contract-and-payments/",
-      "title": "Interior Design Contracts: Payment Stages and Key Clauses",
+      "title": "Interior Designer Payment Schedule: What to Check",
       "type": "post",
       "category": "Hiring & contracts",
       "outbound": [
         "/blog/",
-        "/blog/compare-interior-design-quotes/",
+        "/blog/how-interior-designers-charge/",
         "/blog/2bhk-interior-timeline/",
-        "/blog/new-flat-possession-checklist/",
-        "/blog/questions-to-ask-an-interior-designer/"
+        "/blog/questions-to-ask-an-interior-designer/",
+        "/blog/compare-interior-design-quotes/",
+        "/blog/new-flat-possession-checklist/"
       ],
       "inbound": [
         "/interior-design/maharashtra/pune/",
+        "/interior-design/karnataka/bengaluru/",
         "/interior-design/tamil-nadu/chennai/",
         "/interior-design/rajasthan/jaipur/",
         "/interior-design/delhi/delhi/",
@@ -2687,8 +2666,8 @@
         "/blog/storage-ideas-for-2bhk/"
       ],
       "inbound": [
-        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/solapur/",
+        "/interior-design/karnataka/bengaluru/",
         "/interior-design/kerala/kochi/",
         "/interior-design/gujarat/ahmedabad/",
         "/interior-design/punjab/ludhiana/",
@@ -2739,7 +2718,6 @@
       ],
       "inbound": [
         "/interior-design/maharashtra/navi-mumbai/",
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/madhya-pradesh/indore/",
         "/interior-design/gujarat/surat/",
         "/interior-design/west-bengal/kolkata/",
@@ -2769,8 +2747,8 @@
         "/blog/plywood-grades-explained/"
       ],
       "inbound": [
+        "/interior-design/maharashtra/mumbai/",
         "/interior-design/maharashtra/navi-mumbai/",
-        "/interior-design/karnataka/bengaluru/",
         "/interior-design/kerala/kochi/",
         "/interior-design/gujarat/vadodara/",
         "/interior-design/maharashtra/vasai-virar/",

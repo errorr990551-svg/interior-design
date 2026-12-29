@@ -1,6 +1,8 @@
 // Content for the individual service pages (/services/<slug>/). Shared by the page component,
 // the route list in site.js and the JSON-LD, so copy, URLs and schema stay in step.
-// Timelines repeat what the Services page already states; fees are explained, never quoted.
+// Pages with `copy` are approved drafts: all their text, metadata and FAQs come from content/pages/.
+import spacePlanning from '../../content/pages/2d-space-planning.md';
+import onlineDesign from '../../content/pages/online-interior-design.md';
 
 export const FEE_BASIS = [
   { label: 'Stages you choose', text: 'Mood board, 2D layout and 3D visualisation can be booked together or one at a time.' },
@@ -78,67 +80,10 @@ export const SERVICE_PAGES = [
     path: '/services/2d-space-planning/',
     name: '2D Space Planning',
     serviceName: '2D Interior Design & Space Planning',
-    title: '2D Space Planning and Floor Plan Layouts | 2BHK Interiors',
-    description:
-      'Scaled 2D floor plans that fix furniture, clearances, storage, switch points and plumbing before carpentry. What is included, the process and timelines.',
     schemaDescription: 'Scaled 2D floor plans covering furniture layout, clearances, storage, electrical switch points and plumbing positions.',
-    eyebrow: 'Stage 02 • Spatial foundation',
-    h1: '2D Space Planning and Floor Plans',
-    image: { src: '/images/service_2d_plan.jpg', width: 1200, height: 896, alt: 'Scaled 2D floor plan with furniture positions drawn in' },
-    intro: [
-      'A to-scale 2D floor plan maps furniture placement, walkways, storage, electrical and lighting points and plumbing positions before any styling decisions are made. This is the stage that decides whether a home works day to day.',
-      'A good layout answers the questions most people only ask after living with the wrong answer: does the sofa fit without blocking the walkway, can the wardrobe door open fully past the bed, where does the charger go beside the bed. Getting these right on paper is far cheaper than discovering them after execution.',
-    ],
-    deliverables: [
-      'Measured floor plans of the existing space',
-      'Furniture layout and zoning options',
-      'Electrical and switch-point planning',
-      'Storage and utility planning',
-      'Layout iterations before final sign-off',
-      'At handover: dimensioned CAD/PDF floor plans with furniture zoning, electrical switch points and plumbing positions',
-    ],
-    process: [
-      { title: 'Plan and measurements', text: "The builder's floor plan is a good starting point; dimensions are checked against the actual flat before anything is built." },
-      { title: 'Layout options', text: 'Furniture, storage and circulation are drawn to scale, with options where a room could work more than one way.' },
-      { title: 'Services', text: 'Switch, socket, lighting and plumbing points are marked where the furniture and appliances will actually be.' },
-      { title: 'Iterate and sign off', text: 'You review the layouts, changes are drawn in, and the signed-off plan becomes the base for 3D.' },
-    ],
-    clearances: {
-      heading: 'Clearances a layout checks',
-      text: 'For kitchens, the planning guidelines of the US-based National Kitchen & Bath Association (NKBA) recommend a work aisle of at least 1,067 mm (42 in) for one cook, 1,219 mm (48 in) for more than one, and a walkway of at least 914 mm (36 in). Where an apartment kitchen cannot meet those figures everywhere, the scaled plan shows where the compromise falls before cabinets are ordered.',
-    },
-    timeline: { value: '1–2 weeks', note: 'Depending on scope and the number of iterations' },
-    bestFor: [
-      'New flats where nothing has been built yet',
-      'Renovations that move furniture, storage or the kitchen',
-      'Anyone handing drawings to a contractor to price and build from',
-    ],
-    faqs: [
-      {
-        q: 'Do I need a 2D plan before 3D visualisation?',
-        a: 'Usually, yes. The 2D plan fixes where furniture, storage and electrical points go, and the 3D renders are built on it. For a single-room refresh where the existing layout already works, we can go straight from mood board to 3D.',
-      },
-      {
-        q: "Can you work from the builder's floor plan?",
-        a: "Yes, as a starting point. A builder's plan may not match the built flat exactly, so dimensions are checked on site before carpentry or civil work begins.",
-      },
-      {
-        q: 'Can my contractor build from your drawings?',
-        a: 'Yes. You get dimensioned CAD/PDF plans with furniture zoning, switch points and plumbing positions, so any contractor can price and build from them.',
-      },
-      {
-        q: 'Do you follow Vastu?',
-        a: 'Yes, on request. We can plan the kitchen, pooja space, bed positions and entrance to Vastu guidelines while keeping the layout practical.',
-      },
-      {
-        q: 'Who measures my home?',
-        a: "The builder's floor plan is the starting point, and dimensions are checked against the actual flat before anything is built. If your home is outside Bangalore, someone local, such as a family member or your contractor, takes the site measurements.",
-      },
-      {
-        q: 'Should I choose modular or carpenter-built furniture?',
-        a: 'Either can be built from our drawings. Modular units are made in a factory in set sizes and installed on site, which is usually quicker and gives a consistent finish. Carpenter-built furniture is made to measure on site, so it can follow odd corners and non-standard sizes. Many homes mix the two, for example a modular kitchen with carpenter-built wardrobes.',
-      },
-    ],
+    copy: spacePlanning,
+    cardSections: ['planning-a-compact-2bhk-on-the-floor-plan'],
+    // No image until the studio supplies a correctly dimensioned plan.
   },
   {
     slug: '3d-visualisation',
@@ -206,63 +151,10 @@ export const SERVICE_PAGES = [
     path: '/services/online-interior-design/',
     name: 'Online Interior Design',
     serviceName: 'Online Interior Design',
-    title: 'Online Interior Design for Homes Across India | 2BHK Interiors',
-    description:
-      'Design your home with our Bangalore studio from any city: consultation, mood board, 2D layout and 3D renders over video calls, then a package for your local contractor.',
     schemaDescription: 'Consultation, mood boards, 2D layouts and 3D renders delivered over video calls, with an execution-ready package for a local contractor.',
-    eyebrow: 'From anywhere in India',
-    h1: 'Online Interior Design, Anywhere in India',
-    image: { src: '/images/home_studio_desk.jpg', width: 1200, height: 896, alt: 'Design studio desk with drawings, samples and a laptop' },
-    intro: [
-      '2BHK Interiors is based in Bangalore and designs homes across India. The consultation, mood board, 2D layout and 3D reviews all run over video calls, so you can complete the design of your home from any city, or from abroad.',
-      'Only two things need someone on the ground: measuring the space and building it. You finish with an execution-ready package that a local contractor can price and build from.',
-    ],
-    deliverables: [
-      'Online consultation over a video call',
-      'Mood board, shared and reviewed on screen',
-      'Scaled 2D layout with switch and plumbing points',
-      'Photorealistic 3D renders of each room',
-      'Execution-ready package: dimensioned drawings, renders and a material specification sheet',
-    ],
-    process: [
-      { title: 'Online consultation', text: "Share your floor plan, photos or a video of the space, the furniture you're keeping, a budget range and your move-in date." },
-      { title: 'Mood board', text: 'The look is agreed on a board reviewed together on a call.' },
-      { title: '2D layout', text: 'Furniture, storage and services are planned to scale; dimensions are confirmed on site.' },
-      { title: '3D renders', text: 'Each room is rendered and reviewed on a call, with a revision round.' },
-      { title: 'Handover', text: 'Your local contractor receives drawings, renders and the material specification to price and build from.' },
-    ],
-    timeline: { value: '4–8 weeks', note: 'For the full design process, mood board through handover' },
-    bestFor: [
-      'Homes outside Bangalore',
-      'Owners living in another city or abroad while their flat is handed over',
-      'Families who want to review the design together from different places',
-    ],
-    faqs: [
-      {
-        q: 'Which cities do you design homes in?',
-        a: 'We design homes across India. The design stages run online, so the city matters only for measurement and execution, which are arranged locally.',
-      },
-      {
-        q: 'Can I work with you if I live abroad?',
-        a: 'Yes. All design stages run over video calls. You need someone local, such as a family member or your contractor, for site measurement and execution.',
-      },
-      {
-        q: 'Who builds the design?',
-        a: 'A contractor in your city. The handover package (dimensioned drawings, 3D renders and a material specification) is made so any contractor can price and build from it.',
-      },
-      {
-        q: 'Can we meet in person?',
-        a: 'In Bangalore, yes: consultations can be in person or over a call. Elsewhere, the design runs online.',
-      },
-      {
-        q: 'Is online interior design as good as having a designer visit?',
-        a: 'For the design itself, the stages are the same: decisions are made on the mood board, the scaled 2D plan and the 3D renders, and you review those on a video call just as you would across a table. What online design cannot do is measure or build, so you need someone local for site measurement and a contractor to execute.',
-      },
-      {
-        q: "Who takes the measurements if you can't visit?",
-        a: "Someone local, such as a family member or your contractor. The builder's floor plan is enough to start the design, and dimensions are confirmed on site before carpentry or civil work begins.",
-      },
-    ],
+    copy: onlineDesign,
+    cardSections: ['measuring-a-flat-you-are-not-standing-in'],
+    image: { src: '/images/home_studio_desk.jpg', width: 1200, height: 896, alt: 'Design studio desk with drawings, samples and a laptop', caption: 'Illustrative image' },
   },
 ];
 

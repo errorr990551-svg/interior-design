@@ -5,3 +5,6 @@ dist/
 .wrangler/
 *.log
 
+# Enquiries saved by public/api/enquiry.php
+2bhk-enquiries/
+

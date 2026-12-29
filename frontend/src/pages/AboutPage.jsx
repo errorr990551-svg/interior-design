@@ -1,8 +1,9 @@
-import { ArrowUpRight, ShieldCheck, Clock, Home, Compass, Leaf, Award } from 'lucide-react';
+import { ShieldCheck, Clock, Home, Compass, Leaf, Award } from 'lucide-react';
 import StatsSection from '../components/StatsSection';
 import FAQSection from '../components/FAQSection';
 import WhereWeWorkSection from '../components/WhereWeWorkSection';
 import CTASection from '../components/CTASection';
+import ConsultationLink from '../components/ConsultationLink';
 import { aboutFaqs } from '../content/faqs';
 
 const KEY_FACTS = [
@@ -16,7 +17,7 @@ const KEY_FACTS = [
   { term: 'Handover', text: 'A palette and material board, dimensioned CAD/PDF floor plans, high-resolution renders and a material specification sheet.' },
 ];
 
-export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
+export default function AboutPage({ onNavigateHome }) {
   const philosophies = [
     {
       icon: Clock,
@@ -247,13 +248,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
                 "Our promise to every client is simplicity and precision. You sign off on exact 2D floor plans, exact material boards, and photorealistic 3D renders so you can step into your finished home with total confidence."
               </p>
               <div className="pt-4">
-                <button
-                  onClick={onOpenConsultation}
-                  className="inline-flex items-center gap-3 bg-amber-400 text-black px-7 py-3.5 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-amber-300 transition-all cursor-pointer"
-                >
-                  <span>Book a Design Consultation</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </button>
+                <ConsultationLink className="bg-amber-400 text-black px-7 py-3.5 hover:bg-amber-300" />
               </div>
             </div>
           </div>
@@ -317,14 +312,12 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
         subtitle="Learn more about our practice, timelines, and design philosophy"
         faqs={aboutFaqs}
       />
-      <WhereWeWorkSection onOpenConsultation={onOpenConsultation} />
+      <WhereWeWorkSection />
 
       {/* 9. CTA */}
       <CTASection
         headline="Let's Talk About Your Home"
         subtext="If our approach sounds like the way you want your home designed, we'd like to hear about your space."
-        buttonText="Book a Design Consultation"
-        onOpenConsultation={onOpenConsultation}
       />
     </div>
   );

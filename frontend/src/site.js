@@ -1,18 +1,21 @@
 // Single source of truth for URLs, per-page SEO tags, structured data and business details.
 // Used by the React app (client-side head updates), the prerender step (static HTML per route)
 // and the sitemap generator, so they can't drift apart.
-import { homeFaqs, aboutFaqs, servicesFaqs, portfolioFaqs } from './content/faqs';
+import { aboutFaqs } from './content/faqs';
 import { PORTFOLIO_ROOMS } from './content/portfolio';
 import { SERVICE_PAGES } from './content/services';
-import { GUIDE_2BHK } from './content/guide2bhk';
+import homeCopy from '../content/pages/home.md';
+import servicesCopy from '../content/pages/services.md';
+import portfolioCopy from '../content/pages/portfolio.md';
+import guideCopy from '../content/pages/2bhk-interior-design.md';
 
 export const SITE_URL = 'https://2bhkinteriors.in';
 export const SITE_NAME = '2BHK Interiors';
 
-// Business details shown on the site and in structured data.
+// Business details shown on the site and in structured data. There is no phone number here on purpose:
+// it is only revealed after an enquiry has been saved (data/site.config.json, public/api/enquiry.php).
 // Use 'Bengaluru, Karnataka' in the address and schema per specification.
 export const BUSINESS = {
-  phone: null, // e.g. '+91 XXXXX XXXXX'
   email: 'hello@2bhkinteriors.in',
   city: 'Bengaluru',
   region: 'Karnataka',
@@ -25,27 +28,8 @@ export const BUSINESS = {
   },
 };
 
-// Real client testimonials in Bangalore: { quote, author, detail }.
-export const TESTIMONIALS = [
-  {
-    quote:
-      'Seeing the exact 3D render of our 2BHK in Whitefield before carpenter work started saved us weeks of doubt. Every switch point and storage measurement was spot on.',
-    author: 'Priya & Rohan S.',
-    detail: '2BHK Apartment, Whitefield, Bangalore',
-  },
-  {
-    quote:
-      'They understood compact Bangalore apartment living completely. Every inch of wardrobe space and the utility dry area was planned to perfection.',
-    author: 'Vikram N.',
-    detail: '3BHK Home, HSR Layout, Bangalore',
-  },
-  {
-    quote:
-      'The mood board set our visual direction immediately, and the final look matched the renders 100%. Professional, transparent, and thorough.',
-    author: 'Ananya & Kartik M.',
-    detail: 'Apartment Interior, Indiranagar, Bangalore',
-  },
-];
+// Title, description, FAQs and date of a page whose text is an approved draft in content/pages/.
+const fromCopy = (copy) => ({ title: copy.title, description: copy.description, faqs: copy.faqs, lastmod: copy.updated });
 
 const OG_IMAGE = { url: '/images/portfolio/p15-2.jpg', width: 1344, height: 756 };
 
@@ -53,12 +37,8 @@ export const ROUTES = [
   {
     page: 'home',
     path: '/',
-    title: '2BHK Interior Design in Bangalore | 2BHK Interiors',
-    description:
-      '2BHK interior design in Bangalore and homes across India: mood boards, 2D space planning and 3D visualisation, online or in person. Book a consultation.',
-    faqs: homeFaqs,
-    lastmod: '2026-12-27',
-    images: ['/images/portfolio/p01-1.jpg', '/images/portfolio/p07-1.jpg', '/images/portfolio/p11-1.jpg'],
+    ...fromCopy(homeCopy),
+    images: ['p01-1', 'p03-1', 'p05-1', 'p15-1'].map((photo) => `/images/portfolio/${photo}.jpg`),
   },
   {
     page: 'about',
@@ -75,22 +55,14 @@ export const ROUTES = [
     page: 'services',
     path: '/services/',
     name: 'Services',
-    title: 'Interior Design Services: Mood Boards, 2D and 3D | 2BHK Interiors',
-    description:
-      'Mood boards, scaled 2D floor plans and photorealistic 3D renders for homes in Bangalore and across India. Timelines, deliverables and how fees work.',
-    faqs: servicesFaqs,
-    lastmod: '2026-12-03',
-    images: ['/images/service_moodboard.jpg', '/images/service_2d_plan.jpg', '/images/service_3d_render.jpg'],
+    ...fromCopy(servicesCopy),
+    images: ['/images/service_moodboard.jpg', '/images/service_3d_render.jpg'],
   },
   {
     page: 'portfolio',
     path: '/portfolio/',
     name: 'Portfolio',
-    title: 'Interior Design Portfolio: Homes by 2BHK Interiors, Bangalore',
-    description:
-      'Eight rooms from the 2BHK Interiors portfolio in 3D: bedrooms, living rooms, a dining room and a study, with the design decisions behind each one.',
-    faqs: portfolioFaqs,
-    lastmod: '2026-11-07',
+    ...fromCopy(portfolioCopy),
     images: PORTFOLIO_ROOMS.flatMap((room) => room.images.map((i) => i.src)),
   },
   ...SERVICE_PAGES.map((s) => ({
@@ -99,22 +71,16 @@ export const ROUTES = [
     name: s.name,
     parent: 'services',
     service: s,
-    title: s.title,
-    description: s.description,
-    faqs: s.faqs,
-    lastmod: '2026-12-03',
-    images: [s.image.src],
+    ...(s.copy ? fromCopy(s.copy) : { title: s.title, description: s.description, faqs: s.faqs, lastmod: '2026-12-03' }),
+    images: s.image ? [s.image.src] : [],
   })),
   {
-    page: GUIDE_2BHK.page,
-    path: GUIDE_2BHK.path,
-    name: GUIDE_2BHK.name,
-    guide: GUIDE_2BHK,
-    title: GUIDE_2BHK.title,
-    description: GUIDE_2BHK.description,
-    faqs: GUIDE_2BHK.faqs,
-    lastmod: GUIDE_2BHK.modified,
-    images: GUIDE_2BHK.sections.filter((x) => x.image).map((x) => x.image.src),
+    page: 'guide-2bhk',
+    path: '/2bhk-interior-design/',
+    name: '2BHK Planning Guide',
+    article: guideCopy,
+    ...fromCopy(guideCopy),
+    images: guideCopy.images.map((image) => image.src),
   },
 ];
 
@@ -197,7 +163,7 @@ function organization() {
     logo: `${SITE_URL}/favicon.svg`,
     image: `${SITE_URL}${OG_IMAGE.url}`,
     description: ROUTES[0].description,
-    priceRange: '₹₹₹',
+    priceRange: '₹50–70 per sq ft',
     knowsAbout: [
       'Residential interior design',
       '2BHK interior design',
@@ -224,8 +190,7 @@ function organization() {
       addressRegion: BUSINESS.region,
       addressCountry: BUSINESS.country,
     },
-    ...(BUSINESS.phone ? { telephone: BUSINESS.phone } : {}),
-    ...(BUSINESS.email ? { email: BUSINESS.email } : {}),
+    email: BUSINESS.email,
     ...(sameAs.length ? { sameAs } : {}),
     founder: { '@id': FOUNDER_ID },
     hasOfferCatalog: {
@@ -312,15 +277,14 @@ export function jsonLd(route) {
   if (route.page === 'services') graph.push(...SERVICE_PAGES.map(serviceNode));
   if (route.service) graph.push(serviceNode(route.service));
 
-  if (route.guide) {
-    const g = route.guide;
+  if (route.article) {
     graph.push({
       '@type': 'Article',
       '@id': `${abs(route.path)}#article`,
-      headline: g.h1,
-      description: g.description,
-      datePublished: g.published,
-      dateModified: g.modified,
+      headline: route.article.h1,
+      description: route.description,
+      datePublished: route.article.published,
+      dateModified: route.lastmod,
       inLanguage: 'en-IN',
       mainEntityOfPage: { '@id': `${abs(route.path)}#webpage` },
       image: route.images.map(abs),

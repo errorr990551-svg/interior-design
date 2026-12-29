@@ -1,11 +1,12 @@
 import { useState } from 'react';
-import { ArrowUpRight, ArrowUp, Send, CheckCircle2, MapPin, Phone, Mail, Loader2 } from 'lucide-react';
+import { ArrowUpRight, ArrowUp, Send, CheckCircle2, MapPin, Mail, Loader2 } from 'lucide-react';
 import PageLink from './PageLink';
+import ConsultationLink from './ConsultationLink';
 import { BUSINESS } from '../site';
 import { submitContact } from '../lib/contact';
 import { track } from '../lib/tracking';
 
-export default function Footer({ onNavigate, onOpenConsultation }) {
+export default function Footer({ onNavigate }) {
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
   const [sending, setSending] = useState(false);
@@ -117,12 +118,6 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
             </p>
 
             <address className="not-italic space-y-2 text-xs text-neutral-300 font-syne">
-              {BUSINESS.phone && (
-                <a href={`tel:${BUSINESS.phone.replace(/\s/g, '')}`} className="flex items-center gap-2 py-2 -my-2 hover:text-white">
-                  <Phone className="w-3.5 h-3.5 text-amber-400" />
-                  <span>{BUSINESS.phone}</span>
-                </a>
-              )}
               {BUSINESS.email && (
                 <a href={`mailto:${BUSINESS.email}`} className="flex items-center gap-2 py-2 -my-2 hover:text-white">
                   <Mail className="w-3.5 h-3.5 text-amber-400" />
@@ -136,13 +131,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
             </address>
 
             <div className="pt-2">
-              <button
-                onClick={onOpenConsultation}
-                className="group inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest bg-amber-400 text-black px-6 py-3 rounded-full hover:bg-amber-300 transition-all cursor-pointer"
-              >
-                <span>Book Consultation</span>
-                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </button>
+              <ConsultationLink className="bg-amber-400 text-black px-6 py-3 hover:bg-amber-300" />
             </div>
           </div>
 

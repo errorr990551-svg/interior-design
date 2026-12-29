@@ -59,3 +59,63 @@
   -webkit-backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.12);
 }
+
+/* Approved page copy (src/components/Copy.jsx). Colours follow the section: dark by default, .tone-light on pale sections. */
+.copy {
+  --copy-text: #d4d4d4;
+  --copy-strong: #fff;
+  --copy-line: rgba(255, 255, 255, 0.12);
+  --copy-card: #141414;
+  --copy-link: #fcd34d;
+  --copy-accent: #fbbf24;
+  color: var(--copy-text);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.tone-light .copy {
+  --copy-text: #404040;
+  --copy-strong: #111;
+  --copy-line: #dcdad5;
+  --copy-card: #fff;
+  --copy-link: #92400e;
+  --copy-accent: #b45309;
+}
+.copy > * + * { margin-top: 1.25rem; }
+.copy-lead { font-size: 1.0625rem; }
+.copy strong { color: var(--copy-strong); font-weight: 600; }
+.copy a:not(.btn) { color: var(--copy-link); text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 3px; }
+.copy a:not(.btn):hover { text-decoration-color: currentColor; }
+.copy .cta-line { margin-block: 1.75rem; }
+.copy .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.9rem 1.75rem; border-radius: 999px; background: #fbbf24; color: #000; font-size: 0.75rem; font-weight: 700; line-height: 1.3; letter-spacing: 0.1em; text-transform: uppercase; transition: background 0.2s; }
+.copy .btn:hover { background: #fcd34d; }
+
+.copy ul > li { position: relative; padding-left: 1.5rem; }
+.copy ul > li + li { margin-top: 0.7rem; }
+.copy ul > li::before { content: ''; position: absolute; left: 0.15rem; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--copy-accent); }
+.copy ol { counter-reset: step; }
+.copy ol > li { position: relative; counter-increment: step; padding-left: 3.75rem; min-height: 2.5rem; }
+.copy ol > li + li { margin-top: 1.75rem; }
+.copy ol > li::before { content: counter(step); position: absolute; left: 0; top: 0; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: #fbbf24; color: #000; font: 700 1rem/2.5rem 'Syne', sans-serif; text-align: center; }
+
+.copy .table-wrap { overflow-x: auto; border: 1px solid var(--copy-line); border-radius: 1rem; background: var(--copy-card); }
+.copy table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.6; }
+.copy th { padding: 0.8rem 1rem; text-align: left; vertical-align: bottom; font-weight: 600; font-size: 0.8125rem; color: #fde68a; background: #1c1c1c; }
+.copy td { padding: 0.8rem 1rem; vertical-align: top; border-top: 1px solid var(--copy-line); }
+.copy td:first-child { color: var(--copy-strong); font-weight: 500; }
+
+@media (min-width: 640px) {
+  .copy-cards .copy ul { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .copy-cards .copy ul > li + li { margin-top: 0; }
+  .copy-cards .copy ul > li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .copy-lead { font-size: 1.125rem; }
+}
+.copy-cards .copy ul > li { padding: 1.5rem; border: 1px solid var(--copy-line); border-radius: 1rem; background: var(--copy-card); }
+.copy-cards .copy ul > li::before { display: none; }
+.copy-cards .copy ul > li > strong:first-child { display: block; margin-bottom: 0.35rem; font: 700 1.0625rem/1.35 'Syne', sans-serif; }
+@media (max-width: 639px) {
+  /* Up to three columns fit a phone at this size; wider tables scroll inside their box. */
+  .copy table { font-size: 0.8125rem; }
+  .copy th { font-size: 0.75rem; }
+  .copy th, .copy td { padding: 0.7rem 0.6rem; }
+  .copy table:has(th:nth-child(4)) { min-width: 34rem; }
+}

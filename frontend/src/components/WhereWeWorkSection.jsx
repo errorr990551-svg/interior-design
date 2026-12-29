@@ -1,5 +1,6 @@
 import { MapPin, Globe, ArrowUpRight } from 'lucide-react';
 import PageLink from './PageLink';
+import ConsultationLink from './ConsultationLink';
 
 const steps = [
   { title: 'Online consultation', text: "A video call about your home, using your floor plan, photos and the furniture you're keeping." },
@@ -17,7 +18,7 @@ const localities = [
   'Hebbal & Yelahanka',
 ];
 
-export default function WhereWeWorkSection({ onOpenConsultation, onNavigate }) {
+export default function WhereWeWorkSection({ onNavigate }) {
   return (
     <section id="where-we-work" className="bg-[#0b0b0b] text-white py-24 sm:py-32 border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
@@ -97,12 +98,7 @@ export default function WhereWeWorkSection({ onOpenConsultation, onNavigate }) {
 
               <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <span className="text-xs text-neutral-400">Planning a home in another city?</span>
-                <button
-                  onClick={onOpenConsultation}
-                  className="w-full sm:w-auto px-6 py-3 rounded-full bg-amber-400 text-black text-xs font-bold uppercase tracking-widest hover:bg-amber-300 transition-all cursor-pointer"
-                >
-                  Book an Online Consultation
-                </button>
+                <ConsultationLink className="w-full sm:w-auto px-6 py-3 bg-amber-400 text-black hover:bg-amber-300" />
               </div>
             </div>
           </div>

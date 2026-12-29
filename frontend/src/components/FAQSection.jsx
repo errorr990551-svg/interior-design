@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Plus, Minus, HelpCircle } from 'lucide-react';
 
-export default function FAQSection({ title = "Frequently Asked Questions", subtitle = "Common inquiries before starting a residential project", faqs = [] }) {
+export default function FAQSection({ id, title, subtitle, faqs }) {
   const [openIdx, setOpenIdx] = useState(0);
 
   const toggleAccordion = (idx) => {
@@ -9,19 +9,19 @@ export default function FAQSection({ title = "Frequently Asked Questions", subti
   };
 
   return (
-    <section className="bg-[#0e0e0e] text-white py-24 sm:py-32 border-t border-white/10">
+    <section id={id} className="bg-[#0e0e0e] text-white py-20 sm:py-28 border-t border-white/10 scroll-mt-16">
       <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="text-center space-y-4 mb-16">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/20 text-xs font-semibold uppercase tracking-widest text-amber-300 font-syne">
-            <HelpCircle className="w-3.5 h-3.5" />
-            <span>TRANSPARENCY & CLARITY</span>
-          </div>
+          {subtitle && (
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-400/10 border border-amber-400/20 text-xs font-semibold uppercase tracking-widest text-amber-300 font-syne">
+              <HelpCircle className="w-3.5 h-3.5" />
+              <span>TRANSPARENCY & CLARITY</span>
+            </div>
+          )}
           <h2 className="text-3xl sm:text-5xl font-bold font-syne tracking-tight">
             {title}
           </h2>
-          <p className="text-sm sm:text-base text-neutral-400 max-w-xl mx-auto font-light">
-            {subtitle}
-          </p>
+          {subtitle && <p className="text-sm sm:text-base text-neutral-400 max-w-xl mx-auto font-light">{subtitle}</p>}
         </div>
 
         {/* Accordion List */}
@@ -60,7 +60,7 @@ export default function FAQSection({ title = "Frequently Asked Questions", subti
                   role="region"
                   aria-labelledby={`faq-q-${idx}`}
                   hidden={!isOpen}
-                  className="px-6 pb-6 sm:px-8 sm:pb-8 text-xs sm:text-sm text-neutral-300 leading-relaxed font-light border-t border-white/5 mt-2 pt-4"
+                  className="px-6 pb-6 sm:px-8 sm:pb-8 text-sm sm:text-base text-neutral-300 leading-relaxed font-light border-t border-white/5 mt-2 pt-4"
                 >
                   {faq.a}
                 </div>

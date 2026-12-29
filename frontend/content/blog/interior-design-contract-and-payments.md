@@ -1,115 +1,122 @@
 ---
-title: "Interior Design Contracts: Payment Stages and Key Clauses"
-description: "What a home interior contract should cover: scope, drawings, materials, dated schedule, stage-linked payments, change orders, warranty and handover terms."
-h1: "Interior design contracts: payment stages and what to include"
-primary_keyword: "interior design contract"
-secondary_keywords: ["interior design payment schedule", "interior work agreement", "interior design advance payment"]
+title: "Interior Designer Payment Schedule: What to Check"
+description: "Review an interior designer payment schedule before signing: questions about design fee terms, contractor milestones, retention, changes and warranties."
+h1: "Interior Designer Payment Schedule: Design Fees and Contractor Terms"
+primary_keyword: "interior designer payment schedule"
 category: "Hiring & contracts"
 published: "2026-12-18"
-updated: "2026-12-18"
+updated: "2026-12-29"
 status: published
+approved_copy: true
 related: ["questions-to-ask-an-interior-designer", "compare-interior-design-quotes", "new-flat-possession-checklist"]
 hero:
   photo: p04-2
+  alt: "3D render: opposite wall with dark wood door and compact dressing table with round mirror"
   caption: "Opposite wall with dark wood door and compact dressing table with round mirror. A 2BHK Interiors design (3D visualisation)."
 images:
   tv:
     photo: p07-2
+    alt: "3D render: TV wall with arched niche, low TV unit and window seat with sheer curtains"
     caption: "A TV wall with an arched niche. Units like this should appear in the contract with their size, materials and finish. A 2BHK Interiors design (3D visualisation)."
 ---
 
-> **The short version.** The contract should describe exactly what will be built, from what, by when, and for how much, and it should link every payment to a stage you can check. Anything left verbal is a future argument.
+An interior designer payment schedule should link every payment to a stage you can check, such as signed drawings, approved samples, delivery to site, installation and a closed snag list. Keep the first payment modest and hold back a final share until the snag list is closed. With 2BHK Interiors, the design fee is separate from the contractor's payments: you receive a written, fixed quote for the design after the first consultation, and your contractor quotes and bills the build on its own terms. The checklist below covers what to look for in that contractor agreement.
 
-Most disputes in home interiors are not about bad workmanship. They are about expectations that were never written down: a finish that was "obviously" included, a date that was "roughly" agreed, a change that was "only small". A clear contract prevents almost all of them. This post is general guidance, not legal advice, so for anything unusual or high-value, have a lawyer read the agreement.
+[Book a design consultation](/#consultation)
 
-## Scope: what exactly will be delivered
+This article is general guidance for flat owners, not legal advice. For an unusual or high-value agreement, have a lawyer read it.
 
-The contract should attach or reference the approved drawings and a unit-by-unit schedule. For each fixed unit, it should state:
+## Two agreements, two payment schedules
 
-- dimensions or shutter area
-- carcass board type, grade and brand
-- shutter material, finish and brand
-- hardware brand and type, and any accessories
-- handles and profiles
-- countertop material, edge and cut-outs
+In a design-only project, design and building are paid for separately.
 
-It should also list the services included, such as painting, false ceiling, electrical changes, plumbing changes, civil work, lights and fittings, delivery, installation, cleaning and debris removal. Anything not on the list should be assumed to be excluded. Our guide to [comparing interior design quotes](/blog/compare-interior-design-quotes/) shows how to check this scope before you sign.
+| | Design fee (2BHK Interiors) | Build payments (your contractor) |
+|---|---|---|
+| What it pays for | The design stages you book: mood board, 2D layout, 3D renders and the handover package | Carpentry, modular units, civil work, electrical, plumbing, painting and furnishing |
+| How the price is set | ₹50–70 per sq ft of carpet area, confirmed in a written, fixed quote after the first consultation | Quoted by the contractor from our drawings and material specification |
+| Payment terms | Ask for the payment stages to be confirmed in writing before work starts | Work completed and checked on site, as set out in the contractor's contract |
+| Where the terms are written | Your written design quote | The contractor's quotation and contract |
 
-## Schedule: dates, not durations
+## How the design fee is worked out
 
-"Installation in a few weeks" is not a schedule. The contract should name dates, or at least dates relative to clear trigger events, for:
+The design fee is ₹50–70 per sq ft of carpet area. Where your project falls in that range depends on the stages you choose, the number of rooms, design complexity and site visits. The fee is agreed before work begins and is not tied to how much you later spend on furniture or materials.
 
-1. final drawings issued
-2. drawings and samples approved by you
-3. production start
-4. delivery to site
-5. installation complete
-6. snag list closed and handover
+| Carpet area (assumption) | Calculation | Design fee |
+|---|---|---|
+| 650 sq ft | 650 × ₹50 to 650 × ₹70 | ₹32,500–45,500 |
+| 1,000 sq ft | 1,000 × ₹50 to 1,000 × ₹70 | ₹50,000–70,000 |
 
-It should also say what happens if a stage slips, whether a revised schedule is issued in writing, and how delays caused by either side are treated. Remember that some delays will be yours, such as late sample approvals, so agree reasonable response times on both sides. Our post on [how long 2BHK interiors take](/blog/2bhk-interior-timeline/) explains each stage.
+The written quote states the stages included and the fee. Ask for the payment stages for the design fee, and any cancellation or refund terms, to be confirmed in writing with that quote. For how design fees are charged in general, see [how interior designers charge](/blog/how-interior-designers-charge/).
+
+## Contractor payment schedule: a checklist for flat owners
+
+The build is usually the larger cost, and it is paid to the contractor. Use this checklist when you review a contractor's payment schedule. It describes what to ask for; it is not a schedule offered by 2BHK Interiors.
+
+| Payment point | What you should have before paying |
+|---|---|
+| Booking | A signed agreement and a clear list of deliverables |
+| Design or drawing approval | Dimensioned drawings and a specification you have approved |
+| Before production | Physical samples of finishes, handles and countertop approved |
+| Delivery | Materials on site, checked against the specification |
+| Installation | Units installed and working |
+| Handover | Snag list closed, and warranty documents and manuals from the contractor and brands received |
+
+What to check in the schedule itself:
+
+- **Milestones tied to finished work.** Each payment should fall due when something verifiable has happened, not on a calendar date alone.
+- **A modest booking amount.** Avoid schedules that ask for most of the money before production starts.
+- **Retention.** Hold back a final share until the snag list is closed.
+- **Traceable payments.** Pay by traceable methods and collect a receipt for every payment.
+- **Loan disbursement.** If you are using a home loan or top-up, align the payment points with the disbursement dates.
+
+## Contract terms to check with your contractor
+
+### Scope
+The contract should attach or refer to the approved drawings and a unit-by-unit schedule. For each fixed unit, it should state the dimensions or shutter area, the carcass board type, grade and brand, the shutter material, finish and brand, the hardware brand and type, handles and profiles, and the countertop material, edge and cut-outs. It should also list included services such as painting, false ceiling, electrical and plumbing changes, civil work, lights and fittings, delivery, installation, cleaning and debris removal. Treat anything not listed as excluded.
 
 {{img:tv}}
 
-## Payments: linked to stages you can check
+### Schedule
+Ask for dates, or dates tied to clear trigger events, for final drawings, your approval of drawings and samples, production start, delivery, installation, and snag closure and handover. The contract should say what happens if a stage slips and whether a revised schedule is issued in writing. Agree reasonable response times for your own approvals too. [How long 2BHK interiors take](/blog/2bhk-interior-timeline/) explains each stage.
 
-A healthy payment schedule keeps the money roughly in step with the work. Each payment should be due when something verifiable has happened:
+### Change orders
+Changes are normal once walls are painted and units are in. The contract should say that every change is requested or confirmed in writing, that the contractor states its cost and its effect on the schedule, and that work on the change starts only after you approve both.
 
-| Stage | What you should have before paying |
-|---|---|
-| Booking | A signed agreement and a clear deliverables list |
-| Design sign-off | Dimensioned drawings and specification you have approved |
-| Production | Physical samples of finishes, handles and countertop approved |
-| Delivery | Materials on site and checked against the specification |
-| Installation | Units installed and working |
-| Handover | Snag list closed, warranty documents and manuals received |
+### Warranty from the contractor
+The warranty clause should state what is covered (carcass, shutters, hardware, countertop and installation), for how long, what is excluded, and how to raise a claim. Hardware and appliance brands often carry their own warranties, so the contract should require those documents to be handed over. 2BHK Interiors is a design studio and does not build; warranties on carpentry, boards, hardware and installation come from the contractor and the product brands.
 
-Keep the booking amount modest and hold back a final share until the snag list is closed. Avoid schedules that ask for most of the money before production. Pay by traceable methods and get a receipt for every payment. If you are using a home loan or top-up, align the stages with the disbursement dates.
+### Handover
+The handover clause should describe a joint walk-through with a written snag list, a deadline for fixing snags, and the final payment falling due only after they are closed.
 
-## Changes: how they are priced and approved
-
-Changes are normal. You will see the flat differently once walls are painted and units are in. The contract should simply say how changes are handled:
-
-- every change is requested or confirmed in writing
-- the designer or contractor states its cost and its effect on the schedule
-- work on the change starts only after you approve both
-
-This rule protects both sides. It stops small changes from quietly becoming a large extra bill, and it stops a contractor from being blamed for delays you asked for.
-
-## Warranty, handover and after-sales
-
-The warranty clause should state what is covered (carcass, shutters, hardware, countertop, installation), for how long, what is excluded (misuse, water damage from leaks elsewhere), and how to raise a claim. Hardware and appliance brands often carry their own warranties; the contract should require those documents to be handed over.
-
-The handover clause should describe a joint walk-through with a written snag list, a deadline for fixing snags, and the final payment being due only after they are closed. Our [possession checklist for a new flat](/blog/new-flat-possession-checklist/) has a similar walk-through for the builder's handover, which is worth doing before interiors start.
-
-## Other clauses worth including
-
+### Other clauses
 - **Site rules.** Who handles society permissions, lift bookings, working hours and deposits.
-- **Insurance and damage.** Who is responsible if workers damage existing finishes, lifts or common areas.
+- **Damage.** Who is responsible if workers damage existing finishes, lifts or common areas.
 - **Material ownership.** When ownership of materials passes to you, especially for items stored off site.
 - **Drawings.** Whether you can use the drawings with another contractor if the agreement ends.
-- **Ending the contract.** How either side can end the agreement and how completed work and materials are paid for.
+- **Ending the contract.** How either side can end the agreement, and how completed work and materials are paid for.
 - **Taxes.** Whether quoted figures include GST, and on which items.
 
-For a checklist of conversations to have before this stage, see our [questions to ask an interior designer](/blog/questions-to-ask-an-interior-designer/), and for the overall planning sequence, our [2BHK planning guide](/2bhk-interior-design/).
+Before signing, it helps to go through [questions to ask an interior designer](/blog/questions-to-ask-an-interior-designer/) and [compare interior design quotes line by line](/blog/compare-interior-design-quotes/).
 
 ## Frequently asked questions
 
-### How much advance should I pay an interior designer?
-
-Keep the booking amount modest and link every later payment to a stage you can verify, such as approved drawings, approved samples, delivery and installation. Avoid paying most of the project cost before production starts.
+### Can I give your design drawings to my own contractor?
+Yes. The handover package is made so any contractor can price and build from it. You can use your own contractor or ask us about contractors we work with.
 
 ### Is a quotation the same as a contract?
-
 Not quite. A quotation prices the work; a contract also sets out the schedule, payment stages, change process, warranty, handover and responsibilities. If you only have a quotation, ask for these terms to be added in writing and signed.
 
-### What if the designer refuses to put things in writing?
-
-Treat it as a serious warning sign. Clear written terms protect both sides. A professional designer or contractor should be comfortable confirming scope, materials, dates and payment stages on paper.
+### What if a contractor will not put the terms in writing?
+Treat it as a serious warning sign. Clear written terms protect both sides, and a professional contractor should be comfortable confirming scope, materials, dates and payment stages on paper.
 
 ### Should brand names be written into the contract?
-
 Yes, for anything where quality varies widely: board, laminate or other finish, hinges, channels, sliding systems, countertop and sink. If a brand is unavailable, the contract should say that any substitute needs your written approval and must be of equal grade.
 
-### Do interior designers provide warranties?
+### Who provides the warranty on my interiors?
+Warranties on carpentry, boards, hardware and installation usually come from the contractor and the product brands. Ask your contractor for each warranty in writing, including what it covers and for how long, before you pay.
 
-Warranties on carpentry, boards, hardware and installation usually come from the contractor and the product brands, not from a design-only studio. 2BHK Interiors is a design studio and does not build, so ask your contractor for each warranty in writing before you pay.
+## Get the design, drawings and specification agreed in writing
+
+Tell us about your flat and budget, and keep your floor plan handy. At the consultation, we will talk you through the design stages, the written design quote and the drawings your contractor will price from.
+
+[Book a design consultation](/#consultation)
