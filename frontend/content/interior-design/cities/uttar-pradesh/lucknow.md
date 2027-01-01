@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   dining:
     photo: p11-1
-    caption: "A dining area with a long table, arched mirror panels and a sideboard, room enough for a family meal and guests. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Lucknow project."
+    caption: "A dining area with a long table, arched mirror panels and a sideboard, room enough for a family meal and guests. Shown as an example of our work, not a specific Lucknow project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p10-1
     caption: "A bed facing a grey panelled wall and slim TV unit, a simple layout for a compact bedroom. A 2BHK Interiors design (3D visualisation)."

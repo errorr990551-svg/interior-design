@@ -10,13 +10,13 @@ cta_text: "Tell us about your flat and your family. We will suggest a layout, ma
 images:
   living:
     photo: p07-1
-    caption: "A living area with a neutral palette, a low media unit and open floor space. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Indore project."
+    caption: "A living room with a low L-shaped sofa under a dark coffered beam ceiling. Shown as an example of our work, not a specific Indore project. A 2BHK Interiors design (3D visualisation)."
   study:
     photo: p09-2
-    caption: "A compact study corner with a desk, wall shelving and task lighting. A 2BHK Interiors design (3D visualisation)."
+    caption: "The lounge end of a bedroom with armchairs, a rug and a wall-mounted TV; a rug can be rolled away for the hot months. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p15-1
-    caption: "A sliding-door wardrobe that saves floor space in a small bedroom. A 2BHK Interiors design (3D visualisation)."
+    caption: "A living room with a herringbone wood panel, a grey wall and a white sectional sofa: one feature wall against plain surfaces. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Indore has two very different halves of the year. Between December and April it gets only 19.3 mm of rain in total{{f:indore-imd-dry}}, and April evenings drop to 15% humidity{{f:indore-imd-humidity}}. Then about 92% of the year's rain falls from June to September{{f:indore-imd-monsoon}}. Wood that is fine in April can swell in August, so choose stable boards and finishes, and seal every edge.

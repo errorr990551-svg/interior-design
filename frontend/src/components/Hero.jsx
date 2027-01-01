@@ -17,7 +17,7 @@ export default function Hero({ onOpenConsultation, onNavigateToWork }) {
       <div className="absolute inset-0 z-0">
         <Img
           src="/images/home_hero_bg.jpg"
-          alt="Dark-toned living room with panelled walls and sheer curtains, designed by 2BHK Interiors"
+          alt="Living room with dark wood-panelled walls, a beige sectional sofa and sheer curtains"
           width="1376"
           height="768"
           fetchpriority="high"

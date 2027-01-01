@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Mira-Bhayandar. Share your floor 
 images:
   living:
     photo: p07-2
-    caption: "A low TV unit with an arched niche and a window seat, keeping the floor clear in a compact living room. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Mira-Bhayandar project."
+    caption: "A low TV unit with an arched niche and a window seat, keeping the floor clear in a compact living room. Shown as an example of our work, not a specific Mira-Bhayandar project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p09-1
     caption: "Wall mouldings painted in one soft shade give a bedroom character without extra furniture. A 2BHK Interiors design (3D visualisation)."

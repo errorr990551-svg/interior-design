@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Ahilyanagar. Share your floor pla
 images:
   bedroom:
     photo: p03-1
-    caption: "A bed with a cane headboard under a dark wood ceiling cove, warm textures that suit cooler evenings. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Ahilyanagar project."
+    caption: "A bed with a cane headboard under a dark wood ceiling cove, warm textures that suit cooler evenings. Shown as an example of our work, not a specific Ahilyanagar project. A 2BHK Interiors design (3D visualisation)."
   dresser:
     photo: p04-2
     caption: "A compact dressing table with a round mirror beside a dark wood door, using a narrow wall without crowding the room. A 2BHK Interiors design (3D visualisation)."

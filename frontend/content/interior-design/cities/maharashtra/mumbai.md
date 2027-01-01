@@ -1,6 +1,6 @@
 ---
-title: "2BHK Interior Design in Mumbai: Small Flats, Monsoon, Costs"
-description: "Plan interiors in Mumbai using Census room data and IMD monsoon normals: storage for compact flats, moisture-proof materials and how to compare quotes."
+title: "2BHK Flat Interior Design in Mumbai: Storage, Monsoon, Costs"
+description: "Interior design for a 2BHK flat in Mumbai: Census room data, IMD monsoon normals, storage for compact homes, moisture-proof materials and comparing quotes."
 h1: "2BHK Interior Design in Mumbai: A Practical Guide for Compact Homes"
 primary_keyword: "interior design in Mumbai"
 secondary_keywords: ["interior designers in Mumbai", "1BHK interior Mumbai", "small flat interior Mumbai", "modular kitchen Mumbai"]
@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Mumbai. Share your floor plan and
 images:
   storage:
     photo: p02-2
-    caption: "Full-height wardrobes use the wall up to the ceiling, which matters in a compact flat. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Mumbai project."
+    caption: "Full-height wardrobes use the wall up to the ceiling, which matters in a compact flat. Shown as an example of our work, not a specific Mumbai project. A 2BHK Interiors design (3D visualisation)."
   desk:
     photo: p13-2
     caption: "A wall-mounted desk with shelves above takes no floor space. A 2BHK Interiors design (3D visualisation)."

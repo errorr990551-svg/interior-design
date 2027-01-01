@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   living:
     photo: p17-2
-    caption: "A corner sofa under a framed map, with closed storage that keeps a dusty city's living room easy to clean. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Ahmedabad project."
+    caption: "A corner sofa under a framed map, with closed storage that keeps a dusty city's living room easy to clean. Shown as an example of our work, not a specific Ahmedabad project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p03-1
     caption: "A cane headboard and a dark wood ceiling cove, natural textures that stay comfortable in hot weather. A 2BHK Interiors design (3D visualisation)."

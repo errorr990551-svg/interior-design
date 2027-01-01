@@ -50,7 +50,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
           <Img
             fetchpriority="high"
             src="/images/about_banner.jpg"
-            alt="2BHK Interiors Studio Interior"
+            alt="Living room with dark textured walls, open shelving, a linen sofa and a leather lounge chair"
             className="w-full h-full object-cover filter brightness-[0.7] contrast-[1.1]"
           />
           <div className="absolute inset-0 bg-linear-to-t from-[#0e0e0e] via-black/50 to-black/70" />
@@ -100,7 +100,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
                   loading="lazy"
                   decoding="async"
                   src="/images/about_story.jpg"
-                  alt="Designer reviewing floor plans at 2BHK Interiors studio"
+                  alt="Designer sketching a floor plan at a desk with fabric and material samples"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter brightness-95"
                 />
                 <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent p-6 flex items-end">
@@ -220,7 +220,7 @@ export default function AboutPage({ onOpenConsultation, onNavigateHome }) {
                 <Img
                   loading="lazy"
                   decoding="async"
-                  src="/images/portfolio/p15-2.jpg"
+                  src="/images/portfolio/living-room-curved-white-sofa.jpg"
                   alt="Living room with a curved white sofa and oval coffee tables, a 2BHK Interiors design"
                   className="w-full h-full object-cover filter brightness-95"
                 />

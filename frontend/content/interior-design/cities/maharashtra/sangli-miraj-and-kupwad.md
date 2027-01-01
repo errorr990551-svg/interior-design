@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects across Sangli-Miraj & Kupwad. Share 
 images:
   dining:
     photo: p11-2
-    caption: "A dining room with a tufted bench, wall lights and a patterned floor. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Sangli-Miraj & Kupwad project."
+    caption: "A dining room with a tufted bench, wall lights and a patterned floor. Shown as an example of our work, not a specific Sangli-Miraj & Kupwad project. A 2BHK Interiors design (3D visualisation)."
   seat:
     photo: p06-1
     caption: "A window seat with drawers below and a printed wardrobe beside it, storage that does two jobs. A 2BHK Interiors design (3D visualisation)."

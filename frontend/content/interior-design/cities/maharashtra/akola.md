@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Akola. Share your floor plan and 
 images:
   bedroom:
     photo: p02-1
-    caption: "A sage bedroom with a two-tone full-height wardrobe, closed storage that keeps dust out. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Akola project."
+    caption: "A sage bedroom with a two-tone full-height wardrobe, closed storage that keeps dust out. Shown as an example of our work, not a specific Akola project. A 2BHK Interiors design (3D visualisation)."
   desk:
     photo: p13-2
     caption: "A wall-mounted desk with floating shelves beside a TV wall, a study corner that leaves the floor clear. A 2BHK Interiors design (3D visualisation)."

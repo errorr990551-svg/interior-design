@@ -10,13 +10,13 @@ cta_text: "Share your floor plan and we will talk through a layout, warm and dur
 images:
   living:
     photo: p05-2
-    caption: "A warm-toned living room with wood finishes and layered lighting. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Ludhiana project."
+    caption: "A twin study desk with two chairs along one wall, a setup for two people working or studying at home. Shown as an example of our work, not a specific Ludhiana project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p16-1
-    caption: "A bedroom with an upholstered headboard and soft bedside lighting. A 2BHK Interiors design (3D visualisation)."
+    caption: "A living room looking towards a herringbone wood feature and the TV wall; warm wood tones and a rug help a tiled room feel less cold in winter. A 2BHK Interiors design (3D visualisation)."
   kitchen:
     photo: p03-1
-    caption: "An L-shaped kitchen with tall storage and a tiled backsplash. A 2BHK Interiors design (3D visualisation)."
+    caption: "A cane-headboard bed with a bench at its foot under a dark wood ceiling cove, warm textures for a master bedroom. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Ludhiana's year swings hard. January nights average 6.1 °C{{f:ludhiana-imd-winter}} and January mornings reach 93% humidity{{f:ludhiana-imd-humidity}}, so winter here is cold and damp. May averages a daily high of 39.0 °C{{f:ludhiana-imd-heat}}. Plan a home that stays warm in winter and shaded in summer, and keep wet finishes away from July{{f:ludhiana-imd-wettest}}.

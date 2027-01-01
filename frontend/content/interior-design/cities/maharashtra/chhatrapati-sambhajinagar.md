@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Chhatrapati Sambhajinagar. Tell u
 images:
   living:
     photo: p17-2
-    caption: "A corner sofa under a framed map with vertical blinds on the window, simple pieces that suit a first home or a rental. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Chhatrapati Sambhajinagar project."
+    caption: "A corner sofa under a framed map with vertical blinds on the window, simple pieces that suit a first home or a rental. Shown as an example of our work, not a specific Chhatrapati Sambhajinagar project. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p02-2
     caption: "A sage and oak wardrobe with plain shutters, a hard-wearing finish for a bedroom that may see several occupants. A 2BHK Interiors design (3D visualisation)."

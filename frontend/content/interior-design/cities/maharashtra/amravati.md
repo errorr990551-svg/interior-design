@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Amravati. Share your floor plan a
 images:
   dining:
     photo: p11-1
-    caption: "A dining room with a long table, arched mirrors and a sideboard, a setting for a home where the family plans to stay. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Amravati project."
+    caption: "A dining room with a long table, arched mirrors and a sideboard, a setting for a home where the family plans to stay. Shown as an example of our work, not a specific Amravati project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p09-1
     caption: "Grey moulded wall panels with a light wood bed and a lounge chair, a calm bedroom with room to sit. A 2BHK Interiors design (3D visualisation)."

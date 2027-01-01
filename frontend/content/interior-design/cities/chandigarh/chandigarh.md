@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   bedroom:
     photo: p10-2
-    caption: "A bedroom looking towards a slatted wood strip and TV unit, warm materials that suit cold winter evenings. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Chandigarh project."
+    caption: "A bedroom looking towards a slatted wood strip and TV unit, warm materials that suit cold winter evenings. Shown as an example of our work, not a specific Chandigarh project. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p16-1
     caption: "A living room looking towards a herringbone wall and TV unit, with a rug that keeps a tiled floor warmer in winter. A 2BHK Interiors design (3D visualisation)."

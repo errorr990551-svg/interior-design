@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Ulhasnagar. Share your floor plan
 images:
   bedroom:
     photo: p03-1
-    caption: "A cane-headboard bed and a dark wood ceiling cove give a refreshed master bedroom warmth. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Ulhasnagar project."
+    caption: "A cane-headboard bed and a dark wood ceiling cove give a refreshed master bedroom warmth. Shown as an example of our work, not a specific Ulhasnagar project. A 2BHK Interiors design (3D visualisation)."
   dresser:
     photo: p04-2
     caption: "A compact dressing table with a round mirror fits beside a door. A 2BHK Interiors design (3D visualisation)."

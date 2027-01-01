@@ -10,13 +10,13 @@ cta_text: "Send us your floor plan and tell us what matters most. We will sugges
 images:
   living:
     photo: p05-1
-    caption: "A bright living room with open shelving and natural light. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Coimbatore project."
+    caption: "A study room with printed wardrobe shutters and a cushioned window seat, a second bedroom that works as a study. Shown as an example of our work, not a specific Coimbatore project. A 2BHK Interiors design (3D visualisation)."
   kitchen:
     photo: p03-2
-    caption: "A parallel kitchen with tall storage and a long counter for prep. A 2BHK Interiors design (3D visualisation)."
+    caption: "A bed wall with marble-look panels and dark wood trims, a low-maintenance alternative to real stone. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p11-2
-    caption: "A bedroom with a padded headboard and a study desk by the window. A 2BHK Interiors design (3D visualisation)."
+    caption: "A dining room with a long tufted bench, wall lights and a patterned floor; a bench along the wall seats more people than chairs. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Coimbatore has one of the gentler climates among the cities in these guides: 618.5 mm of rain a year{{f:coimbatore-imd-rain}}, January nights at 19.2 °C{{f:coimbatore-imd-winter}} and April highs averaging 36.4 °C{{f:coimbatore-imd-heat}}. Its rain peaks in October{{f:coimbatore-imd-wettest}}, not July. That gives you more freedom with materials, but kitchens and bathrooms still need water-resistant boards.

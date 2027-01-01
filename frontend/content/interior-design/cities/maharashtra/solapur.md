@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Solapur. Share your floor plan an
 images:
   bedroom:
     photo: p10-2
-    caption: "A bedroom with a slatted wood strip and a slim TV unit, a layout that keeps the floor clear. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Solapur project."
+    caption: "A bedroom with a slatted wood strip and a slim TV unit, a layout that keeps the floor clear. Shown as an example of our work, not a specific Solapur project. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p15-2
     caption: "A curved white sofa with oval coffee tables and a round mirror, soft shapes that make a small living room easier to move through. A 2BHK Interiors design (3D visualisation)."

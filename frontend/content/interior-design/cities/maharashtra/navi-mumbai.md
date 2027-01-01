@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Navi Mumbai, for owners who will 
 images:
   bedroom:
     photo: p10-1
-    caption: "A bedroom with wall panelling and a compact TV unit, finishes that stay neat with regular use. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Navi Mumbai project."
+    caption: "A bedroom with wall panelling and a compact TV unit, finishes that stay neat with regular use. Shown as an example of our work, not a specific Navi Mumbai project. A 2BHK Interiors design (3D visualisation)."
   dining:
     photo: p12-2
     caption: "A dining corner with a gallery wall, a low-cost way to personalise a space. A 2BHK Interiors design (3D visualisation)."

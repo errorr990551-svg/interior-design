@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Thane. Send us your floor plan an
 images:
   study:
     photo: p05-1
-    caption: "A second bedroom planned as a study, with a window seat and full-height storage. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Thane project."
+    caption: "A second bedroom planned as a study, with a window seat and full-height storage. Shown as an example of our work, not a specific Thane project. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p16-1
     caption: "A living room with a feature wall and TV unit kept low and wall-mounted. A 2BHK Interiors design (3D visualisation)."

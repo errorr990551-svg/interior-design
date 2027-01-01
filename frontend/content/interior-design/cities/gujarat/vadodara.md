@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   bedroom:
     photo: p03-2
-    caption: "A bed wall with marble-look panels, a wipe-clean surface that stays cool to the eye in summer. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Vadodara project."
+    caption: "A bed wall with marble-look panels, a wipe-clean surface that stays cool to the eye in summer. Shown as an example of our work, not a specific Vadodara project. A 2BHK Interiors design (3D visualisation)."
   shelf:
     photo: p01-2
     caption: "A sage bedroom with a curved bedside shelf and a pendant light, small built-ins that free up floor space. A 2BHK Interiors design (3D visualisation)."

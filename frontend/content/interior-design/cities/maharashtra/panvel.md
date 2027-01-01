@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects across the Panvel corporation area. 
 images:
   living:
     photo: p15-1
-    caption: "A herringbone wood panel behind the sofa adds texture to a new flat's plain walls. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Panvel project."
+    caption: "A herringbone wood panel behind the sofa adds texture to a new flat's plain walls. Shown as an example of our work, not a specific Panvel project. A 2BHK Interiors design (3D visualisation)."
   dining:
     photo: p11-1
     caption: "A dining area with arched mirror panels makes a modest room feel larger. A 2BHK Interiors design (3D visualisation)."

@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Ichalkaranji. Share your floor pl
 images:
   seat:
     photo: p06-2
-    caption: "A study room with a desk at one end and a window seat at the other. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Ichalkaranji project."
+    caption: "A study room with a desk at one end and a window seat at the other. Shown as an example of our work, not a specific Ichalkaranji project. A 2BHK Interiors design (3D visualisation)."
   bed:
     photo: p01-2
     caption: "A curved bedside shelf and a pendant light free up floor space beside the bed. A 2BHK Interiors design (3D visualisation)."

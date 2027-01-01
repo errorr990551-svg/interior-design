@@ -10,13 +10,13 @@ cta_text: "Share your floor plan and priorities. We will suggest a layout, joine
 images:
   bedroom:
     photo: p17-2
-    caption: "A calm bedroom with a light palette and a built-in side table. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Bhopal project."
+    caption: "A corner sofa under a framed map with vertical blinds on the windows, a simple and light living room. Shown as an example of our work, not a specific Bhopal project. A 2BHK Interiors design (3D visualisation)."
   kitchen:
     photo: p08-1
-    caption: "A straight kitchen with handle-less base units and a pale counter. A 2BHK Interiors design (3D visualisation)."
+    caption: "A long living room with a beam ceiling and a window seat; blinds or curtains on large windows help control afternoon heat. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p13-1
-    caption: "A living corner with a dark accent wall and warm lighting. A 2BHK Interiors design (3D visualisation)."
+    caption: "A bedroom with a black fluted headboard wall and a wall-mounted study desk, a room that doubles as a workspace. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Bhopal's July is very wet, averaging 367.7 mm of rain over 14.4 rainy days{{f:bhopal-imd-wettest}}, and about 91% of the year's rain falls from June to September{{f:bhopal-imd-monsoon}}. May is hot, with daily highs averaging 41.1 °C{{f:bhopal-imd-heat}}. Build wet zones with water-resistant board, shade sun-facing glass and leave paint and polish for the dry spring.

@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Latur. Share your floor plan and 
 images:
   dining:
     photo: p12-2
-    caption: "A dining area with a gallery wall of framed prints, decoration that needs no built-in joinery. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Latur project."
+    caption: "A dining area with a gallery wall of framed prints, decoration that needs no built-in joinery. Shown as an example of our work, not a specific Latur project. A 2BHK Interiors design (3D visualisation)."
   tv:
     photo: p10-1
     caption: "A grey panelled wall with a stone-look panel behind the TV, a finish that wipes clean easily. A 2BHK Interiors design (3D visualisation)."

@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a 2BHK
 images:
   living:
     photo: p16-2
-    caption: "A living room with a padded wall panel and an accent chair, soft surfaces that make a room feel warmer in winter. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Delhi project."
+    caption: "A living room with a padded wall panel and an accent chair, soft surfaces that make a room feel warmer in winter. Shown as an example of our work, not a specific Delhi project. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p02-2
     caption: "Full-height wardrobe shutters that close flush to the ceiling, so dust has no gap to settle in. A 2BHK Interiors design (3D visualisation)."

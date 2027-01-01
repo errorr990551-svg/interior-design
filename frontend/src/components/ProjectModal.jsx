@@ -1,5 +1,9 @@
 import { X, Calendar, Tag, Sparkles, Download, ExternalLink, FileText } from 'lucide-react';
 import Img from './Img';
+import { PORTFOLIO_ROOMS } from '../content/portfolio';
+
+// Gallery images open by URL alone; look their description up in the portfolio catalogue.
+const ALT_BY_SRC = Object.fromEntries(PORTFOLIO_ROOMS.flatMap((room) => room.images.map((im) => [im.src, im.alt])));
 
 export default function ProjectModal({ project, imageUrl, onClose, onBookConsultation }) {
   if (!project && !imageUrl) return null;
@@ -8,8 +12,9 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
   const pdfPath = project?.pdfUrl || '/2bhk-interiors-portfolio.pdf';
   const displayImage = project ? project.image : imageUrl;
   const displayTitle = project ? project.title : 'Portfolio room';
+  const displayAlt = (project && project.imageAlt) || ALT_BY_SRC[displayImage] || displayTitle;
   const displayType = project ? project.type : '3D visualisation';
-  const displayFocus = project ? project.focus : 'A room from our portfolio, shown as the 3D render the client reviewed before execution.';
+  const displayFocus = project ? project.focus : 'A room from our portfolio, shown as a 3D visualisation.';
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/85 backdrop-blur-lg animate-fadeIn">
@@ -88,7 +93,7 @@ export default function ProjectModal({ project, imageUrl, onClose, onBookConsult
               loading="lazy"
               decoding="async"
               src={displayImage}
-              alt={displayTitle}
+              alt={displayAlt}
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-linear-to-t from-[#111111] via-transparent to-transparent" />

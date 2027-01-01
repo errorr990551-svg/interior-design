@@ -64,7 +64,7 @@ export default function BehindRenova({ onLearnMore, onSelectService }) {
                 loading="lazy"
                 decoding="async"
                 src="/images/home_studio_desk.jpg"
-                alt="Floor plan, fabric swatches and a 3D render on a designer's desk at 2BHK Interiors"
+                alt="Design desk with a printed floor plan, a tablet showing a 3D render, and material and colour samples"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter brightness-95"
               />
               <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/20 to-transparent p-6 flex flex-col justify-end">

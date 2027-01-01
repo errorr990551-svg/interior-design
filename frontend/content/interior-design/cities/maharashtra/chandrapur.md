@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Chandrapur. Share your floor plan
 images:
   living:
     photo: p07-1
-    caption: "A living room with an L-shaped sofa under a coffered beam ceiling, a layout that suits a roomy home. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Chandrapur project."
+    caption: "A living room with an L-shaped sofa under a coffered beam ceiling, a layout that suits a roomy home. Shown as an example of our work, not a specific Chandrapur project. A 2BHK Interiors design (3D visualisation)."
   desk:
     photo: p13-1
     caption: "A black fluted headboard with a wall-mounted desk beside it, turning part of a bedroom into a study. A 2BHK Interiors design (3D visualisation)."

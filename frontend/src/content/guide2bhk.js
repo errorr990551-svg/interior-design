@@ -43,7 +43,7 @@ export const GUIDE_2BHK = {
       paras: [
         'If the second bedroom has to be a study most days and a guest room some nights, a wall-mounted desk with storage above, a sofa-cum-bed or a bed with storage below lets one room do both without feeling like a store room. Fix the desk position on the layout first so switch, data and lighting points end up where the work happens.',
       ],
-      image: { src: '/images/portfolio/p13-1.jpg', width: 1152, height: 648, alt: 'Bedroom with a built-in work-from-home desk beside the window', caption: '3D render from our portfolio: a bedroom with a work-from-home desk.' },
+      image: { src: '/images/portfolio/bedroom-black-fluted-headboard-desk.jpg', width: 1152, height: 648, alt: 'Bedroom with a black fluted headboard wall and a wall-mounted study desk', caption: 'A bedroom with a wall-mounted work-from-home desk. A 2BHK Interiors design (3D visualisation).' },
     },
     {
       id: 'storage',
@@ -52,7 +52,7 @@ export const GUIDE_2BHK = {
         'Floor area is fixed; wall height is not. Lofts above wardrobes, doors and the kitchen take suitcases and seasonal things, which keeps the storage you reach every day free for daily use. A bed with drawer or hydraulic storage can free up the equivalent of a cupboard.',
         'Choose wardrobe shutters by the space in front of them. A hinged door needs clear floor to swing open; where a bed or desk sits close, sliding shutters keep the walkway usable. A scaled layout shows which one a room needs.',
       ],
-      image: { src: '/images/portfolio/p02-2.jpg', width: 1028, height: 612, alt: 'Full-height two-tone wardrobe with sage upper shutters and oak lower shutters', caption: '3D render from our portfolio: a full-height wardrobe in sage and oak.' },
+      image: { src: '/images/portfolio/two-tone-sage-oak-wardrobe.jpg', width: 1028, height: 612, alt: 'Full-height two-tone wardrobe with sage upper shutters and oak lower shutters', caption: 'A full-height wardrobe in sage and oak. A 2BHK Interiors design (3D visualisation).' },
     },
     {
       id: 'switch-points',
@@ -74,7 +74,7 @@ export const GUIDE_2BHK = {
       paras: [
         'Wall-hung TV units, floating shelves and furniture on slim legs let you see more floor, which makes a compact living room read larger and makes cleaning quicker. Leave a clear route from the front door to the kitchen and bedrooms that furniture does not cut across.',
       ],
-      image: { src: '/images/portfolio/p15-2.jpg', width: 1344, height: 756, alt: 'Living room with a curved white sofa, oval coffee tables and a herringbone feature wall', caption: '3D render from our portfolio: a living room with a herringbone feature wall.' },
+      image: { src: '/images/portfolio/living-room-curved-white-sofa.jpg', width: 1344, height: 756, alt: 'Living room with a curved white sofa, oval coffee tables and a herringbone wall panel', caption: 'A living room with a curved sofa and a herringbone wall panel. A 2BHK Interiors design (3D visualisation).' },
     },
     {
       id: 'laundry',

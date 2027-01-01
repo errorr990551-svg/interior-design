@@ -5,6 +5,9 @@ import { BUSINESS } from '../site';
 import { submitContact } from '../lib/contact';
 import { track } from '../lib/tracking';
 
+// Set when the page is built (prerender) and matches on hydration within the same year.
+const BUILD_YEAR = new Date().getFullYear();
+
 export default function Footer({ onNavigate, onOpenConsultation }) {
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
@@ -292,7 +295,7 @@ export default function Footer({ onNavigate, onOpenConsultation }) {
         {/* Bottom Copyright */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
           <p>
-            © 2026 2BHK Interiors. All rights reserved. Exclusively residential design. ·{' '}
+            © {BUILD_YEAR} 2BHK Interiors. All rights reserved. Exclusively residential design. ·{' '}
             <a href="/privacy/" className="hover:text-neutral-300 underline-offset-2 hover:underline">Privacy policy</a>
           </p>
 

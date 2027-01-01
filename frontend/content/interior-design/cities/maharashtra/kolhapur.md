@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Kolhapur. Share your floor plan a
 images:
   bedroom:
     photo: p03-2
-    caption: "Marble-look panels with dark wood trims, finishes that avoid large areas of exposed solid wood. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Kolhapur project."
+    caption: "Marble-look panels with dark wood trims, finishes that avoid large areas of exposed solid wood. Shown as an example of our work, not a specific Kolhapur project. A 2BHK Interiors design (3D visualisation)."
   dining:
     photo: p12-1
     caption: "A dining table set against an arch-cut mirror wall, for homes with a separate dining space. A 2BHK Interiors design (3D visualisation)."

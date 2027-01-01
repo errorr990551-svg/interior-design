@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   living:
     photo: p15-2
-    caption: "A living room with a curved white sofa and oval coffee tables, raised on legs so floors are easy to mop in the monsoon. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Surat project."
+    caption: "A living room with a curved white sofa and oval coffee tables, raised on legs so floors are easy to mop in the monsoon. Shown as an example of our work, not a specific Surat project. A 2BHK Interiors design (3D visualisation)."
   tvwall:
     photo: p07-2
     caption: "A TV wall with an arched niche beside a window seat, combining display and closed storage in one wall. A 2BHK Interiors design (3D visualisation)."

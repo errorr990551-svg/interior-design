@@ -10,7 +10,7 @@ cta_text: "Send us the builder's floor plan and your budget, and we will walk yo
 images:
   living:
     photo: p15-1
-    caption: "A herringbone wall panel behind a white sectional sofa, one way to give a plain new-build living room some character. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Gurugram project."
+    caption: "A herringbone wall panel behind a white sectional sofa, one way to give a plain new-build living room some character. Shown as an example of our work, not a specific Gurugram project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p10-1
     caption: "A bed facing a grey panelled wall with a slim TV unit, keeping the floor clear in a compact bedroom. A 2BHK Interiors design (3D visualisation)."

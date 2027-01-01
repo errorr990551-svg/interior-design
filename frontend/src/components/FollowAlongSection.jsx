@@ -4,12 +4,12 @@ import Img from './Img';
 
 export default function FollowAlongSection() {
   const posts = [
-    { image: '/images/home_hero_bg.jpg', tag: 'Living Sanctuary' },
-    { image: '/images/service_3d_render.jpg', tag: '3D Bedroom Render' },
-    { image: '/images/service_moodboard.jpg', tag: 'Material Swatches' },
-    { image: '/images/material_wood.jpg', tag: 'Rift Oak Grain' },
-    { image: '/images/about_banner.jpg', tag: 'Minimalist Studio' },
-    { image: '/images/home_studio_desk.jpg', tag: 'Design Desk' },
+    { image: '/images/home_hero_bg.jpg', tag: 'Living Sanctuary', alt: 'Living room with wood-panelled walls and a beige sectional sofa' },
+    { image: '/images/service_3d_render.jpg', tag: '3D Bedroom Render', alt: '3D render of a bedroom with a slatted wood headboard wall' },
+    { image: '/images/service_moodboard.jpg', tag: 'Material Swatches', alt: 'Material swatches: fabric, marble, wood, brass and terracotta samples' },
+    { image: '/images/material_wood.jpg', tag: 'Rift Oak Grain', alt: 'Close-up of oak wood grain' },
+    { image: '/images/about_banner.jpg', tag: 'Minimalist Studio', alt: 'Living room with dark textured walls and open shelving' },
+    { image: '/images/home_studio_desk.jpg', tag: 'Design Desk', alt: 'Design desk with a floor plan, tablet and material samples' },
   ];
 
   const profile = BUSINESS.social.instagram;
@@ -53,7 +53,7 @@ export default function FollowAlongSection() {
             >
               <Img
                 src={post.image}
-                alt={post.tag}
+                alt={post.alt}
                 loading="lazy"
                 decoding="async"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 filter brightness-90 group-hover:brightness-100"

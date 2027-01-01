@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Vasai-Virar. Share your floor pla
 images:
   kitchen:
     photo: p16-2
-    caption: "A compact living room with an accent chair and padded wall panel. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Vasai-Virar project."
+    caption: "A compact living room with an accent chair and padded wall panel. Shown as an example of our work, not a specific Vasai-Virar project. A 2BHK Interiors design (3D visualisation)."
   sofa:
     photo: p17-2
     caption: "A corner sofa uses an awkward corner and seats more people than two separate sofas. A 2BHK Interiors design (3D visualisation)."

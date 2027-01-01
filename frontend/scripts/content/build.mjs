@@ -54,7 +54,10 @@ function withWebp(html) {
   });
 }
 
+// Content images (figures) on each page, listed in the sitemap as <image:image>. Card thumbnails are left out.
+const PAGE_IMAGES = {};
 function write(url, html) {
+  PAGE_IMAGES[url] = [...new Set([...html.matchAll(/<figure[^>]*><img src="([^"]+)"/g)].map((m) => m[1]))];
   const file = path.join(OUT, url, 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, withWebp(html));
@@ -517,7 +520,7 @@ ${bc.html}
 <h1>${esc(m.h1)}</h1>
 <p class="lede">${esc(m.description)}</p>
 <div class="post-meta"><p class="byline">Written by <b>${authorLine}</b></p><p class="byline">Published <time datetime="${published}">${fmtDate(published)}</time>${updated !== published ? ` · Updated <time datetime="${updated}">${fmtDate(updated)}</time>` : ''}</p><p class="byline">${readMins(words)} min read</p></div>
-</div>${hero ? `<figure class="hero-fig"><img src="${esc(hero.src)}" width="${hero.width}" height="${hero.height}" alt="${esc(hero.alt)}" fetchpriority="high" decoding="async"><figcaption>${esc(hero.caption || 'A 2BHK Interiors design (3D visualisation)')}</figcaption></figure>` : ''}</div>
+</div>${hero ? `<figure class="hero-fig"><img src="${esc(hero.src)}" width="${hero.width}" height="${hero.height}" alt="${esc(hero.alt)}" fetchpriority="high" decoding="async"><figcaption>${esc(hero.caption || 'A 2BHK Interiors design (3D visualisation).')}</figcaption></figure>` : ''}</div>
 </div></section>
 <div class="in layout">
 <article>
@@ -616,7 +619,8 @@ const pages = [
   ...legalPages,
 ].filter((p) => MODE === 'preview' || !p.status || p.status === 'published');
 fs.mkdirSync(OUT, { recursive: true });
-const urlTags = pages.map((p) => `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>\n  </url>`).join('\n');
+const imageTags = (url) => (PAGE_IMAGES[url] || []).map((src) => `\n    <image:image><image:loc>${SITE}${src}</image:loc></image:image>`).join('');
+const urlTags = pages.map((p) => `  <url>\n    <loc>${SITE}${p.url}</loc>\n    <lastmod>${p.lastmod}</lastmod>${imageTags(p.url)}\n  </url>`).join('\n');
 if (MODE === 'production') {
   // One sitemap for the whole site: add the guides to the sitemap.xml that prerender.mjs wrote.
   const sitemapFile = path.join(OUT, 'sitemap.xml');
@@ -628,7 +632,7 @@ if (MODE === 'production') {
 } else if (pages.length) {
   // Preview only (QA reads it); never deployed.
   fs.writeFileSync(path.join(OUT, 'sitemap-interior-design.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urlTags}
 </urlset>
 `);

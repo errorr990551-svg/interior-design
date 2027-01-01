@@ -8,24 +8,24 @@ export default function ProjectHighlight({ onOpenGallery }) {
   const slides = [
     {
       title: 'Sage and oak bedroom',
-      image: '/images/portfolio/p01-1.jpg',
+      image: '/images/portfolio/sage-bedroom-oak-platform-bed.jpg',
       subtitle: 'Low oak platform bed and a two-tone sage wardrobe wall',
       meta: 'Master Bedroom · 180 sq ft',
-      alt: '3D visualisation of a sage and oak bedroom with a low platform bed and two-tone wardrobe wall',
+      alt: '3D visualisation of a sage and oak bedroom with a low platform bed and an arched mirror niche',
     },
     {
       title: 'Living room with timber beam ceiling',
-      image: '/images/portfolio/p07-1.jpg',
+      image: '/images/portfolio/living-room-l-shaped-sofa-beam-ceiling.jpg',
       subtitle: 'Dark coffered beams over a pale room with a built-in window seat',
       meta: 'Living Room · 240 sq ft',
-      alt: '3D visualisation of a living room with a dark timber beam ceiling and built-in window seat',
+      alt: '3D visualisation of a living room with a low L-shaped sofa under a dark coffered beam ceiling',
     },
     {
       title: 'Dining room with mirror wall',
-      image: '/images/portfolio/p11-1.jpg',
+      image: '/images/portfolio/dining-room-arched-mirrors-sideboard.jpg',
       subtitle: 'Arch-cut mirror panels and wall lights around a long dining table',
       meta: 'Dining Room · 160 sq ft',
-      alt: '3D visualisation of a dining room with arch-cut wall panels and a long dining table',
+      alt: '3D visualisation of a dining room with a long table, arched mirror panels and a sideboard',
     },
   ];
 

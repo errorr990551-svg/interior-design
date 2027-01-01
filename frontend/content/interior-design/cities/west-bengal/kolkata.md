@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   lounge:
     photo: p09-2
-    caption: "A lounge corner at the end of a bedroom, with armchairs and a wall-mounted TV that keeps the floor clear. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Kolkata project."
+    caption: "A lounge corner at the end of a bedroom, with armchairs and a wall-mounted TV that keeps the floor clear. Shown as an example of our work, not a specific Kolkata project. A 2BHK Interiors design (3D visualisation)."
   seat:
     photo: p06-1
     caption: "A window seat with drawers below, next to a printed wardrobe; closed storage keeps clothes away from damp air. A 2BHK Interiors design (3D visualisation)."

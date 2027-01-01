@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Kalyan-Dombivli. Share your floor
 images:
   bed:
     photo: p01-1
-    caption: "A low platform bed and an arched mirror niche keep a small bedroom open. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Kalyan-Dombivli project."
+    caption: "A low platform bed and an arched mirror niche keep a small bedroom open. Shown as an example of our work, not a specific Kalyan-Dombivli project. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p02-1
     caption: "A full-height wardrobe along one wall holds more than two separate cupboards. A 2BHK Interiors design (3D visualisation)."

@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects across Pimpri-Chinchwad, including f
 images:
   desk:
     photo: p05-2
-    caption: "A twin study desk, useful in homes shared by working professionals. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Pimpri-Chinchwad project."
+    caption: "A twin study desk, useful in homes shared by working professionals. Shown as an example of our work, not a specific Pimpri-Chinchwad project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p14-1
     caption: "A bedroom with a dark slatted panel and a compact TV unit, durable finishes that suit a rental. A 2BHK Interiors design (3D visualisation)."

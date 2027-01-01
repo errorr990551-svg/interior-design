@@ -1,7 +1,7 @@
 ---
 title: "2BHK Interior Design in Pune: Costs, Climate and Planning"
 description: "Plan interiors in Pune with IMD climate data, H1 2026 housing trends, what drives costs, monsoon-ready materials and a checklist for hiring a designer."
-h1: "2BHK Interior Design in Pune: A Practical Guide for 2026"
+h1: "2BHK Interior Design in Pune: A Practical Planning Guide"
 primary_keyword: "interior design in Pune"
 secondary_keywords: ["interior designers in Pune", "2BHK interior cost Pune", "modular kitchen Pune", "home interiors Pune"]
 updated: "2026-11-07"
@@ -9,22 +9,13 @@ cta_heading: "Planning interiors for your Pune home?"
 cta_text: "2BHK Interiors takes on projects in Pune. Share your floor plan and budget, and we will talk you through the layout, materials and timeline before you commit to anything."
 images:
   living:
-    src: /images/portfolio/p15-2.jpg
-    width: 1344
-    height: 756
-    alt: "Living room with a curved white sofa, oval coffee tables and round mirror wall decor"
-    caption: "A living room designed by 2BHK Interiors (3D visualisation from our portfolio). Shown as an example of our work, not a specific Pune project."
+    photo: p15-2
+    caption: "A living room with a curved white sofa, oval coffee tables and round mirror wall decor. Shown as an example of our work, not a specific Pune project. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
-    src: /images/portfolio/p02-2.jpg
-    width: 1028
-    height: 612
-    alt: "Full-height two-tone wardrobe with sage upper shutters, oak lower shutters and long vertical handles"
+    photo: p02-2
     caption: "Laminate-finish wardrobe shutters, which cope well with humid months and frequent wiping. A 2BHK Interiors design (3D visualisation)."
   study:
-    src: /images/portfolio/p06-1.jpg
-    width: 1008
-    height: 648
-    alt: "Window seat with a blue cushion and drawers below, next to a printed wardrobe"
+    photo: p06-1
     caption: "A window seat with storage underneath, one way to make a second bedroom work as a study and guest room. A 2BHK Interiors design (3D visualisation)."
 ---
 

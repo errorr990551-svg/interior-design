@@ -10,13 +10,13 @@ cta_text: "Share your floor plan with us. We will suggest a layout, moisture-pro
 images:
   living:
     photo: p01-1
-    caption: "A living room with a slim TV unit, cane-look accents and plenty of open floor. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Kochi project."
+    caption: "A low oak platform bed against a sage green wall with an arched mirror niche, a light and calm bedroom. Shown as an example of our work, not a specific Kochi project. A 2BHK Interiors design (3D visualisation)."
   kitchen:
     photo: p14-1
-    caption: "A kitchen with closed upper and lower cabinets and a stone-look counter. A 2BHK Interiors design (3D visualisation)."
+    caption: "A bed facing a TV unit set into a dark slatted panel, closed joinery with sealed finishes that wipe down easily in damp months. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p10-2
-    caption: "A full-height wardrobe with a light finish and a mirror panel. A 2BHK Interiors design (3D visualisation)."
+    caption: "A bedroom looking towards a slatted wood strip and a slim TV unit, with the floor kept clear. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Kochi is very wet. The IMD station at Cochin International Airport records 2953.5 mm of rain a year over 125.0 rainy days{{f:kochi-imd-rain}}, and July mornings average 92% humidity{{f:kochi-imd-humidity}}. In Kochi, choosing materials is mostly about keeping out moisture: sealed waterproof boards, ventilated storage and finishes that resist mould.

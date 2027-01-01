@@ -10,7 +10,7 @@ cta_text: "2BHK Interiors takes on projects in Nagpur, from apartments to indepe
 images:
   living:
     photo: p08-1
-    caption: "A long living room with a beam ceiling and window seat, a layout suited to larger homes. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Nagpur project."
+    caption: "A long living room with a beam ceiling and window seat, a layout suited to larger homes. Shown as an example of our work, not a specific Nagpur project. A 2BHK Interiors design (3D visualisation)."
   lounge:
     photo: p09-2
     caption: "A lounge corner in the bedroom with armchairs and a rug, possible when rooms are generous. A 2BHK Interiors design (3D visualisation)."

@@ -18,7 +18,7 @@ export default function ServicesPage({ onOpenConsultation, onNavigateHome, onNav
           <Img
             fetchpriority="high"
             src="/images/service_3d_render.jpg"
-            alt="Photorealistic 3D interior design visualisation by 2BHK Interiors"
+            alt="Photorealistic 3D visualisation of a bedroom with a slatted wood headboard wall and warm lighting"
             className="w-full h-full object-cover filter brightness-[0.65] contrast-[1.1]"
           />
           <div className="absolute inset-0 bg-linear-to-t from-[#0e0e0e] via-black/50 to-black/70" />

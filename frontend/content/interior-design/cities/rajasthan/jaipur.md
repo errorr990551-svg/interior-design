@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   dining:
     photo: p12-1
-    caption: "A dining table in front of an arch-cut mirror wall, an arch motif that sits comfortably in a Jaipur home. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Jaipur project."
+    caption: "A dining table in front of an arch-cut mirror wall, an arch motif that sits comfortably in a Jaipur home. Shown as an example of our work, not a specific Jaipur project. A 2BHK Interiors design (3D visualisation)."
   seat:
     photo: p06-1
     caption: "A window seat with drawers below and a printed wardrobe beside it; closed storage keeps desert dust out. A 2BHK Interiors design (3D visualisation)."

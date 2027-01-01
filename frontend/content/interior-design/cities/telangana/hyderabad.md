@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a 2BHK
 images:
   living:
     photo: p07-1
-    caption: "A low L-shaped sofa under a dark coffered ceiling, low furniture that keeps a living room feeling open. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Hyderabad project."
+    caption: "A low L-shaped sofa under a dark coffered ceiling, low furniture that keeps a living room feeling open. Shown as an example of our work, not a specific Hyderabad project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p13-1
     caption: "A black fluted headboard next to a wall-mounted desk, a bedroom that also works as a quiet workspace. A 2BHK Interiors design (3D visualisation)."

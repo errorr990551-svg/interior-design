@@ -10,13 +10,13 @@ cta_text: "Send us your floor plan. We will suggest a layout, hardware and finis
 images:
   living:
     photo: p16-1
-    caption: "An airy living room with light finishes and sheer curtains. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Visakhapatnam project."
+    caption: "A living room looking towards a herringbone wood feature and the TV wall, with light finishes elsewhere. Shown as an example of our work, not a specific Visakhapatnam project. A 2BHK Interiors design (3D visualisation)."
   kitchen:
     photo: p04-2
-    caption: "A compact kitchen with closed storage and a quartz-look counter. A 2BHK Interiors design (3D visualisation)."
+    caption: "A compact dressing table with a round mirror beside a dark wood door. Near the sea, it is worth specifying corrosion-resistant handles and hinges. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p02-1
-    caption: "A bedroom with a wall-mounted bedside shelf and full-height wardrobe. A 2BHK Interiors design (3D visualisation)."
+    caption: "A sage bedroom with a full-height two-tone wardrobe along one wall, closed storage that keeps humid air off clothes. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Visakhapatnam is humid all year: even in its driest month, December, humidity averages 67% in the morning{{f:visakhapatnam-imd-humidity}}. Its rain peaks in October, at 239.9 mm{{f:visakhapatnam-imd-wettest}}, later than in much of India. In a coastal city, choose stainless or coated hardware, sealed boards and finishes that resist damp, and plan wet work for December to April.

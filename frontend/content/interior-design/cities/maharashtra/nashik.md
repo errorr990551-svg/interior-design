@@ -1,7 +1,7 @@
 ---
-title: "Interior Design in Nashik: Homes, Climate and Costs Guide"
-description: "Planning interiors in Nashik? What buyers want in 2026, how the July monsoon and dry spring affect materials, budget tips and running a project remotely."
-h1: "Interior Design in Nashik: Planning Guide for 2026"
+title: "2BHK Interior Design in Nashik: Climate, Costs, Second Homes"
+description: "Planning interiors in Nashik? What buyers now want, how the July monsoon and dry spring affect materials, budget tips and running a project remotely."
+h1: "Interior Design in Nashik: Planning a Home or Second Home"
 primary_keyword: "interior design in Nashik"
 secondary_keywords: ["interior designers in Nashik", "2BHK interior cost Nashik", "modular kitchen Nashik", "second home interiors Nashik"]
 updated: "2026-11-07"
@@ -9,22 +9,13 @@ cta_heading: "Planning interiors for your Nashik home?"
 cta_text: "2BHK Interiors takes on projects in Nashik, including second homes owned by families based in Mumbai and Pune. Share your floor plan and budget, and we will talk you through the options."
 images:
   living:
-    src: /images/portfolio/p07-1.jpg
-    width: 1094
-    height: 630
-    alt: "Living room with a low L-shaped sofa under a dark coffered beam ceiling"
-    caption: "A living room designed by 2BHK Interiors (3D visualisation from our portfolio). Shown as an example of our work, not a specific Nashik project."
+    photo: p07-1
+    caption: "A living room with a low L-shaped sofa under a dark coffered beam ceiling. Shown as an example of our work, not a specific Nashik project. A 2BHK Interiors design (3D visualisation)."
   dining:
-    src: /images/portfolio/p11-2.jpg
-    width: 1152
-    height: 648
-    alt: "Dining room with a long tufted bench, wall lights and a patterned floor"
+    photo: p11-2
     caption: "Hard floors and wipe-clean upholstery suit a home that stays closed for weeks. A 2BHK Interiors design (3D visualisation)."
   desk:
-    src: /images/portfolio/p13-2.jpg
-    width: 1152
-    height: 648
-    alt: "Wall-mounted study desk with floating shelves beside a bedroom TV wall"
+    photo: p13-2
     caption: "A wall-mounted desk turns part of a bedroom into a work corner without taking floor space. A 2BHK Interiors design (3D visualisation)."
 ---
 

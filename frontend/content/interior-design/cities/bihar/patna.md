@@ -10,13 +10,13 @@ cta_text: "Send us your floor plan and tell us how you live. We will suggest a l
 images:
   kitchen:
     photo: p14-1
-    caption: "A compact kitchen with closed upper cabinets and a clear counter run. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Patna project."
+    caption: "A bed facing a TV unit set into a dark slatted panel, with a wood door alongside. Shown as an example of our work, not a specific Patna project. A 2BHK Interiors design (3D visualisation)."
   wardrobe:
     photo: p06-2
-    caption: "A full-height wardrobe with a loft section, finished in a light laminate. A 2BHK Interiors design (3D visualisation)."
+    caption: "A view along a study room from the desk to the window seat, with storage built in below the seat. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p17-2
-    caption: "A living room with a slim TV unit and open floor space. A 2BHK Interiors design (3D visualisation)."
+    caption: "A corner sofa under a framed map with vertical blinds on the windows, loose furniture that keeps a living room flexible. A 2BHK Interiors design (3D visualisation)."
 ---
 
 > **The short version.** Patna gets 1077.6 mm of rain a year{{f:patna-imd-rain}}, and most of it falls between June and September{{f:patna-imd-monsoon}}. August mornings average 83% humidity{{f:patna-imd-humidity}}, so damp is the main threat to joinery. Winters are cool, with January nights at 9.2 °C{{f:patna-imd-winter}}. Choose moisture-resistant boards for wet zones and plan finishing work for the dry months.

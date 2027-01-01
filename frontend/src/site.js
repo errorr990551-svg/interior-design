@@ -47,7 +47,12 @@ export const TESTIMONIALS = [
   },
 ];
 
-const OG_IMAGE = { url: '/images/portfolio/p15-2.jpg', width: 1344, height: 756 };
+const OG_IMAGE = {
+  url: '/images/portfolio/living-room-curved-white-sofa.jpg',
+  width: 1344,
+  height: 756,
+  alt: 'Living room with a curved white sofa and oval coffee tables, a 2BHK Interiors design (3D visualisation)',
+};
 
 export const ROUTES = [
   {
@@ -58,7 +63,7 @@ export const ROUTES = [
       '2BHK interior design in Bangalore and homes across India: mood boards, 2D space planning and 3D visualisation, online or in person. Book a consultation.',
     faqs: homeFaqs,
     lastmod: '2026-12-27',
-    images: ['/images/portfolio/p01-1.jpg', '/images/portfolio/p07-1.jpg', '/images/portfolio/p11-1.jpg'],
+    images: ['/images/portfolio/sage-bedroom-oak-platform-bed.jpg', '/images/portfolio/living-room-l-shaped-sofa-beam-ceiling.jpg', '/images/portfolio/dining-room-arched-mirrors-sideboard.jpg'],
   },
   {
     page: 'about',
@@ -175,10 +180,12 @@ export function headHtml(route) {
     `<meta property="og:image" content="${abs(OG_IMAGE.url)}" />`,
     `<meta property="og:image:width" content="${OG_IMAGE.width}" />`,
     `<meta property="og:image:height" content="${OG_IMAGE.height}" />`,
+    `<meta property="og:image:alt" content="${esc(OG_IMAGE.alt)}" />`,
     `<meta name="twitter:card" content="summary_large_image" />`,
     `<meta name="twitter:title" content="${esc(t.title)}" />`,
     `<meta name="twitter:description" content="${esc(t.description)}" />`,
     `<meta name="twitter:image" content="${abs(OG_IMAGE.url)}" />`,
+    `<meta name="twitter:image:alt" content="${esc(OG_IMAGE.alt)}" />`,
   );
   if (t.ogUrl) lines.push(`<meta property="og:url" content="${t.ogUrl}" />`);
   for (const ld of jsonLd(route)) {

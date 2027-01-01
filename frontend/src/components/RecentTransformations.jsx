@@ -9,7 +9,8 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
     dates: 'PDF, 17 pages',
     type: '3D visualisations',
     focus: 'Every render from our portfolio in one presentation: bedrooms, living rooms, a dining room and a study.',
-    image: '/images/portfolio/p15-2.jpg',
+    image: '/images/portfolio/living-room-curved-white-sofa.jpg',
+    imageAlt: 'Living room with a curved white sofa, oval coffee tables and round mirror wall decor',
     pdfUrl: '/2bhk-interiors-portfolio.pdf',
     isPdf: true,
     fileSize: '2.5 MB',
@@ -33,6 +34,7 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
       type: room.room,
       focus: FEATURED_FOCUS[room.id] || room.summary.split('. ')[0] + '.',
       image: room.images[0].src,
+      imageAlt: room.images[0].alt,
     })),
   ];
 
@@ -116,7 +118,7 @@ export default function RecentTransformations({ onSelectProject, onViewAll }) {
                   loading="lazy"
                   decoding="async"
                   src={project.image}
-                  alt={project.title}
+                  alt={project.imageAlt || project.title}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 {project.isPdf && (

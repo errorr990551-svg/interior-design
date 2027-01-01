@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   living:
     photo: p08-1
-    caption: "A long living room with a beam ceiling and a window seat, where cross-ventilation helps in a humid city. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Chennai project."
+    caption: "A long living room with a beam ceiling and a window seat, where cross-ventilation helps in a humid city. Shown as an example of our work, not a specific Chennai project. A 2BHK Interiors design (3D visualisation)."
   bedroom:
     photo: p14-1
     caption: "A bed facing a TV unit set into a dark slatted panel, a low-maintenance finish for a humid bedroom. A 2BHK Interiors design (3D visualisation)."

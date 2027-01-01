@@ -16,10 +16,10 @@ export const PORTFOLIO_ROOMS = [
       'Fluted wall panel and sculpted round wall accents behind the bed',
     ],
     images: [
-      img('p01-1.jpg', 960, 540, 'Bedroom with low oak platform bed, sage green wall and arched mirror niche'),
-      img('p01-2.jpg', 859, 616, 'Side view of the sage bedroom showing the curved bedside shelf and pendant light'),
-      img('p02-1.jpg', 815, 673, 'Sage bedroom with full-height two-tone wardrobe along one wall'),
-      img('p02-2.jpg', 1028, 612, 'Two-tone wardrobe with sage upper shutters, oak lower shutters and long vertical handles'),
+      img('sage-bedroom-oak-platform-bed.jpg', 960, 540, 'Bedroom with a low oak platform bed, sage green wall and arched mirror niche'),
+      img('sage-bedroom-curved-bedside-shelf.jpg', 859, 616, 'Sage green bedroom with a curved oak bedside shelf and a pendant light beside the bed'),
+      img('sage-bedroom-full-height-wardrobe.jpg', 815, 673, 'Sage bedroom with a full-height two-tone wardrobe along one wall'),
+      img('two-tone-sage-oak-wardrobe.jpg', 1028, 612, 'Two-tone wardrobe with sage upper shutters, oak lower shutters and long vertical handles'),
     ],
   },
   {
@@ -35,9 +35,9 @@ export const PORTFOLIO_ROOMS = [
       'Marble-look feature panels edged with thin dark wood strips',
     ],
     images: [
-      img('p03-1.jpg', 853, 651, 'Master bedroom with cane headboard bed, bench and dark wood ceiling cove'),
-      img('p03-2.jpg', 881, 639, 'Bed wall with marble-look panels and dark wood vertical trims'),
-      img('p04-2.jpg', 1030, 689, 'Opposite wall with dark wood door and compact dressing table with round mirror'),
+      img('master-bedroom-cane-headboard-ceiling-cove.jpg', 853, 651, 'Master bedroom with a cane headboard bed, a bench and a dark wood ceiling cove'),
+      img('bed-wall-marble-look-panels.jpg', 881, 639, 'Bed wall with marble-look panels and dark wood vertical trims'),
+      img('bedroom-dressing-table-round-mirror.jpg', 1030, 689, 'Bedroom corner with a dark wood door and a compact dressing table with a round mirror'),
     ],
   },
   {
@@ -53,10 +53,10 @@ export const PORTFOLIO_ROOMS = [
       'White beam detail across the ceiling',
     ],
     images: [
-      img('p05-1.jpg', 1002, 635, 'Study room with printed wardrobe shutters and a cushioned window seat'),
-      img('p05-2.jpg', 914, 648, 'Twin study desk with two chairs and wall panel behind'),
-      img('p06-1.jpg', 1008, 648, 'Window seat with blue cushion and storage below, next to the printed wardrobe'),
-      img('p06-2.jpg', 701, 648, 'View along the study room from the desk towards the window seat'),
+      img('study-room-printed-wardrobe-window-seat.jpg', 1002, 635, 'Study room with printed wardrobe shutters and a cushioned window seat'),
+      img('twin-study-desk.jpg', 914, 648, 'Twin study desk with two chairs and a wall panel behind'),
+      img('window-seat-with-storage.jpg', 1008, 648, 'Window seat with a blue cushion and drawers below, next to a printed wardrobe'),
+      img('study-room-desk-and-window-seat.jpg', 701, 648, 'Study room seen from the desk towards the window seat'),
     ],
   },
   {
@@ -72,9 +72,9 @@ export const PORTFOLIO_ROOMS = [
       'Padded wall panel and sculpted wall relief behind the sofa',
     ],
     images: [
-      img('p07-1.jpg', 1094, 630, 'Living room with low L-shaped sofa under a dark coffered beam ceiling'),
-      img('p07-2.jpg', 932, 540, 'TV wall with arched niche, low TV unit and window seat with sheer curtains'),
-      img('p08-1.jpg', 915, 540, 'View down the length of the living room showing the beam ceiling and window seat'),
+      img('living-room-l-shaped-sofa-beam-ceiling.jpg', 1094, 630, 'Living room with a low L-shaped sofa under a dark coffered beam ceiling'),
+      img('tv-wall-arched-niche-window-seat.jpg', 932, 540, 'TV wall with an arched niche, a low TV unit and a window seat with sheer curtains'),
+      img('long-living-room-window-seat.jpg', 915, 540, 'Long living room with a beam ceiling and a window seat along the windows'),
     ],
   },
   {
@@ -90,10 +90,10 @@ export const PORTFOLIO_ROOMS = [
       'Long low TV unit with a slatted wood feature strip beside it',
     ],
     images: [
-      img('p09-1.jpg', 1152, 648, 'Bedroom with grey moulded wall panels, light wood bed and lounge chair'),
-      img('p09-2.jpg', 960, 540, 'Lounge end of the bedroom with armchairs, rug and wall-mounted TV'),
-      img('p10-1.jpg', 1152, 648, 'Bed with grey panelled wall and stone-look tall panel beside the TV unit'),
-      img('p10-2.jpg', 1152, 648, 'Bedroom view towards the slatted wood strip and TV unit'),
+      img('bedroom-grey-wall-mouldings.jpg', 1152, 648, 'Bedroom with grey moulded wall panels, a light wood bed and a lounge chair'),
+      img('bedroom-lounge-corner-armchairs.jpg', 960, 540, 'Lounge corner of a bedroom with armchairs, a rug and a wall-mounted TV'),
+      img('bedroom-grey-panelled-wall-tv-unit.jpg', 1152, 648, 'Bed against a grey panelled wall, with a tall stone-look panel beside the TV unit'),
+      img('bedroom-slatted-wood-strip-tv-unit.jpg', 1152, 648, 'Bedroom with a slatted wood strip beside a slim TV unit'),
     ],
   },
   {
@@ -109,10 +109,10 @@ export const PORTFOLIO_ROOMS = [
       'Wood sideboard and a long tufted bench along the wall',
     ],
     images: [
-      img('p11-1.jpg', 960, 540, 'Dining room with long table, arched mirror panels and sideboard'),
-      img('p11-2.jpg', 1152, 648, 'Dining room with long tufted bench, wall lights and patterned floor'),
-      img('p12-1.jpg', 960, 540, 'Close view of the dining table set in front of the arch-cut mirror wall'),
-      img('p12-2.jpg', 1152, 648, 'Dining room with gallery wall of black and white frames'),
+      img('dining-room-arched-mirrors-sideboard.jpg', 960, 540, 'Dining room with a long table, arched mirror panels and a sideboard'),
+      img('dining-room-tufted-bench.jpg', 1152, 648, 'Dining room with a long tufted bench, wall lights and a patterned floor'),
+      img('dining-table-arch-mirror-wall.jpg', 960, 540, 'Dining table set in front of an arch-cut mirror wall'),
+      img('dining-room-gallery-wall.jpg', 1152, 648, 'Dining room with a gallery wall of black and white framed prints'),
     ],
   },
   {
@@ -128,9 +128,9 @@ export const PORTFOLIO_ROOMS = [
       'Textured wallpaper and botanical prints for a lighter side wall',
     ],
     images: [
-      img('p13-1.jpg', 1152, 648, 'Bedroom with black fluted headboard wall and a wall-mounted study desk'),
-      img('p13-2.jpg', 1152, 648, 'Wall-mounted desk with floating shelves and the TV wall of the bedroom'),
-      img('p14-1.jpg', 1152, 648, 'Bed and TV unit with dark slatted panel and wood door'),
+      img('bedroom-black-fluted-headboard-desk.jpg', 1152, 648, 'Bedroom with a black fluted headboard wall and a wall-mounted study desk'),
+      img('wall-mounted-desk-floating-shelves.jpg', 1152, 648, 'Wall-mounted desk with floating shelves beside a bedroom TV wall'),
+      img('bedroom-dark-slatted-panel-tv-unit.jpg', 1152, 648, 'Bed facing a TV unit set into a dark slatted panel, with a wood door alongside'),
     ],
   },
   {
@@ -146,11 +146,11 @@ export const PORTFOLIO_ROOMS = [
       'Vertical blinds on the full-height windows',
     ],
     images: [
-      img('p15-1.jpg', 1152, 648, 'Living room with herringbone wood panel, grey wall and white sectional sofa'),
-      img('p15-2.jpg', 1344, 756, 'Seating area with curved white sofa, oval coffee tables and round mirror wall decor'),
-      img('p16-1.jpg', 1152, 648, 'View across the living room towards the herringbone feature and TV'),
-      img('p16-2.jpg', 960, 540, 'Living room with black door, accent chair and padded wall panel'),
-      img('p17-2.jpg', 1152, 648, 'Corner sofa under a framed map with vertical blinds on the windows'),
+      img('living-room-herringbone-panel-white-sofa.jpg', 1152, 648, 'Living room with a herringbone wood panel, grey wall and white sectional sofa'),
+      img('living-room-curved-white-sofa.jpg', 1344, 756, 'Living room with a curved white sofa, oval coffee tables and round mirror wall decor'),
+      img('living-room-herringbone-tv-wall.jpg', 1152, 648, 'Living room seen towards the herringbone feature wall and TV unit'),
+      img('living-room-accent-chair-padded-panel.jpg', 960, 540, 'Living room with a black door, an accent chair and a padded wall panel'),
+      img('living-room-corner-sofa-framed-map.jpg', 1152, 648, 'Corner sofa under a framed map, with vertical blinds on the windows'),
     ],
   },
 ];

@@ -10,7 +10,7 @@ cta_text: "Share your floor plan and budget, and we will talk you through a layo
 images:
   bedroom:
     photo: p13-1
-    caption: "A black fluted headboard beside a wall-mounted desk, a dark finish that hides everyday dust and marks. A 2BHK Interiors design (3D visualisation), shown as an example of our work, not a specific Kanpur project."
+    caption: "A black fluted headboard beside a wall-mounted desk, a dark finish that hides everyday dust and marks. Shown as an example of our work, not a specific Kanpur project. A 2BHK Interiors design (3D visualisation)."
   living:
     photo: p08-1
     caption: "A long living room with a beam ceiling and a window seat with storage underneath. A 2BHK Interiors design (3D visualisation)."
